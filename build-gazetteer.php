@@ -7,6 +7,7 @@
 //   - the English label (always)
 //   - the English Wikipedia title, minus any "(disambiguation)" suffix
 //   - short forms of those, e.g. "Amazonas Department" => "Amazonas" (admin areas only)
+//   - abbreviated forms, e.g. "Udzungwa Mts", "St. Helena" (see abbreviated_names())
 //   - alternate names, which wikidata/wikidata.php tags with a language, e.g.
 //     "pt:Amazonas", "en-alias:State of Amazonas". Only English aliases, Chinese and
 //     Japanese labels, and labels in the place's official languages are fetched, so
@@ -36,6 +37,9 @@ $generic_words = array_flip(array(
 	'river', 'rivers', 'lake', 'lakes', 'mountain', 'mountains', 'coast', 'gulf',
 	'bay', 'valley', 'highlands', 'lowlands', 'plateau', 'plains',
 	'the', 'of', 'and',
+	// abbreviations (see abbreviated_names()), compared without trailing dots
+	'mt', 'mts', 'mtns', 'i', 'is', 'isl', 'isls', 'n', 'p', 'np', 'nat', 'park', 
+	'prov', 'dist', 'distr', 'dept', 'dep', 'st', 'l', 'r', 'pen', 'penin',
 ));
 
 //----------------------------------------------------------------------------------------
@@ -78,6 +82,51 @@ function short_admin_name($name)
 }
 
 //----------------------------------------------------------------------------------------
+// Abbreviated forms commonly used in specimen data and older literature, e.g.
+// "Udzungwa Mountains" => "Udzungwa Mts", "Mts.", "Mtns"; "Saint Helena" => "St. Helena".
+// Only whole words are replaced, and every combination is generated (a name with 
+// two abbreviable words gets each mix). The forms still have to pass 
+// keep_alternate_name(), so a name can't be reduced to only generic words.
+$abbreviations = array(
+	'Mountains'     => array('Mts', 'Mts.', 'Mtns', 'Mtns.'),
+	'Mount'         => array('Mt', 'Mt.'),
+	'Islands'       => array('Is.', 'Isl.', 'Isls.'),
+	'Island'        => array('I.', 'Is.', 'Isl.'),
+	'National Park' => array('N.P.', 'NP', 'Nat. Park'),
+	'Province'      => array('Prov.'),
+	'District'      => array('Dist.', 'Distr.'),
+	'Department'    => array('Dept.', 'Dep.'),
+	'Saint'         => array('St', 'St.'),
+	'Peninsula'     => array('Pen.', 'Penin.'),
+);
+
+function abbreviated_names($name)
+{
+	global $abbreviations;
+	
+	$forms = array($name);
+	foreach ($abbreviations as $word => $replacements)
+	{
+		$pattern = '/(?<![\p{L}\p{M}])' . preg_quote($word, '/') . '(?![\p{L}\p{M}])/u';
+		$more = array();
+		foreach ($forms as $form)
+		{
+			if (preg_match($pattern, $form))
+			{
+				foreach ($replacements as $r)
+				{
+					$more[] = preg_replace($pattern, $r, $form);
+				}
+			}
+		}
+		$forms = array_merge($forms, $more);
+	}
+	
+	array_shift($forms); // the name itself
+	return array_values(array_unique($forms));
+}
+
+//----------------------------------------------------------------------------------------
 // Decide whether an alternate name (not the primary English label) goes into the gazetteer
 function keep_alternate_name($name, $lang)
 {
@@ -115,7 +164,7 @@ function keep_alternate_name($name, $lang)
 	$all_generic = true;
 	foreach ($words as $w)
 	{
-		if (!isset($generic_words[$w]))
+		if (!isset($generic_words[rtrim($w, '.')]))
 		{
 			$all_generic = false;
 			break;
@@ -171,11 +220,12 @@ $file_types = array(
 	'islands.csv'   => 'island',
 	'archipelagos.csv' => 'archipelago',
 	'capitals.csv'  => 'capital',
+	'mountains.csv' => 'range',
 );
 
 // if the same place turns up in more than one file, keep the "biggest" type
-$type_rank = array('country' => 6, 'archipelago' => 5, 'island' => 4, 'adm1' => 3, 
-	'capital' => 2, 'other' => 1);
+$type_rank = array('country' => 7, 'archipelago' => 6, 'island' => 5, 'adm1' => 4, 
+	'range' => 3, 'capital' => 2, 'other' => 1);
 
 // Collect records first, keyed by Wikidata id. Some places (e.g., Borneo) belong to
 // several countries, so records carry a list of country codes.
@@ -278,6 +328,18 @@ foreach ($files as $filename)
 			$names_dropped += $raw_count - count($alternates);
 			$names = array_merge($names, $alternates);
 		}
+		// abbreviated forms of every name so far
+		foreach ($names as $n)
+		{
+			foreach (abbreviated_names($n) as $abbreviated)
+			{
+				if (keep_alternate_name($abbreviated, 'en'))
+				{
+					$names[] = $abbreviated;
+				}
+			}
+		}
+		
 		$names = array_filter($names, function ($n) use ($stop_names) { return !isset($stop_names[$n]); });
 		$obj->names = array_values(array_unique($names));
 

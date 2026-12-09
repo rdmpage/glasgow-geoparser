@@ -282,6 +282,12 @@ $datasets = array(
   ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
 }'),
 
+	// mountain ranges with an English Wikipedia article
+	'mountains' => array('query' => 'SELECT DISTINCT ?item WHERE {
+  ?item wdt:P31/wdt:P279* wd:Q46831 ; wdt:P625 ?point .
+  ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
+}'),
+
 	// capitals of the countries and territories in countries.csv
 	'capitals' => array('query' => 'SELECT DISTINCT ?item ?cc WHERE {
   ?country wdt:P297 ?cc .

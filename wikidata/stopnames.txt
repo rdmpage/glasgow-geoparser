@@ -37,3 +37,8 @@ Settlement
 Tower
 Village
 Yowl
+# Ordinary words from the mountain ranges list
+Blues
+Elm
+Saddleback
+Tell

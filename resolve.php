@@ -183,7 +183,7 @@ function proximity_support($thing, $points)
 //   - a tiny tie-breaker preferring bigger units
 function lineage_prior($thing, $text)
 {
-	$type_rank = array('country' => 5, 'archipelago' => 4, 'island' => 3, 'adm1' => 2, 'capital' => 1);
+	$type_rank = array('country' => 6, 'archipelago' => 5, 'island' => 4, 'adm1' => 3, 'range' => 2, 'capital' => 1);
 
 	$prior = 0.0;
 	if (isset($thing->type) && isset($type_rank[$thing->type]))
