@@ -1521,6 +1521,7 @@
 {"place":{"wikidata_id":"Q118904","name":"Makatea","enwiki_title":"Makatea","type":"island","country_code":"PF","country_codes":["PF","FR"],"latitude":-15.8375,"longitude":-148.266666666,"geonames_id":"4034294","osm_id":"6063054"}}
 {"place":{"wikidata_id":"Q118920","name":"Society Islands","enwiki_title":"Society Islands","type":"archipelago","country_code":"PF","country_codes":["PF","FR"],"latitude":-16.85,"longitude":-151.4,"geonames_id":"4033681"}}
 {"place":{"wikidata_id":"Q119158","name":"Federal District","enwiki_title":"Federal District (Brazil)","type":"adm1","country_code":"BR","country_codes":["BR"],"latitude":-15.783333333,"longitude":-47.75,"geonames_id":"3463504","osm_id":"421151"}}
+{"place":{"wikidata_id":"Q119230","name":"Admiralty Islands","enwiki_title":"Admiralty Islands","type":"other","country_code":"PG","country_codes":["PG"],"latitude":-2.1,"longitude":146.95,"geonames_id":"2101359"}}
 {"place":{"wikidata_id":"Q119494","name":"Mandalay Region","enwiki_title":"Mandalay Region","type":"adm1","country_code":"MM","country_codes":["MM"],"latitude":21,"longitude":95.75,"geonames_id":"1311871","osm_id":"5996480"}}
 {"place":{"wikidata_id":"Q120499","name":"Rugged Island","enwiki_title":"Rugged Island (South Shetland Islands)","type":"island","country_codes":[],"latitude":-62.633333333,"longitude":-61.25,"geonames_id":"6624485"}}
 {"place":{"wikidata_id":"Q120730","name":"Kyoto Prefecture","enwiki_title":"Kyoto Prefecture","type":"adm1","country_code":"JP","country_codes":["JP"],"latitude":35.021027777,"longitude":135.755583333,"geonames_id":"1857907","osm_id":"2137477"}}
@@ -6225,6 +6226,7 @@
 {"place":{"wikidata_id":"Q2577744","name":"Ingarö","enwiki_title":"Ingarö","type":"island","country_code":"SE","country_codes":["SE"],"latitude":59.25,"longitude":18.483333333,"geonames_id":"8133075","osm_id":"4106885"}}
 {"place":{"wikidata_id":"Q2577833","name":"Nayau","enwiki_title":"Nayau","type":"island","country_code":"FJ","country_codes":["FJ"],"latitude":-17.97861111,"longitude":-179.05194444,"osm_id":"3726876"}}
 {"place":{"wikidata_id":"Q2580053","name":"Ogurja Ada","enwiki_title":"Ogurja Ada","type":"island","country_code":"TM","country_codes":["TM"],"latitude":38.969444444,"longitude":53.048055555,"geonames_id":"161598","osm_id":"157593"}}
+{"place":{"wikidata_id":"Q2580128","name":"Los Negros Island","enwiki_title":"Los Negros Island","type":"other","country_code":"PG","country_codes":["PG"],"latitude":-2.048611111,"longitude":147.418611111,"geonames_id":"2092158","osm_id":"21505486"}}
 {"place":{"wikidata_id":"Q2594704","name":"Trinity","enwiki_title":"Trinity, Jersey","type":"adm1","country_code":"JE","country_codes":["JE"],"latitude":49.233,"longitude":-2.092,"geonames_id":"3237530","osm_id":"9239008"}}
 {"place":{"wikidata_id":"Q2594926","name":"Edgell Island","enwiki_title":"Edgell Island","type":"island","country_code":"CA","country_codes":["CA"],"latitude":61.816667,"longitude":-65.05,"geonames_id":"5946653","osm_id":"6101418"}}
 {"place":{"wikidata_id":"Q2599991","name":"Yeina Island","enwiki_title":"Yeina Island","type":"island","country_code":"PG","country_codes":["PG"],"latitude":-11.333333333,"longitude":153.45,"geonames_id":"2132247"}}
@@ -8312,7 +8314,7 @@
 {"name":"Administrative-Territorial Units of the Left Bank of the Dniester","ids":["Q648767"]}
 {"name":"Admiralty Group","ids":["Q4683763"]}
 {"name":"Admiralty Island","ids":["Q359266","Q359272"]}
-{"name":"Admiralty Islands","ids":["Q4683763"]}
+{"name":"Admiralty Islands","ids":["Q4683763","Q119230"]}
 {"name":"Adoenara","ids":["Q366088"]}
 {"name":"Adolphus Island","ids":["Q4684467"]}
 {"name":"Adonara","ids":["Q366088"]}
@@ -19734,6 +19736,7 @@
 {"name":"Los Lagos","ids":["Q2178"]}
 {"name":"Los Lagos Region","ids":["Q2178"]}
 {"name":"Los Monjes Archipelago","ids":["Q1243835"]}
+{"name":"Los Negros Island","ids":["Q2580128"]}
 {"name":"Los Purgos Island","ids":["Q136777706"]}
 {"name":"Los Rios Region","ids":["Q2177"]}
 {"name":"Los Ríos","ids":["Q504260","Q2177"]}
@@ -34612,6 +34615,7 @@
 {"name":"アドフンタス","ids":["Q1864884"]}
 {"name":"アドミラリティー諸島","ids":["Q4683763"]}
 {"name":"アドミラルティ島","ids":["Q359266","Q359272"]}
+{"name":"アドミラルティ諸島","ids":["Q119230"]}
 {"name":"アドラル州","ids":["Q366626"]}
 {"name":"アドラール県","ids":["Q188166"]}
 {"name":"アナア環礁","ids":["Q483126"]}
@@ -39891,6 +39895,7 @@
 {"name":"ロシュキ・ポトク","ids":["Q999553"]}
 {"name":"ロスコモン県","ids":["Q179437"]}
 {"name":"ロストフ州","ids":["Q3573"]}
+{"name":"ロスネグロス島","ids":["Q2580128"]}
 {"name":"ロス・エスタードス島","ids":["Q492520"]}
 {"name":"ロス・サントス県","ids":["Q911278"]}
 {"name":"ロス・モンヘ諸島","ids":["Q1243835"]}
@@ -40685,6 +40690,7 @@
 {"name":"克麦罗沃州","ids":["Q6076"]}
 {"name":"內地省","ids":["Q792550"]}
 {"name":"內布拉斯加州","ids":["Q1553"]}
+{"name":"內格羅斯島","ids":["Q2580128"]}
 {"name":"內比區","ids":["Q1375825"]}
 {"name":"內爾斯地","ids":["Q1853425"]}
 {"name":"內阿彭策爾州","ids":["Q12094"]}
@@ -46595,6 +46601,7 @@
 {"name":"阿德洪塔斯","ids":["Q1864884"]}
 {"name":"阿德莱德岛","ids":["Q353920"]}
 {"name":"阿德萊達皇后群島","ids":["Q2860207"]}
+{"name":"阿德默勒尔蒂群岛","ids":["Q119230"]}
 {"name":"阿德默勒爾蒂島","ids":["Q359266","Q359272"]}
 {"name":"阿恩島","ids":["Q1593581"]}
 {"name":"阿扎尔自治共和国","ids":["Q45693"]}
