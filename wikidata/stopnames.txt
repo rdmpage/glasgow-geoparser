@@ -1,0 +1,39 @@
+# Names that are never added to the trie, whatever their source (one per line).
+# Use for primary labels that are ordinary words and cause false matches.
+Bay
+North
+South
+East
+West
+Centre
+Center
+Central
+Littoral
+Plateau
+Plateaux
+# Ordinary words that turn up as aliases, official-language labels or short forms
+Anybody
+Bloke
+Blighty
+Stria
+Yanking
+Free
+Port
+Pool
+Mile
+# Ordinary words that came in with the larger islands list (the full names, e.g.
+# "Tower Island", are still matched)
+Angel
+Assumption
+Graft
+Grip
+Jowl
+Late
+Numbing
+Peel
+Revel
+Sent
+Settlement
+Tower
+Village
+Yowl

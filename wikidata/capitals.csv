@@ -1,0 +1,250 @@
+wikidata_id,name,enwiki_title,alternate_names,country_code,latitude,longitude,geonames_id,osm_id
+Q64,Berlin,Berlin,"ja:ベルリン|zh:柏林|en-alias:Berlin, Germany|en-alias:DE-BE|de:Berlin",DE,52.516666666,13.383333333,6547539,62422
+Q70,Bern,Bern,"en-alias:Berne|en-alias:Berna|en-alias:city of Bern|ja:ベルン|de:Bern|zh:伯尔尼|it:Berna|fr:Berne|rm:Berna",CH,46.94798,7.44743,7285212,1682378
+Q84,London,London,"en-alias:Augusta|en-alias:Lunden|en-alias:LDN|en-alias:Londinium|en-alias:Trinovantum|en-alias:Big Smoke|en-alias:London, England|en-alias:Lond.|en-alias:Londinio|en-alias:London, United Kingdom|en-alias:Kaerlud|en-alias:Karelundein|en-alias:Llan Dian|en-alias:Llyn Dain|en-alias:Loñ|en-alias:Lon.|en-alias:Loñ.|en-alias:Londini|en-alias:Londiniensium|en-alias:Londinion|en-alias:London U.K.|en-alias:London UK|en-alias:London, UK|en-alias:Loniniensi|en-alias:Lundenburgh|en-alias:Lundenburh|en-alias:Lundenwic|en-alias:the Big Smoke|ja:ロンドン|zh:倫敦",GB,51.507222222,-0.1275,2643743,65606
+Q85,Cairo,Cairo,"en-alias:Cairo, Egypt|en-alias:Qahira|ja:カイロ|zh:開羅|ar:القاهرة",EG,30.044444444,31.235833333,360630,5466227
+Q90,Paris,Paris,"en-alias:Lutetia|en-alias:City of Light|en-alias:City of Love|zh:巴黎|ja:パリ|fr:Paris",FR,48.856666666,2.352222222,2968815,7444
+Q216,Vilnius,Vilnius,en-alias:Vilnyus|en-alias:Vilnia|en-alias:Viļņa|en-alias:Vilnė|en-alias:Viĺnia|en-alias:Vilno|ja:ヴィルニュス|zh:维尔纽斯|lt:Vilnius,LT,54.687222222,25.28,593116,1529146
+Q220,Rome,Rome,"en-alias:Eternal City|en-alias:The Eternal City|en-alias:Rome, Italy|en-alias:City of Seven Hills|en-alias:Capital of the World|en-alias:The Capital of the World|en-alias:The City of Marble|en-alias:City of Marble|ja:ローマ|zh:罗马|it:Roma",IT,41.893055555,12.482777777,3169070,41485
+Q237,"Vatican City","Vatican City","en-alias:Vatican|en-alias:The Vatican|en-alias:Holy See|en-alias:Papal State|en-alias:Città del Vaticano|en-alias:State of Vatican City|en-alias:Stato della Città del Vaticano|en-alias:Status Civitatis Vaticanae|en-alias:Vatican City State|ja:バチカン|zh:梵蒂岡城國|it:Città del Vaticano|la:Civitas Vaticana",VA,41.904,12.453,3164670,36989
+Q472,Sofia,Sofia,en-alias:Sredez|en-alias:Sofija|en-alias:Serdica|en-alias:Sredets|ja:ソフィア|zh:索菲亞|bg:София,BG,42.697886,23.321726,727011,4283101
+Q649,Moscow,Moscow,"en-alias:Moscow, Russia|en-alias:Москва|en-alias:City of Moscow|en-alias:Moscow, Russian Federation|en-alias:Moscow, Russian SFSR|en-alias:Moscow, Soviet Union|en-alias:Moscow, USSR|en-alias:Moskovĭ|en-alias:Moskva Federal City, Russia|en-alias:Moskva, Rossiya|en-alias:Moskva, Russia|en-alias:Moskve|en-alias:Moskvë|en-alias:Moskvi|en-alias:Mosky|ja:モスクワ|zh:莫斯科|ru:Москва",RU,55.750555555,37.6175,524894,102269
+Q437,Ljubljana,Ljubljana,"en-alias:Ljubljana, Slovenia|en-alias:Labacum|en-alias:Lublana|zh:卢布尔雅那|ja:リュブリャナ|sl:Ljubljana",SI,46.051388888,14.506111111,3196359,1675898
+Q956,Beijing,Beijing,"en-alias:BJ|en-alias:Chi|en-alias:Khanbalik|en-alias:Khanbaliq|en-alias:Ji|en-alias:Pekin|en-alias:Shun-t'ien|en-alias:Zhongdu|en-alias:Beiping|en-alias:Yanjing|en-alias:Jicheng|en-alias:Shuntian|en-alias:Beijing Shi|en-alias:Pei-p'ing|en-alias:Peip'ing|en-alias:Peiping|en-alias:Chungtu|en-alias:Shuntian Fu|en-alias:Bākgīng|en-alias:Beeijing|en-alias:Chung-tu|en-alias:Pak-kiann|en-alias:Pe-king|en-alias:Pei-ching|en-alias:Pei-ping|en-alias:Poh-cin|en-alias:Shun-tien|en-alias:Shuntianfu|en-alias:Yan-ching|en-alias:Yanking|en-alias:Chi-ch'eng|en-alias:Chi-ch’êng|en-alias:Chi-cheng|en-alias:Bei Jing Shi|en-alias:Peking Shi|ja:北京市|zh:北京市|zh-cn:北京市",CN,39.90403,116.407526,1816670,912940
+Q994,Tbilisi,Tbilisi,"en-alias:Tiflis|en-alias:Tbilisi, Georgia|en-alias:Tbilissi|en-alias:Tpilisi|en-alias:Tpilissi|en-alias:Tblisi|ja:トビリシ|zh:第比利斯|ka:თბილისი",GE,41.7225,44.7925,611717,1996871
+Q1085,Prague,Prague,"en-alias:City of Prague|en-alias:Hlavní město Praha|ja:プラハ|zh:布拉格|cs:Praha",CZ,50.0875,14.421388888,3067696,435514
+Q1520,Astana,Astana,en-alias:Akmola|en-alias:Tselinograd|en-alias:Nur-Sultan|en-alias:Akmolinsk|en-alias:Aqmola|ja:アスタナ|zh:阿斯塔纳|ru:Астана|kk:Астана,KZ,51.133333333,71.433333333,1526273,3087155
+Q1489,"Mexico City","Mexico City","en-alias:Mexico|en-alias:City of Mexico|en-alias:Mexico City, Mexico|en-alias:Mexico D.F.|ja:メキシコシティ|zh:墨西哥城|es:Ciudad de México|nah:Mexko Altepetl|yua:U noj kaajil México",MX,19.353773,-99.13589,3527646,1376330
+Q1848,"San Marino","City of San Marino","en-alias:City of San Marino|ja:サンマリノ市|zh:聖馬力諾|it:San Marino",SM,43.932011111,12.44845,3345302,
+Q3043,Belmopan,Belmopan,"en-alias:The Garden City|en-alias:City of Promise|en-alias:The Planned City|ja:ベルモパン|zh:貝爾墨邦",BZ,17.25,-88.7675,3582672,10331791
+Q3624,"Addis Ababa","Addis Ababa","en-alias:Addis Abäba|en-alias:Finfinne|ja:アディスアベバ|am:አዲስ አበባ|zh:亚的斯亚贝巴",ET,9.035833333,38.7525,444178,1707699
+Q1741,Vienna,Vienna,"en-alias:Vienna, Austria|zh:維也納|ja:ウィーン|de:Wien",AT,48.208333333,16.3725,2761369,109166
+Q1773,Riga,Riga,en-alias:Rige|en-alias:Rija|en-alias:Riia|en-alias:Rīgõ|zh:里加|ja:リーガ|lv:Rīga,LV,56.9475,24.106944444,456172,13048688
+Q19660,Bucharest,Bucharest,"en-alias:Bucharest, Romania|en-alias:București|en-alias:Little Paris|en-alias:Bucuresti|en-alias:Bucureşti|en-alias:Paris of the East|zh:布加勒斯特|ja:ブカレスト|ro:București",RO,44.413361111,26.097777777,683506,377733
+Q3630,Jakarta,Jakarta,"en-alias:Jakarta, Indonesia|en-alias:Jakarta Province|en-alias:Specific Region of Jakarta|en-alias:Specific Capital Region of Jakarta|en-alias:Jakarta Specific Region|ja:ジャカルタ|zh:雅加达|id:Jakarta",ID,-6.175277777,106.826944444,1642907,6362934
+Q23800,Valletta,Valletta,"en-alias:La Valleta|en-alias:Capital of Malta|en-alias:Citta Umilissima|en-alias:Città Umilissima|en-alias:Il-Belt Valletta|ja:バレッタ|zh:瓦莱塔|mt:Valletta",MT,35.897777777,14.5125,8334638,
+Q23564,Podgorica,Podgorica,"en-alias:Burguriçe|en-alias:Capital of Montenegro|ja:ポドゴリツァ|zh:波德戈里察",ME,42.441388888,19.262777777,3193044,8882104
+Q30966,Alofi,Alofi,"en-alias:Alofi, Niue|ja:アロフィ|zh:阿洛菲",NU,-19.056,-169.921,4036284,
+Q185678,Saint-Pierre,"Saint-Pierre, Saint Pierre and Miquelon","en-alias:Saint Pierre|en-alias:St Pierre|en-alias:Saint Pierre Commune|en-alias:Saint Pierre en l'Ile|en-alias:Saint Pierre en l'Île|en-alias:Saint Pierre on the Isle|en-alias:Saint-Pierre Commune|en-alias:Saint-Pierre-en-l'Ile|en-alias:Saint-Pierre-en-l'Île|en-alias:Saint-Pierre, Saint-Pierre et Miquelon|en-alias:St Pierre Commune|en-alias:St Pierre en l'Ile|en-alias:St Pierre en l'Île|en-alias:St Pierre on the Isle|en-alias:St-Pierre|en-alias:St-Pierre Commune|en-alias:St-Pierre-en-l'Ile|en-alias:St-Pierre-en-l'Île|en-alias:St. Pierre|en-alias:St. Pierre Commune|en-alias:St. Pierre en l'Ile|en-alias:St. Pierre en l'Île|en-alias:St. Pierre on the Isle|en-alias:St.-Pierre|en-alias:St.-Pierre Commune|en-alias:St.-Pierre-en-l'Ile|en-alias:St.-Pierre-en-l'Île|zh:圣皮埃尔|ja:サン＝ピエール|fr:Saint-Pierre",PM,46.777777777,-56.177777777,3424934,3404440
+Q393878,"King Edward Point","King Edward Point",en-alias:KEP|ja:キング・エドワード・ポイント|zh:愛德華七世角,GS,-54.282264,-36.48714,3426414,
+Q48675,"West Island","West Island, Cocos (Keeling) Islands","en-alias:West Island, Cocos (Keeling) Islands|en-alias:West Island, Other Territories|en-alias:West Island, Other Territories, Australia|en-alias:West Keeling Island|zh:西島|ja:ウェスト島",CC,-12.186944444,96.828333333,1547351,11716755
+Q270,Warsaw,Warsaw,ja:ワルシャワ|zh:华沙|pl:Warszawa,PL,52.23,21.011111111,756135,336074
+Q597,Lisbon,Lisbon,zh:里斯本|ja:リスボン|pt:Lisboa,PT,38.708042,-9.139016,2267057,5400890
+Q1780,Bratislava,Bratislava,ja:ブラチスラヴァ|zh:布拉迪斯拉发|sk:Bratislava,SK,48.1516988,17.1093063,3060972,3992676
+Q2844,Brasília,Brasília,zh:巴西利亚|ja:ブラジリア|pt:Brasília,BR,-15.793888888,-47.882777777,3469058,421151
+Q1863,"Andorra la Vella","Andorra la Vella","ja:アンドラ・ラ・ベリャ|zh:安道尔城|ca:Andorra la Vella",AD,42.507222222,1.522222222,3041563,2804753
+Q3640,Ankara,Ankara,zh:安卡拉|ja:アンカラ|tr:Ankara,TR,39.93576,32.83869,323786,223422
+Q19689,Tirana,Tirana,ja:ティラナ|sq:Tirana|zh:地拉那,AL,41.328333333,19.818055555,3183875,1250106
+Q31002,Mata-Utu,"Mata Utu","fr:Mata Utu|ja:マタウトゥ|zh:马塔乌图",WF,-13.2827,-176.1737,4034821,
+Q48273,Adamstown,"Adamstown, Pitcairn Islands",ja:アダムスタウン|zh:亚当斯敦,PN,-25.066666666,-130.1,4030723,
+Q36168,Bridgetown,Bridgetown,ja:ブリッジタウン|zh:布里奇顿,BB,13.0975,-59.616666666,3374036,
+Q226,Nuuk,Nuuk,ja:ヌーク|en-alias:Nuk|en-alias:Godthåb|en-alias:Nûk|kl:Nuuk|zh:努克,GL,64.175,-51.733333333,3421319,
+Q384,Skopje,Skopje,en-alias:Shkup|en-alias:Shkupi|en-alias:Skoplje|en-alias:Üsküb|en-alias:Escópia|zh:斯科普里|ja:スコピエ|sq:Shkupi|mk:Скопје,MK,41.996111111,21.431666666,785842,6966465
+Q1335,Montevideo,Montevideo,"en-alias:Montevideo, Uruguay|zh:蒙得维的亚|ja:モンテビデオ",UY,-34.905916666,-56.191311111,3441575,2929054
+Q235,Monaco,Monaco,"ja:モナコ|zh:摩納哥|en-alias:mc|en-alias:Fort-Hercule|en-alias:Mùnegu|en-alias:Principality and Diocese of Monaco|en-alias:Principality of Monaco|en-alias:Principato di Monaco|en-alias:Principatu de Mu̍negu|en-alias:Prinçipatu de Mùnegu|en-alias:Principauté de Monaco|fr:Monaco",MC,43.731111111,7.42,2993457,36990
+Q334,Singapore,Singapore,"zh:新加坡|ja:シンガポール|en-alias:Garden City|en-alias:sg|en-alias:Lion City|en-alias:Singapore City|en-alias:Republic of Singapore|en-alias:S'pore|ms:Singapura|ta:சிங்கப்பூர்",SG,1.3,103.8,1880251,536780
+Q1524,Athens,Athens,"en-alias:Athenae|en-alias:Athens city|ja:アテネ|zh:雅典|el:Αθήνα",GR,37.984166666,23.728055555,264371,1370736
+Q1563,Havana,Havana,"en-alias:Habana|en-alias:Havana, Cuba|en-alias:La Habana|ja:ハバナ|zh:哈瓦那|es:La Habana",CU,23.136666666,-82.358888888,3553478,
+Q3711,Belgrade,Belgrade,"en-alias:Belgrade, Serbia|en-alias:City of Belgrade|sr:Београд|ja:ベオグラード|zh:贝尔格莱德",RS,44.817777777,20.456944444,792680,2728438
+Q3761,Accra,Accra,en-alias:Akra|ja:アクラ|zh:阿克拉,GH,5.55602,-0.1969,2306104,12803764
+Q3856,Nicosia,Nicosia,"en-alias:Lefkosia|en-alias:Leucosia|en-alias:Ledra|en-alias:Ledrae|en-alias:Ledroi|en-alias:Ledron|en-alias:Lefkosa|en-alias:Leucopolis|en-alias:Leucotheon|en-alias:Leukoi Theoi|en-alias:Leuteon|en-alias:Nicosie|tr:Lefkoşa|ja:ニコシア|zh:尼科西亚|el:Λευκωσία",CY,35.1725,33.365,146268,
+Q1770,Tallinn,Tallinn,"en-alias:Revel|en-alias:Kolywan|en-alias:Lindanäs|en-alias:Lyndanisse|en-alias:Reuel|en-alias:Rewel|en-alias:Tallinn, Estonia|zh:塔林|ja:タリン|et:Tallinn",EE,59.437222222,24.745,588409,2164745
+Q21197,Chișinău,Chișinău,en-alias:Chisinau|en-alias:Chisnau|en-alias:Keshenev|en-alias:Keshinov|en-alias:Khisinau|en-alias:Kischiniov|en-alias:Kiscinev|en-alias:Kishinef|en-alias:Kishinëv|en-alias:Kişinev|en-alias:Kišinìv|en-alias:Kiszyniów|en-alias:Kyshyniv|en-alias:Chişinău|en-alias:Kischinew|en-alias:Kishinev|zh:基希讷乌|ja:キシナウ|ro:Chișinău,MD,47.022777777,28.835277777,618426,1748490
+Q1757,Helsinki,Helsinki,"en-alias:Hesa|en-alias:Helsingia|en-alias:Helsingin kaupunki|en-alias:Stadi|ja:ヘルシンキ|sv:Helsingfors|fi:Helsinki|zh:赫尔辛基",FI,60.170833333,24.9375,658225,34914
+Q1764,Reykjavík,Reykjavík,en-alias:Reykjavik|en-alias:Reykjavikurborg|en-alias:Reykjavíkurborg|is:Reykjavík|ja:レイキャヴィーク|zh:雷克雅未克,IS,64.1475,-21.935,3413831,2580605
+Q23430,Ulaanbaatar,Ulaanbaatar,"en-alias:Kulun|en-alias:East Hüree|en-alias:Hüree|en-alias:Ih Huree|en-alias:Ikh Khüree|en-alias:Khan of Urga|en-alias:Khüree|en-alias:Niislel Hüree|en-alias:Örgöö|en-alias:Wulan Batuo|mn:Улаанбаатар|ja:ウランバートル|zh:乌兰巴托",MN,47.921357,106.905515,2028462,
+Q1899,Kyiv,Kyiv,en-alias:Kiou|en-alias:Kief|en-alias:Kiew|en-alias:Kieff|en-alias:Kiof|en-alias:Kioff|en-alias:Kiovia|en-alias:Kiow|en-alias:Kiowia|en-alias:Kiyev|en-alias:Kyïv|en-alias:Kyiw|en-alias:Kyjiw|en-alias:Kyїv|ja:キーウ|zh:基輔|uk:Київ,UA,50.45,30.523611111,703448,421866
+Q2280,Minsk,Minsk,en-alias:Mińsk|en-alias:Mensk|en-alias:Miensk|en-alias:Minskas|en-alias:Менск|en-alias:Минск|en-alias:Мінск|ja:ミンスク|be:Мінск|ru:Минск|zh:明斯克,BY,53.902246,27.561837,625144,59195
+Q2887,Santiago,Santiago,"en-alias:Greater Santiago|en-alias:Santiago, Chile|ja:サンティアゴ|zh:圣地亚哥|es:Santiago de Chile",CL,-33.4375,-70.65,3871336,164609
+Q3616,Tehran,Tehran,en-alias:Ṭihrán|ja:テヘラン|zh:德黑兰|fa:تهران,IR,35.688888888,51.389722222,112931,6663864
+Q3870,Nairobi,Nairobi,"en-alias:Kenya capital|en-alias:Kenya capital city|en-alias:Kenya's capital|en-alias:Kenyan capital|en-alias:Nairobi, Kenya|zh:奈洛比|ja:ナイロビ|sw:Nairobi",KE,-1.286388888,36.817222222,184745,9185096
+Q9248,Baku,Baku,"en-alias:Baki|en-alias:Baky|en-alias:City of Winds|az:Bakı|zh:巴庫|ja:バクー",AZ,40.366655555,49.835183333,587081,2415335
+Q9361,Bishkek,Bishkek,en-alias:Pishpek|ja:ビシュケク|zh:比什凯克|ky:Бишкек,KG,42.866666666,74.566666666,1528334,8493930
+Q9733,Nouméa,Nouméa,en-alias:Noumea|fr:Nouméa|zh:努美阿|ja:ヌメア,NC,-22.266666666,166.45,2139521,377752
+Q11194,Sarajevo,Sarajevo,"en-alias:Bosna-Serai|en-alias:City of Sarajevo|bs:Sarajevo|hr:Sarajevo|ja:サラエヴォ|sr:Сарајево|zh:塞拉耶佛",BA,43.856388888,18.413055555,3191281,2567380
+Q1435,Zagreb,Zagreb,ja:ザグレブ|hr:Zagreb|zh:萨格勒布,HR,45.813055555,15.977222222,3186886,226224
+Q147738,"Saint Helier","St Helier","en-alias:Saint-Helier|en-alias:Saint-Hélier|en-alias:Saint Helier, Jersey|en-alias:Saint Helyi|en-alias:Saint Hélyi|en-alias:St Helier|en-alias:St. Helier|zh:圣赫利尔|ja:セント・ヘリア",JE,49.185833333,-2.11,3042091,
+Q212938,"East Jerusalem","East Jerusalem","en-alias:Arab Jerusalem|en-alias:Eastern Jerusalem|ja:エルサレム|zh:东耶路撒冷|ar:القدس الشرقية",PS,31.78336,35.23388,7303419,
+Q35178,"Kuwait City","Kuwait City","en-alias:Kuwait|en-alias:Al Kuwait|en-alias:al-Kuwait|ja:クウェート市|zh:科威特城|ar:مدينة الكويت",KW,29.375,47.98,285787,
+Q36262,"St. John's","St. John's, Antigua and Barbuda","en-alias:St John's|en-alias:St. John's City|en-alias:Saint John's, Antigua and Barbuda|ja:セイント・ジョンズ|zh:聖約翰|es:Saint John",AG,17.121111111,-61.844722222,3576022,
+Q39178,"Port of Spain","Port of Spain","en-alias:Cumucurapo|en-alias:Port-of-Spain|en-alias:Puerto España|ja:ポートオブスペイン|zh:西班牙港",TT,10.666666666,-61.516666666,3573890,7363637
+Q498153,"Edinburgh of the Seven Seas","Edinburgh of the Seven Seas","en-alias:Edinburgh|en-alias:The Village|en-alias:Settlement|en-alias:Village|en-alias:The Settlement|en-alias:Settlement of Edinburgh|en-alias:Tristan Island Settlement|en-alias:Tristan Settlement|ja:エディンバラ・オブ・ザ・セブン・シーズ|zh:七海爱丁堡",TA,-37.067277777,-12.31,3370726,
+Q695774,Georgetown,"Georgetown, Ascension Island","en-alias:Georgetown, Ascension Island|ja:ジョージタウン|zh:乔治敦",AC,-7.928611111,-14.411666666,2411397,
+Q3238,Tegucigalpa,Tegucigalpa,ja:テグシガルパ|zh:特古西加尔巴|es:Tegucigalpa,HN,14.105783333,-87.204705555,3600949,3850824
+Q131694,Aden,Aden,ar:عدن|zh:亞丁|ja:アデン,YE,12.8,45.033333333,415189,9134191
+Q131233,"South Tarawa","South Tarawa",ja:サウス・タラワ|zh:南塔拉瓦,KI,1.333333333,172.966666666,,3104102
+Q42751,Palikir,Palikir,ja:パリキール|zh:帕利基尔,FM,6.917777777,158.185,2081986,
+Q200605,Marigot,"Marigot, Saint Martin",ja:マリゴ|zh:马里戈特|fr:Marigot,MF,18.066666666,-63.084722222,3578851,
+Q158119,Ramallah,Ramallah,"ja:ラマッラー|zh:拉姆安拉|ar:رام الله",PS,31.896944444,35.201666666,282239,2717915
+Q515229,Ngerulmud,Ngerulmud,ja:ンゲルルムッド|zh:恩吉鲁穆德,PW,7.500556,134.624167,8063361,
+Q839559,Port-aux-Français,Port-aux-Français,ja:ポルトーフランセ|zh:法兰西港|fr:Port-aux-Français,TF,-49.35,70.216666666,1546102,
+Q1486,"Buenos Aires","Buenos Aires","zh:布宜諾斯艾利斯|ja:ブエノスアイレス|en-alias:Ciudad Autonoma de Buenos Aires|en-alias:Ciudad de Buenos Aires|es:Buenos Aires",AR,-34.599722222,-58.381944444,3435910,1224652
+Q987,"New Delhi","New Delhi","ja:ニューデリー|zh:新德里|en-alias:Nai Dilli|en-alias:Nayi Dilli|en-alias:NDMC area|en-alias:New Delhi Municipal Council Area|hi:नई दिल्ली|ur:نئی دہلی",IN,28.613888888,77.208888888,1261481,21180662
+Q1491,"La Paz","La Paz","ja:ラパス|zh:拉巴斯|ay:Chuqiyapu|en-alias:Chuqi Yapu|en-alias:Chuqiyapu|en-alias:Nuestra Señora de La Paz|es:La Paz|qu:Chuqiyapu|gn:La Paz",BO,-16.495833333,-68.133333333,3911925,4499870
+Q1362,Islamabad,Islamabad,"zh:伊斯兰堡|ja:イスラマバード|ur:اسلام آباد",PK,33.698888888,73.036944444,1176615,
+Q1519,"Abu Dhabi","Abu Dhabi","ja:アブダビ|zh:阿布扎比|ar:أبو ظبي|en-alias:Abū Dhabi|en-alias:Abudhabi",AE,24.451111111,54.396944444,292968,4479763
+Q1530,Baghdad,Baghdad,zh:巴格達|ja:バグダード|en-alias:Baghdād|en-alias:Bagdat|ku:Bexda|ar:بغداد,IQ,33.315277777,44.366111111,98182,5638803
+Q1533,Caracas,Caracas,"ja:カラカス|zh:加拉加斯|en-alias:Carracas|en-alias:CCS|en-alias:Santiago de León de Caracas|es:Caracas",VE,10.506111111,-66.914444444,3646738,
+Q1844,Vaduz,Vaduz,"ja:ファドゥーツ|zh:瓦杜兹|en-alias:Vaduz, Liechtenstein|de:Vaduz",LI,47.140555555,9.522222222,3042031,1155956
+Q3306,"Panama City","Panama City","en-alias:Ciudad de Panama|en-alias:Ciudad de Panamá|en-alias:Panama|en-alias:Panamá|ja:パナマ市|zh:巴拿馬城|es:Ciudad de Panamá",PA,8.971111111,-79.534722222,3703443,
+Q3659,N'Djamena,N'Djamena,en-alias:N'Djaména|en-alias:NDjamena|ja:ンジャメナ|zh:恩賈梅納|ar:انجمينا|fr:N'Djaména,TD,12.11,15.05,2427123,3718330
+Q3692,Riyadh,Riyadh,"en-alias:Al Riyadh|en-alias:Al-Riyadh|en-alias:AlRiyadh|en-alias:Reyadh|en-alias:Ar-Riyadh|ja:リヤド|zh:利雅德|ar:الرياض",SA,24.638333333,46.715,108410,
+Q1867,Taipei,Taipei,"ja:台北市|zh:臺北市|en-alias:Taihoku|en-alias:City of Taipei|en-alias:Tai Pei|en-alias:Taibei|en-alias:Taipei City|en-alias:Tanshoui|en-alias:The City of Azaleas|en-alias:Taipak|en-alias:Tâi-pak|en-alias:Thòi-pet|en-alias:Thoipet|zh-tw:臺北市|szy:Taypak|tay:Taypey|pwn:taihuku|ami:Taypak",TW,25.0375,121.5625,1668341,1293250
+Q1953,Yerevan,Yerevan,"ja:イェレヴァン|en-alias:Iravan|en-alias:Ravan|en-alias:Erivan|en-alias:Irevan|en-alias:The Pink City|en-alias:Revan|zh:葉里溫|hy:Երևան",AM,40.181388888,44.514444444,616051,364087
+Q3037,Kathmandu,Kathmandu,"en-alias:Cadmendu|en-alias:Catmandir|en-alias:Catmeduour|en-alias:City of Temples|en-alias:Kadmendu|en-alias:Kasthamandap|en-alias:Káthmándú|en-alias:Kathmandu Metropolitan City|en-alias:Katmandir|en-alias:Katmandou|en-alias:Khatmandu|en-alias:Kathmandu Valley|en-alias:Yen|en-alias:Katmandu|en-alias:Yambu|en-alias:Kantipur|ja:カトマンズ|zh:加德滿都|ne:काठमाडौँ",NP,27.71,85.32,1283240,12394677
+Q3114,Canberra,Canberra,"en-alias:Canberra, Australia|en-alias:Canberra, Australian Capital Territory|ja:キャンベラ|zh:堪培拉",AU,-35.293055555,149.126944444,2172517,3339545
+Q2868,Lima,Lima,"en-alias:City of the Kings|zh:利馬|ja:リマ|es:Lima|ay:Lima|qu:Limaq",PE,-12.06,-77.0375,3936456,12933390
+Q2900,Quito,Quito,"en-alias:Kitu|en-alias:Quito, Ecuador|ja:キト|zh:基多|qug:Quito|es:Quito",EC,-0.22,-78.5125,3652462,
+Q2907,Sucre,Sucre,"en-alias:La Plata|en-alias:Chuquisaca|en-alias:Charcas|en-alias:The Illustrious and Heroic Sucre|ja:スクレ|zh:苏克雷|es:Sucre|ay:Sukri|qu:Chuqichaka|gn:Sucre",BO,-19.0475,-65.26,3903987,
+Q3001,Paramaribo,Paramaribo,en-alias:Parbo|zh:帕拉马里博|ja:パラマリボ|nl:Paramaribo,SR,5.866666666,-55.166666666,3383330,
+Q3766,Damascus,Damascus,"en-alias:Mint of Damascus|en-alias:Jasmine city|en-alias:Sham city|ja:ダマスカス|zh:大马士革|ar:دمشق",SY,33.513055555,36.291944444,170654,
+Q3820,Beirut,Beirut,en-alias:Beyrout|ja:ベイルート|zh:贝鲁特|ar:بيروت,LB,33.886944444,35.513055555,276781,5466662
+Q3882,Manama,Manama,en-alias:al-Manāmah|zh:麦纳麦|ja:マナーマ|ar:المنامة,BH,26.216666666,50.583333333,290340,
+Q3926,Pretoria,Pretoria,"en-alias:Pretoria, Gauteng|en-alias:Pretoria, Gauteng, South Africa|en-alias:Pretoria, S Africa|en-alias:Pretoria, S. Africa|en-alias:Pretoria, South Africa|zh:比勒陀利亚|ja:プレトリア|af:Pretoria|nso:Pitori|ss:IPitoli|zu:IPitoli|ve:Pretoria|xh:E-Pitoli|ts:Pitori",ZA,-25.746388888,28.188055555,964137,
+Q5465,"Cape Town","Cape Town","en-alias:Cape|en-alias:Kaap|en-alias:Cape Town, South Africa|en-alias:iKapa|en-alias:Mother City|en-alias:Tavern of the Seas|en-alias:West side|zh:开普敦|ja:ケープタウン|af:Kaapstad|nso:Cape Town|ss:Cape Town|st:Motse Kapa|tn:Cape Town|ts:Doroba ra Kapa|ve:Cape Town|xh:IKapa|zu:IKapa",ZA,-33.925277777,18.423888888,3369157,
+Q5838,Kabul,Kabul,en-alias:Kabol|en-alias:Cabul|en-alias:Cabool|en-alias:Caubul|en-alias:Kaboul|ar:كابل|zh:喀布尔|ja:カーブル|ps:کابل|uz:Qobul|tk:Kabul,AF,34.532777777,69.165833333,1138958,
+Q8684,Seoul,Seoul,"en-alias:Hanyang|en-alias:Gyeongseong|en-alias:Keijō|en-alias:Wiryeseong|en-alias:Hanseong|en-alias:Keijou|en-alias:Namgyeong|en-alias:Seoul Special City|en-alias:Sŏul T'ŭkpyŏlsi|ko:서울특별시|zh:首爾|ja:ソウル特別市",KR,37.56,126.99,1835848,2297418
+Q23661,Wellington,Wellington,"en-alias:Port Nick|en-alias:Wellington, New Zealand|en-alias:Pōneke|en-alias:Port Nicholson|en-alias:Te Whanga-nui-a-Tara|en-alias:Te Whanganui-a-Tara|en-alias:Wellington metropolitan area|en-alias:Wellington, NZ|ja:ウェリントン|zh:惠灵顿|mi:Te Whanga-nui-a-Tara",NZ,-41.288888888,174.777222222,2179537,
+Q30970,Jamestown,"Jamestown, Saint Helena","en-alias:Jamestown, Saint Helena|ja:ジェームズタウン|zh:詹姆斯敦",SH,-15.925138888,-5.717916666,3370903,
+Q9310,Dili,Dili,"en-alias:City of Dili|zh:帝力|ja:ディリ|tet:Dili|pt:Díli",TL,-8.553611111,125.578333333,1645457,4631022
+Q12919,Majuro,Majuro,"en-alias:Mājro|en-alias:Majuro, Marshall Islands|zh:馬久羅|ja:マジュロ",MH,7.0918,171.3802,2113779,
+Q18808,Pyongyang,Pyongyang,"en-alias:Ryugyong|en-alias:Capital of Revolution|en-alias:P’yŏng-yang|en-alias:Pyeongyang|ja:平壌市|zh:平壤|ko-kp:평양시|ko:평양시",KP,39.016666666,125.7475,1871856,356443
+Q2841,Bogotá,Bogotá,"zh:波哥大|en-alias:Bogota, Colombia|en-alias:Bogotá, D.C.|en-alias:Santafé de Bogotá|ja:ボゴタ|es:Bogotá",CO,4.60971,-74.08175,3688689,1387968
+Q2467,Nassau,"Nassau, Bahamas","en-alias:City of Nassau|ja:ナッソー|zh:拿骚",BS,25.078055555,-77.338611111,3571824,
+Q41547,"St. George's","St. George's, Grenada","en-alias:Saint George's, Grenada|en-alias:Saint Georges, Granada|en-alias:St Georges, Granada|en-alias:St. George's, Grenada|en-alias:Saint George's|en-alias:Saint Georges|zh:圣乔治|ja:セントジョージズ",GD,12.0525,-61.753055555,3579925,
+Q3070,"San José","San José, Costa Rica","ja:サンホセ|zh:圣何塞|es:San José",CR,9.932738888,-84.079613888,3621849,
+Q34126,Funafuti,Funafuti,"en-alias:Funafuti Island|zh:富纳富提|ja:フナフティ島",TV,-8.504777777,179.117361111,2110394,
+Q37701,Bloemfontein,Bloemfontein,zh:布隆方丹|ja:ブルームフォンテーン|af:Bloemfontein|nso:Bloemfontein|st:Mangaung|tn:Bloemfontein|ve:Bloemfontein|xh:EBloemfontein|zu:IBloemfontein,ZA,-29.1,26.216666666,1018725,
+Q37806,"Port Vila","Port Vila","ja:ポートビラ|zh:维拉港|bi:Port Vila|fr:Port-Vila",VU,-17.73333,168.316667,2135171,
+Q36281,Roseau,Roseau,zh:羅索|ja:ロゾー,DM,15.3,-61.383333333,3575635,
+Q41699,Castries,Castries,zh:卡斯特里|ja:カストリーズ,LC,14.010833333,-60.989444444,3576812,
+Q269,Tashkent,Tashkent,ja:タシュケント|zh:塔什干|en-alias:Chach|en-alias:Shosh|en-alias:Binkath|en-alias:Choch|en-alias:Shash|en-alias:Tashkand|en-alias:Toshkent|uz:Toshkent,UZ,41.311111111,69.279722222,1484839,2216724
+Q1218,Jerusalem,Jerusalem,"zh:耶路撒冷|en-alias:Aelia Capitolina|en-alias:J'lem|ja:エルサレム|en-alias:Mint of Aelia Capitolina|he:ירושלים|ar:القدس",IL,31.776679,35.234156,281184,1381350
+Q1555,"Guatemala City","Guatemala City","en-alias:Guatemala|en-alias:City of Guatemala|en-alias:Guate|en-alias:Guatemala (Guatemala)|en-alias:New Guatemala of Assumption|en-alias:Nueva Guatemala de la Asunción|ja:グアテマラシティ|zh:瓜地馬拉市|es:Ciudad de Guatemala",GT,14.641666666,-90.513333333,3595529,67992
+Q1858,Hanoi,Hanoi,"en-alias:Tonkin|en-alias:Thang Long|en-alias:Dong Do|en-alias:Đại La|en-alias:Ha Noi|en-alias:Hà Nội|vi:Hà Nội|ja:ハノイ|zh:河內",VN,21.0245,105.84117,1581130,1903516
+Q1861,Bangkok,Bangkok,"en-alias:Bangkok, Thailand|en-alias:Krung Thep|en-alias:Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit|en-alias:Sia-Yut'hia|th:กรุงเทพมหานคร|ja:バンコク|zh:曼谷",TH,13.75,100.516666666,1609348,92277
+Q1865,"Kuala Lumpur","Kuala Lumpur","en-alias:KL|en-alias:Federal Territory of Kuala Lumpur|en-alias:K.L.|ms:Kuala Lumpur|ja:クアラルンプール|zh:吉隆坡",MY,3.147777777,101.695277777,1735161,2939672
+Q2471,Sanaa,Sanaa,en-alias:Sana|en-alias:Ṣanʿāʾ|en-alias:Sana'a|en-alias:San'a'|en-alias:Ṣanʻāʼ|ja:サヌア|zh:萨那|ar:صنعاء,YE,15.35,44.2,71137,9126077
+Q2933,Asunción,Asunción,en-alias:Assumption|en-alias:Asu|en-alias:Asuncion|ja:アスンシオン|es:Asunción|zh:亚松森|gn:Paraguay,PY,-25.28,-57.634444444,3439389,
+Q23438,Ashgabat,Ashgabat,en-alias:Konjikala|en-alias:'Ishqabad|en-alias:`Ishqabad|en-alias:`Ishqábád|en-alias:Ak-Gaudan|en-alias:Aschchabad|en-alias:Ashabad|en-alias:Ashkabad|en-alias:Ashkabat|en-alias:Ashqabad|en-alias:Askabad|en-alias:Askhabad|en-alias:Ishqabad|en-alias:Ishqabat|tk:Aşgabat|ja:アシガバート|zh:阿什哈巴德,TM,37.95,58.383333333,162183,7328329
+Q1850,"Phnom Penh","Phnom Penh",ja:プノンペン|km:ភ្នំពេញ|zh:金边,KH,11.569583333,104.921027777,1821306,2199033
+Q9347,Malé,Malé,"en-alias:Malé City|dv:މާލެ|ja:マレ|zh:馬累",MV,4.175,73.508333333,1282027,6599336
+Q9365,Dushanbe,Dushanbe,en-alias:Stalinabad|en-alias:Dyushambe|ja:ドゥシャンベ|zh:杜尚别|tg:Душанбе,TJ,38.573055555,68.786388888,1221873,
+Q10717,Georgetown,"Georgetown, Guyana","en-alias:Garden City of the Caribbean|en-alias:Georgetown, British Guiana|ja:ジョージタウン|zh:乔治敦",GY,6.805833333,-58.150833333,3378644,11210397
+Q3805,Amman,Amman,"en-alias:Philadelphia|en-alias:Ammon|en-alias:Aman|en-alias:Amman, Jordan|en-alias:Mint of Philadelphia|en-alias:ʿAmmān|ar:عَمَّان|zh:安曼|ja:アンマン",JO,31.95,35.933333333,250441,
+Q3826,Muscat,Muscat,en-alias:Muskat|en-alias:Maskat|ja:マスカット|zh:马斯喀特|ar:مسقط,OM,23.613888888,58.592222222,287286,3781239
+Q9326,Vientiane,Vientiane,"en-alias:Viangchan|en-alias:Bientani|en-alias:Nakhon Viangchan|en-alias:urban Vientiane|en-alias:Viang chan|en-alias:Vieṅ Čan|en-alias:Vien Chang|en-alias:Vienchan|en-alias:Vieng-Cæn|en-alias:Vieṅg-Čăn|en-alias:Viengchan|en-alias:Vientane|en-alias:Vyentyan|en-alias:Wei-t'ien|en-alias:Wiangcan|en-alias:Wīangčhan|lo:ວຽງຈັນ|zh:永珍|ja:ヴィエンチャン",LA,17.98,102.63,1651944,6979808
+Q31026,"Yaren District",Yaren,en-alias:Yaren|en-alias:Makwa|en-alias:Moqua|ja:ヤレン地区|zh:亞倫區|na:Yaren,NR,-0.5477,166.920867,2110418,
+Q37400,Naypyidaw,Naypyidaw,"en-alias:Nay Pyi Taw|en-alias:Naypyitaw|ja:ネピドー|zh:奈比多|my:နေပြည်တော်မြို့",MM,19.7475,96.115,6611854,5996482
+Q34692,Kingston,"Kingston, Jamaica","en-alias:Kingston, Jamaica|en-alias:Kingston, Surrey|jam:Kinston|ja:キングストン|zh:金斯敦",JM,17.971388888,-76.793055555,3489854,
+Q34820,"Santo Domingo","Santo Domingo","en-alias:San Domingo|en-alias:Santo Domingo de Guzman|en-alias:Santo Domingo, Dominican Republic|ja:サント・ドミンゴ|zh:圣多明各|es:Santo Domingo",DO,18.4625,-69.936111111,3492908,
+Q38834,Nukuʻalofa,Nukuʻalofa,en-alias:Nuku'alofa|zh:努库阿洛法|ja:ヌクアロファ|to:Nukuʻalofa,TO,-21.1343401,-175.201808,4032402,
+Q132676,Mamoudzou,Mamoudzou,en-alias:Mambutzou|en-alias:Mamoutzou|en-alias:Mamutzu|en-alias:Momoju|ja:マムズ|zh:马穆楚|fr:Mamoudzou,YT,-12.781388888,45.231666666,921815,3366531
+Q132679,Willemstad,Willemstad,en-alias:Williamtown|en-alias:Willemtown|ja:ウィレムスタッド|zh:威廉斯塔德|nl:Willemstad|pap:Willemstad,CW,12.108,-68.935,3513090,11905868
+Q167024,Basse-Terre,Basse-Terre,"en-alias:Basse Terre|en-alias:Bastè|zh:巴斯特尔|ja:バステール|fr:Basse-Terre",GP,15.996944444,-61.732777777,3579732,278979
+Q172996,"George Town","George Town, Cayman Islands","en-alias:Georgetown|en-alias:George Town, Cayman Islands|ja:ジョージタウン|zh:喬治敦",KY,19.296388888,-81.381666666,3580661,13777970
+Q131546626,Managua,,"en-alias:Managua|en-alias:Santiago de Managua|en-alias:Managua (City)|en-alias:City of Managua (City)|en-alias:City of Managua|en-alias:Managua City|ja:マナグア|zh:马那瓜|es:Managua",NI,12.154680555,-86.273725,3617763,
+Q3110,"San Salvador","San Salvador","es:San Salvador|zh:聖薩爾瓦多|ja:サンサルバドル",SV,13.697597222,-89.191155555,3583361,6462027
+Q3561,Algiers,Algiers,"ar:الجزائر العاصمة|ja:アルジェ|zh:阿爾及爾",DZ,36.776388888,3.058611111,2507480,
+Q3861,Doha,Doha,ja:ドーハ|zh:多哈|ar:الدوحة,QA,25.286111111,51.529444444,290030,
+Q34261,Port-au-Prince,Port-au-Prince,ht:Pòtoprens|fr:Port-au-Prince|ja:ポルトープランス|zh:太子港,HT,18.546944444,-72.340277777,3718427,387318
+Q35381,Colombo,Colombo,si:කොළඹ|ta:கொழும்பு|ja:コロンボ|zh:科伦坡,LK,6.926666666,79.860555555,1248991,16132
+Q36260,Apia,Apia,sm:Apia|ja:アピア|zh:阿皮亚,WS,-13.833333333,-171.833333333,4035413,
+Q36526,"Port Moresby","Port Moresby","ja:ポートモレスビー|tpi:Pot Mosbi|zh:莫尔斯比港",PG,-9.478888888,147.149444444,2088122,
+Q38807,Suva,Suva,fj:Suva|hif:Suva|ja:スバ|zh:蘇瓦,FJ,-18.126666666,178.44,2198148,
+Q40921,Honiara,Honiara,ja:ホニアラ|zh:霍尼亚拉,SB,-9.433333,159.95,2108502,2536278
+Q41295,Basseterre,Basseterre,zh:巴斯特尔|ja:バセテール,KN,17.298333333,-62.734166666,3575551,
+Q41474,Kingstown,Kingstown,zh:金斯敦|ja:キングスタウン,VC,13.15527,-61.22742,3577887,
+Q41963,"Sri Jayawardenepura Kotte","Sri Jayawardenepura Kotte","ja:スリジャヤワルダナプラコッテ|zh:斯里賈亞瓦德納普拉科特|si:ශ්රී ජයවර්ධනපුර කෝට්ටේ|ta:கோட்டே",LK,6.9,79.916388888,1238992,
+Q170482,Avarua,Avarua,ja:アバルア|zh:阿瓦鲁阿,CK,-21.207,-159.771,4035715,
+Q846048,Dzaoudzi,Dzaoudzi,ja:ザウジ|zh:藻德济|fr:Dzaoudzi,YT,-12.788333333,45.2725,921900,3366527
+Q61,"Washington, D.C.","Washington, D.C.","ja:ワシントンD.C.|en-alias:City of Washington, D.C.|en-alias:Washington City, D.C.|en-alias:Nation's Capital (D.C.)|en-alias:Federal City (D.C.)|en-alias:The District|en-alias:D.C.|en-alias:District of Columbia|zh:華盛頓哥倫比亞特區|en-alias:D.C. Washington|en-alias:Washington, District of Columbia|es:Washington D. C.|haw:Wakinekona Dēsē|sm:Uasigitone D.C.",US,38.895,-77.036666666,11789030,5396194
+Q239,Brussels,"City of Brussels","zh:布鲁塞尔|ja:ブリュッセル市|en-alias:City of Brussels|en-alias:Brussels (municipality)|en-alias:Brussels City|nl:Brussel|fr:Bruxelles|de:Brüssel",BE,50.846666666,4.351666666,2800866,58274
+Q727,Amsterdam,Amsterdam,"en-alias:Mokum|en-alias:Amsterdam, Netherlands|en-alias:A'dam|en-alias:Amsterdam, NL|en-alias:Amsterdam, North Holland|ja:アムステルダム|zh:阿姆斯特丹|nl:Amsterdam",NL,52.366666666,4.883333333,2759794,271110
+Q1490,Tokyo,Tokyo,"en-alias:Tokio|en-alias:Edo|en-alias:Tokei|en-alias:Tokyo, Japan|en-alias:Tokyo Prefecture|en-alias:Jedo|en-alias:Tôkyô|en-alias:Tokyo (Japan)|en-alias:Tokyo Metropolis|en-alias:Tokyo Metropolitan prefecture|en-alias:Tokyo-to|en-alias:Tôkyô-to|en-alias:Tōkyō-to|en-alias:Yedo|ja:東京都|zh:東京都",JP,35.689444444,139.691666666,1850144,1543125
+Q1754,Stockholm,Stockholm,sv:Stockholm|en-alias:Sthlm|en-alias:STHLM|ja:ストックホルム|zh:斯德哥尔摩,SE,59.329444444,18.068611111,2673730,
+Q1930,Ottawa,Ottawa,"en-alias:City of Ottawa|en-alias:Ottawa, ON|en-alias:Ottawa, Ontario|fr:Ottawa|ja:オタワ|zh:渥太華",CA,45.424722222,-75.695,6094817,4136816
+Q1963,Khartoum,Khartoum,en-alias:Khartum|ja:ハルツーム|zh:喀土穆|ar:الخرطوم,SD,15.60308,32.52654,379252,
+Q2449,Mogadishu,Mogadishu,"en-alias:Hamar|en-alias:Xamar|en-alias:Maqadīshū|en-alias:Mogadishu, Somalia|en-alias:The Seat of the Shah|ja:モガディシュ|zh:摩加迪休|so:Muqdisho|ar:مقديشو",SO,2.039166666,45.341944444,53654,
+Q3551,Rabat,Rabat,en-alias:Rabbat|ar:الرباط|zgh:ⵕⵕⴱⴰⵟ|ja:ラバト|zh:拉巴特,MA,34.021111111,-6.841388888,2538475,2799215
+Q3604,Djibouti,"Djibouti City","en-alias:Djibouti City|en-alias:Djibouti (city)|fr:Djibouti|ar:جيبوتي|zh:吉布地市|ja:ジブチ市",DJ,11.595,43.148055555,223817,3725245
+Q3642,Asmara,Asmara,en-alias:Asmera|ar:أسمرة|ja:アスマラ|zh:阿斯马拉|ti:ኣስመራ,ER,15.333333333,38.916666666,343300,
+Q3859,Kigali,Kigali,"en-alias:Kigali City|en-alias:City of Kigali|ja:キガリ|zh:吉佳利|sw:Kigali|fr:Kigali|rw:Kigali",RW,-1.9525,30.115,202061,1708283
+Q3897,Luanda,Luanda,"en-alias:Loanda|en-alias:Loanda, Angola|en-alias:Luanda, Angola|en-alias:Saint Paul of Loanda|en-alias:Saint Paul of Luanda|en-alias:São Paulo da Assunção de Loanda|en-alias:Sao Paulo de Loanda|en-alias:São Paulo de Loanda|en-alias:Sao Paulo, Angola|en-alias:São Paulo, Angola|en-alias:St Paul of Loanda|en-alias:St Paul of Luanda|en-alias:St. Paul of Loanda|en-alias:St. Paul of Luanda|ja:ルアンダ|zh:罗安达|pt:Luanda",AO,-8.815,13.23,2240449,11704226
+Q3901,Moroni,"Moroni, Comoros","en-alias:Moroni, Comoros|zh:莫洛尼|ja:モロニ|ar:موروني|fr:Moroni",KM,-11.703611111,43.253611111,921772,
+Q3935,Windhoek,Windhoek,en-alias:Windhuk|en-alias:Otjomuise|en-alias:Windhök|en-alias:ǀAi-ǁGams|ja:ウィントフック|zh:温得和克,NA,-22.57,17.083611111,3352136,8650326
+Q131243,Oranjestad,Oranjestad,"en-alias:Oranjestad, Aruba|ja:オラニエスタッド|zh:奥腊涅斯塔德|nl:Oranjestad|pap:Oranjestad",AW,12.518611111,-70.035833333,3577154,14034189
+Q167551,Gitega,Gitega,en-alias:Kitega|ja:ギテガ|zh:基特加|fr:Gitega|rn:Gitega,BI,-3.428333333,29.925,426272,
+Q174262,"Saint Peter Port","Saint Peter Port","en-alias:Parish of St Peter Port|ja:セント・ピーター・ポート|zh:圣彼得港|fr:Saint-Pierre-Port",GG,49.46,-2.55194,6417228,
+Q81621,Fort-de-France,Fort-de-France,"en-alias:Fodfwans|en-alias:Fort de France|en-alias:Fort of France|en-alias:Fort-Royal|ja:フォール＝ド＝フランス|zh:法兰西堡|fr:Fort-de-France",MQ,14.6,-61.066666666,6690660,290031
+Q30985,Hamilton,"Hamilton, Bermuda","en-alias:Hamilton, Bermuda|ja:ハミルトン|zh:哈密尔顿",BM,32.295,-64.783055555,3573198,2833628
+Q30990,Plymouth,"Plymouth, Montserrat","en-alias:Plymouth, Montserrat|ja:プリマス|zh:普利茅斯",MS,16.706416666,-62.215838888,3578069,
+Q31006,Brades,Brades,"en-alias:Brades Estate|ja:ブレイズ|zh:布莱兹",MS,16.792777777,-62.210555555,7266440,
+Q41211,"San Juan","San Juan, Puerto Rico","en-alias:San Juan, Puerto Rico|en-alias:San Juan Bautista|en-alias:San Juan, PR|en-alias:San Juan Bautista de Puerto Rico|en-alias:San Juan de Puerto Rico|en-alias:San Juan Municipio|en-alias:San Juan PR|ja:サン・フアン|zh:圣胡安|es:San Juan",PR,18.465277777,-66.116666666,4568127,4468264
+Q51681,"Charlotte Amalie","Charlotte Amalie, U.S. Virgin Islands","en-alias:Charlotte Amalie, U.S. Virgin Islands|en-alias:Charlotte Amalie, American Virgin Islands|en-alias:Charlotte Amalie, St. Thomas, U.S. Virgin Islands|en-alias:Charlotte Amalie, United States Virgin Islands|en-alias:Taphus|ja:シャーロット・アマリー|zh:夏洛特阿马利亚",VI,18.35,-64.95,4795467,255299
+Q179431,"Road Town","Road Town","en-alias:Road Harbour Town|en-alias:Road Town, British Virgin Islands|ja:ロードタウン|zh:罗德城",VG,18.433333333,-64.616666666,3577430,
+Q1140136,"Ciudad de la Paz","Ciudad de la Paz","en-alias:Oyala|ja:ラパス|zh:拉巴斯城|es:Ciudad de la Paz|pt:Ciudad de la Paz|fr:Ciudad de la Paz",GQ,1.591666666,10.822222222,2306898,12719613
+Q1947,Juba,Juba,ja:ジュバ|zh:朱巴,SS,4.853888888,31.5825,373303,
+Q3572,Tunis,Tunis,ar:تونس|ja:チュニス|zh:突尼斯市,TN,36.800833333,10.18,2464470,
+Q2807,Madrid,Madrid,ja:マドリード|zh:马德里|es:Madrid,ES,40.416944444,-3.703333333,6359304,5326784
+Q3718,Dakar,Dakar,wo:Ndakaaru|fr:Dakar|ja:ダカール|zh:達喀爾,SN,14.672555555,-17.432,2253354,
+Q3703,Bamako,Bamako,zh:巴馬科|ja:バマコ|bm:Bamakɔ|ff:Bamako,ML,12.645833333,-7.992222222,2460594,
+Q3739,Bissau,Bissau,zh:比绍|ja:ビサウ|pt:Bissau,GW,11.86,-15.583333333,2374776,
+Q3751,Praia,Praia,pt:Praia|zh:普拉亚|ja:プライア,CV,14.917719444,-23.509155555,3374333,
+Q3844,Brazzaville,Brazzaville,zh:布拉柴维尔|fr:Brazzaville|ja:ブラザヴィル,CG,-4.269444444,15.271111111,2260535,16370691
+Q3909,Maseru,Maseru,ja:マセル|zh:马塞卢|st:Maseru,LS,-29.31,27.48,932505,
+Q34112,Gustavia,Gustavia,ja:グスタビア|zh:古斯塔维亚|fr:Gustavia,BL,17.898611111,-62.849166666,3579132,
+Q51678,"Pago Pago","Pago Pago, American Samoa","zh:帕果帕果|ja:パゴパゴ|es:Pago Pago|sm:PagoPago",AS,-14.279444444,-170.700555555,5881576,253733
+Q130800,Papeete,Papeete,fr:Papeete|ja:パペーテ|zh:帕皮提,PF,-17.539722222,-149.568888888,4033936,5829526
+Q101418,Lobamba,Lobamba,zh:洛班巴|ja:ロバンバ|ss:Lobamba,SZ,-26.44648,31.206411,935048,
+Q49755159,Saipan,,,MP,15.21233,145.7545,7828758,
+Q1748,Copenhagen,Copenhagen,"en-alias:CPH|en-alias:KBH|en-alias:Copenhagen, Denmark|en-alias:Hafn|en-alias:Kobenhavn|en-alias:Köbenhavn|en-alias:Kbh.|en-alias:Kopenhagen|da:København|ja:コペンハーゲン|zh:哥本哈根",DK,55.676111111,12.568888888,2618425,2192363
+Q1781,Budapest,Budapest,"en-alias:Budín|en-alias:Pest|en-alias:Budapest, Hungary|en-alias:Buda|en-alias:Budim|en-alias:Ofen|en-alias:Alt-Ofen|en-alias:Buda Pest|en-alias:Buda-Pest|en-alias:Buda-Pesth|en-alias:Budapešť|en-alias:Budapesta|en-alias:Budapeszt|en-alias:Budon|en-alias:Pešť|en-alias:Pešta|ja:ブダペスト|zh:布达佩斯|hu:Budapest",HU,47.498333333,19.040833333,3054643,37244
+Q1410,Gibraltar,Gibraltar,zh:直布羅陀|ja:ジブラルタル|en-alias:gi|en-alias:Gib|en-gb:Gibraltar,GI,36.14,-5.35,2411585,1278736
+Q1461,Manila,Manila,"ja:マニラ|en-alias:City of Manila|en-alias:Pearl of the Orient|en-alias:Queen City of the Pacific and others|zh:马尼拉市",PH,14.595833333,120.977222222,1701668,103703
+Q1354,Dhaka,Dhaka,"en-alias:Dacca|en-alias:Dhaka City|ja:ダッカ|bn:ঢাকা|zh:达卡市",BD,23.728888888,90.394444444,1185241,3921322
+Q3799,Porto-Novo,Porto-Novo,en-alias:Ajashe|en-alias:Hogbonu|zh:波多诺伏|ja:ポルトノボ|fr:Porto-Novo,BJ,6.483333333,2.616666666,2392087,
+Q3808,Yaoundé,Yaoundé,"en-alias:Yaounde|en-alias:Ongola|en-alias:Yaounde, Cameroon|en-alias:Yaoundé, Cameroon|ja:ヤウンデ|zh:雅温得|fr:Yaoundé",CM,3.857777777,11.518055555,2220957,2746229
+Q3825,Libreville,Libreville,"en-alias:Libreville, Gabon|fr:Libreville|zh:利伯维尔|ja:リーブルヴィル",GA,0.407777777,9.440277777,2399697,
+Q3838,Kinshasa,Kinshasa,en-alias:Leopoldstad|ja:キンシャサ|zh:金沙萨|fr:Kinshasa,CD,-4.321944444,15.311944444,2314302,5646651
+Q3866,Dodoma,Dodoma,"en-alias:Dodoma City|ja:ドドマ|zh:多多马|sw:Dodoma",TZ,-6.1835,35.746,160196,
+Q3889,Maputo,Maputo,"en-alias:Lourenço Marques|en-alias:Cam Phumo|pt:Maputo|ja:マプト|zh:马普托",MZ,-25.968888888,32.573333333,1040652,
+Q3904,Mbabane,Mbabane,en-alias:Mbabané|ja:ムババーネ|zh:姆巴巴内|ss:ÉMbábáne,SZ,-26.316666666,31.133333333,934985,
+Q3915,Antananarivo,Antananarivo,en-alias:Analamanga|en-alias:Iarivo|en-alias:Tananarive|mg:Antananarivo|fr:Antananarivo|ja:アンタナナリボ|zh:塔那那利佛,MG,-18.91,47.525,1070940,
+Q3674,Niamey,Niamey,"ja:ニアメ|zh:尼亞美|en-alias:Niamey Urban Community|ha:Niamey",NE,13.515,2.1175,2440485,3218804
+Q1842,Luxembourg,"Luxembourg City","en-alias:Luxemburg|en-alias:City of Luxembourg|en-alias:Luxembourg City|zh:卢森堡市|ja:ルクセンブルク市|fr:Luxembourg|de:Luxemburg|lb:Lëtzebuerg",LU,49.611388888,6.13,2960316,407489
+Q3579,Tripoli,"Tripoli, Libya",en-alias:Tarabulus|ja:トリポリ|zh:的黎波里|ar:طرابلس|it:Tripoli,LY,32.8875,13.1875,2210247,5466235
+Q3919,Gaborone,Gaborone,en-alias:Gabs|en-alias:Gaberones|en-alias:Motse-Mshate|ja:ハボローネ|zh:嘉柏隆里,BW,-24.656944444,25.908611111,933773,17349208
+Q3929,"Port Louis","Port Louis",en-alias:Port-Louis|en-alias:Polwi|en-alias:Porlwi|ja:ポートルイス|zh:路易港|fr:Port-Louis,MU,-20.161944444,57.498888888,934154,
+Q3688,Nouakchott,Nouakchott,"en-alias:Capital of Mauritania|en-alias:Nawakshut|en-alias:Nawākshūṭ|en-alias:Nouakchot|en-alias:Nouakchott, Mauritania|en-alias:Noukchott|en-alias:Nuwākshūṭ|ja:ヌアクショット|zh:努瓦克肖特|ar:نواكشوط|fr:Nouakchott",MR,18.08581,-15.9785,2377450,
+Q3726,Banjul,Banjul,"en-alias:Bathurst|en-alias:City of Banjul|ja:バンジュール|zh:班珠尔",GM,13.453055555,-16.5775,2413876,3214211
+Q3940,Victoria,"Victoria, Seychelles","en-alias:Port Victoria|en-alias:Victoria, Seychelles|zh:維多利亞|ja:ヴィクトリア|fr:Victoria",SC,-4.623611111,55.454444444,241131,
+Q9270,Thimphu,Thimphu,en-alias:Thimpu|en-alias:ཐིམ་ཕུ་|ja:ティンプー|zh:廷布|dz:ཐིམ་ཕུུུུ,BT,27.47135,89.63367,1252416,9330372
+Q9279,"Bandar Seri Begawan","Bandar Seri Begawan","en-alias:BSB|en-alias:Bandar|en-alias:Seri Begawan|en-alias:Bandar Brunei|en-alias:Brunei Town|ja:バンダルスリブガワン|zh:斯里巴加灣市|ms:Bandar Seri Begawan",BN,4.916666666,114.916666666,1820906,8748136
+Q10704,Tórshavn,Tórshavn,en-alias:Thorshavn|en-alias:Torshavn|zh:托爾斯港|ja:トースハウン|da:Thorshavn|fo:Tórshavn,FO,62.00981,-6.77135,2611396,2098985
+Q18569,Douglas,"Douglas, Isle of Man","en-alias:Doolish|en-alias:Douglas, Isle of Man|gv:Doolish|ja:ダグラス|zh:道格拉斯",IM,54.15,-4.4775,3042237,1061138
+Q30963,Kingston,"Kingston, Norfolk Island","en-alias:Kingston, Norfolk Island|ja:キングストン|zh:金斯敦",NF,-29.05,167.966666666,2161314,
+Q47045,Saint-Denis,"Saint-Denis, Réunion","en-alias:Saint Denis, Réunion|en-alias:Saint-Denis de La Réunion|en-alias:Saint-Denis-de-la-Réunion|ja:サン＝ドニ|zh:圣但尼|fr:Saint-Denis",RE,-20.878888888,55.448055555,935264,192468
+Q3733,Conakry,Conakry,zh:科納克里|ja:コナクリ|fr:Conakry,GN,9.509166666,-13.712222222,2422465,3731500
+Q3748,Monrovia,Monrovia,zh:蒙羅維亞|ja:モンロビア,LR,6.310555555,-10.804722222,2274895,
+Q3768,Yamoussoukro,Yamoussoukro,zh:亚穆苏克罗|ja:ヤムスクロ|fr:Yamoussoukro,CI,6.816111111,-5.274166666,2279755,19619232
+Q3780,Freetown,Freetown,ja:フリータウン|zh:弗里敦,SL,8.487222222,-13.235555555,2409306,
+Q3787,Abuja,Abuja,ja:アブジャ|zh:阿布贾,NG,9.055555555,7.491388888,2352778,
+Q3894,Kampala,Kampala,sw:Kampala|zh:坎帕拉|ja:カンパラ,UG,0.313611111,32.581111111,232422,10546821
+Q3876,Lilongwe,Lilongwe,zh:利隆圭|ja:リロングウェ|ny:Lilongwe|tum:Lilongwe,MW,-13.986388888,33.768055555,927967,
+Q3881,Lusaka,Lusaka,zh:路沙卡|ja:ルサカ,ZM,-15.416666666,28.283333333,909137,
+Q3932,"São Tomé","São Tomé","pt:São Tomé|ja:サントメ|zh:圣多美",ST,0.3375,6.728333333,2410763,
+Q34205,"Cockburn Town","Cockburn Town",zh:科伯恩城|ja:コックバーンタウン,TC,21.460277777,-71.141388888,3576994,
+Q30958,Philipsburg,"Philipsburg, Sint Maarten",ja:フィリップスブルフ|zh:菲利普斯堡|nl:Philipsburg,SX,18.024166666,-63.043333333,3513392,14034534
+Q30994,"The Valley","The Valley, Anguilla",zh:瓦利|ja:バレー,AI,18.220833333,-63.051666666,3573374,
+Q1761,Dublin,Dublin,"ja:ダブリン|en-alias:City of Dublin|en-alias:Dublin city|en-alias:Dublin, Ireland|zh:都柏林|ga:Baile Átha Cliath",IE,53.349722222,-6.260277777,2964574,1109531
+Q3777,Ouagadougou,Ouagadougou,en-alias:Ouaga|en-alias:Kumbee-Tenga|en-alias:Wagadugu|ja:ワガドゥグー|zh:瓦加杜古|fr:Ouagadougou|mos:Waogdgo,BF,12.368611111,-1.5275,2357048,
+Q3792,Lomé,Lomé,"en-alias:Lome|en-alias:Lome, Togo|en-alias:Lomé, Togo|ja:ロメ|zh:洛美|fr:Lomé",TG,6.13,1.215833333,2365267,6607308
+Q3921,Harare,Harare,"en-alias:Fort Salisbury|en-alias:Salisbury, Rhodesia|en-alias:Salisbury, Zimbabwe|ja:ハラレ|zh:哈拉雷|ny:Harare|sn:Harare|ve:Harare",ZW,-17.829166666,31.052222222,890298,
+Q12245,Stanley,"Stanley, Falkland Islands","en-alias:Stanley Harbour|en-alias:Port Stanley|en-gb:Stanley|ja:スタンリー|zh:斯坦利",FK,-51.693861,-57.849556,3426691,
+Q30980,"Flying Fish Cove","Flying Fish Cove","en-alias:Settlement|en-alias:The Settlement|ja:フライング・フィッシュ・コーブ|zh:飞鱼湾",CX,-10.421666666,105.678055555,2078127,
+Q30988,Hagåtña,"Hagåtña, Guam","en-alias:Agaña|en-alias:Agaña, Guam|en-alias:Hagatna|en-alias:Hagatña|en-alias:Hagatna, GU|en-alias:Hagatna, Guam|en-alias:San Ignacio de Agaña|ja:ハガニア|zh:阿加尼亚|es:Agaña|ch:Hagåtña",GU,13.483333333,144.75,4044012,253788
+Q25270,Pristina,Pristina,en-alias:Prishtina|en-alias:Priština|en-alias:Prishtinë|en-alias:Priştina|ja:プリシュティナ|zh:普里什蒂纳|sq:Prishtina|sr:Приштина,XK,42.666666666,21.166666666,786714,19425413
+Q48329,Mariehamn,Mariehamn,"en-alias:Maarianhamina|en-alias:Mariehamn (Finland)|sv:Mariehamn|zh:玛丽港|ja:マリエハムン|fi:Maarianhamina",AX,60.09861111,19.94444444,3041733,2297665
+Q3832,Bangui,Bangui,"fr:Bangui|sg:Kötä gbätä tî Bangî|ja:バンギ|zh:班基",CF,4.37325,18.562833333,2389853,
+Q44401,Cayenne,Cayenne,fr:Cayenne|ja:カイエンヌ|zh:卡宴,GF,4.938611111,-52.335,3382160,1663791

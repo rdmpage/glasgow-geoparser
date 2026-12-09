@@ -1,0 +1,487 @@
+wikidata_id,name,enwiki_title,alternate_names,country_code,latitude,longitude,geonames_id,osm_id
+Q398,Bahrain,Bahrain,"ja:バーレーン|zh:巴林|en-alias:bh|en-alias:Bahrein Islands|en-alias:Dawlat al-Bahrain|en-alias:ISO 3166-1:BH|en-alias:Kingdom of Bahrain|en-alias:Mamlakat al-Baḥrayn|ar:البحرين",BH,26.0675,50.551111,290291,378734
+Q1243835,"Los Monjes Archipelago","Los Monjes Archipelago","en-alias:Islas Los Monjes|ja:ロス・モンヘ諸島|zh:洛斯蒙赫斯群島|es:archipiélago Los Monjes",VE,12.43333333,-70.88333333,3633911,
+Q1252239,"Hochelaga Archipelago","Hochelaga Archipelago","en-alias:Archipel d'Hochelaga|en-alias:Montreal Islands|ja:オシュラガ諸島|zh:霍切拉加群岛|fr:archipel d'Hochelaga",CA,45.5494,-73.6506,5886711,
+Q6745123,"Malvinas Islands","Malvinas Islands (Chile)","en-alias:Islas Malvinas|es:Islas Malvinas",CL,-46.62207,-72.527198,3880788,
+Q6849948,"Mikkelsen Islands","Mikkelsen Islands",en-alias:Mikkelsen|zh:米克爾森群島,,-67.632,-68.16,6638091,
+Q5765,"Balearic Islands","Balearic Islands","zh:巴利阿里群島|en-alias:Balearic Isles|en-alias:Islas baleares|ja:バレアレス諸島|es:Islas Baleares",ES,39.5,3.0,2521384,348981
+Q10096,"Anambas Islands","Kepulauan Anambas","ja:アナンバス諸島|zh:阿南巴斯群島|en-alias:Anamba Islands|en-alias:Anambas Eilanden|en-alias:Anambas Islands|en-alias:hmu keaa xnam bas|en-alias:Noordoostelijke Groep|en-alias:หมู่เกาะอนัมบัส|id:Kepulauan Anambas",ID,3.1,105.666666666,1651441,
+Q514070,Andros,"Andros, The Bahamas","ja:アンドロス島|zh:安德罗斯岛|en-alias:Andros Island|en-alias:Andros, Bahamas",BS,24.45,-77.9,3572908,
+Q583716,"Hermite Islands","Hermite Islands","ja:エルミテ諸島|zh:赫米特群島|es:Islas Hermite",CL,-55.8333,-67.4167,3888099,5405284
+Q593783,"Rimsky-Korsakov Archipelago","Rimsky-Korsakov Archipelago","ja:リムスキー=コルサコフ諸島|zh:里姆斯基柯薩科夫群島|ru:Архипелаг Римского-Корсакова",RU,42.7,131.433333333,2017440,
+Q599570,"Caicos Islands","Caicos Islands",zh:凱科斯群島|en-alias:Caicos,TC|GB,21.65323056,-71.89373056,3577034,
+Q300789,"Aagaard Islands","Aagaard Islands","en-alias:Bjarne Aagaard Islands|en-alias:Ostrova B'yarne-Ogor|zh:埃格德群島",,-65.85,53.666666666,6630499,
+Q304371,"Abaco Islands","Abaco Islands","en-alias:Abaco and Cays|en-alias:Abaco Island|en-alias:Abacos|ja:アバコ諸島|zh:阿巴科群岛",BS,26.466666666,-77.083333333,3572947,
+Q304679,"Palmer Archipelago","Palmer Archipelago","en-alias:Palmer|en-alias:Antarctic Archipelago|en-alias:Antarktiske Arkipel|en-alias:Archipielago Palmer|en-alias:Archipiélago Palmer|en-alias:Palmer Inseln|ja:パルマー諸島|zh:帕默群島",,-64.19524,-62.85445,6622859,
+Q331529,"Abrolhos Archipelago","Abrolhos Archipelago","en-alias:Arquipélago dos Abrolhos|ja:アブロリョス諸島|zh:阿布羅柳斯群島|pt:Abrolhos",BR,-17.97122,-38.70028,3473229,1283336
+Q27088,"Savage Islands","Savage Islands","en-alias:Selvagens (Portugal archipelago)|ja:セルヴァージェンス諸島|zh:萨维奇群岛|pt:Ilhas Selvagens",PT,30.1463,-15.864389,2263082,4784351
+Q472207,"Amirante Islands","Amirante Islands","ja:アミラント諸島|zh:阿米蘭特群島|en-alias:Amirantes|fr:îles Amirante",SC,-6.0,53.06667,241289,21095995
+Q511957,"Phi Phi Islands","Phi Phi Islands","ja:ピーピー諸島|zh:披披群岛|en-alias:Ko Phi Phi|th:หมู่เกาะพีพี",TH,7.733333333,98.766666666,1151400,6099530
+Q513565,"Galite Islands","Galite Islands","ja:ガリテ諸島|zh:格利特群島|en-alias:Archipel De La Galite|ar:أرخبيل جالطة",TN,37.526944444,8.928611111,2469631,2609871
+Q600466,"Ritchie's Archipelago","Ritchie's Archipelago","ja:リッチー群島|zh:里奇群島|hi:रिची द्वीपसमूह",IN,12.1,93.0,1258122,
+Q608379,"Fournoi islands","Fournoi Korseon","ja:フルニ・コルセオン|zh:富爾尼群島|en-alias:Fournoi Korseon|el:Φούρνοι Ικαρίας",GR,37.566666666,26.5,262262,
+Q1236059,Jentilez,Jentilez,ja:セット＝イル|zh:七岛群岛|fr:Sept-Îles,FR,48.897222222,-3.473055555,2999604,
+Q1240906,"Rowley Shoals","Rowley Shoals",zh:羅利群礁,AU,-17.350638888,119.366455555,2062154,9066717
+Q344617,"Acteon Group","Acteon Group","zh:阿克蒂恩环礁群|en-alias:Groupe Actéon|fr:Groupe Actéon",PF|FR,-21.333333333,-136.5,4030689,6063135
+Q378556,Palagruža,Palagruža,ja:パラグルジャ|zh:帕拉格魯扎島|en-alias:Pelagosa|hr:Palagruža,HR,42.392376666,16.259494722,3193700,
+Q1248991,"Gymnesian Islands","Gymnesian Islands","ja:ジムネジアス群島|es:Islas Gimnesias",ES,39.616666666,2.983333333,,
+Q1332426,"Los Testigos Islands","Los Testigos Islands","ja:Los Testigos島|zh:濱海群島|es:Archipiélago Los Testigos",VE,11.3799,-63.1221,3633619,
+Q1333790,"Gotō Islands","Gotō Islands",ja:五島列島|zh:五島列島,JP,32.9,129.05,1863522,6663284
+Q1348763,"Magdalen Islands","Magdalen Islands","ja:マドレーヌ諸島|zh:马德莱娜群岛|fr:îles de la Madeleine",CA,47.448333333,-61.752222222,5981953,20063429
+Q1349991,"Hermit Islands","Hermit Islands",ja:ハーミット諸島|zh:赫爾密特群島,PG,-1.523333333,145.065833333,2096190,
+Q5951207,Huvudskär,Huvudskär,zh:头礁|sv:Huvudskär,SE,58.967883858,18.561102274,2704089,
+Q6083757,"Islands of Shanghai","Islands of Shanghai",ja:上海市の島|zh:上海群岛,CN,31.6619,121.478,,
+Q6424147,"Ko Kra","Ko Kra",zh:猫岛|th:เกาะกระ,TH,8.396944444,100.736944444,1609470,
+Q6503051,"Law Islands","Law Islands",zh:羅群島,,-67.25111,59.08361,6636746,
+Q6707049,"Lyall Islands","Lyall Islands",zh:萊爾群島,,-70.68333,167.33333,6637276,
+Q6083803,"Islas Chimanas","Islas Chimanas","es:Islas Chimanas",VE,10.28452,-64.62228,3645773,
+Q6586999,"Caesarea Islands","Caesarea Islands","he:איי חוף קיסריה",IL,32.505027777,34.890972222,,
+Q5946905,"Huron Islands","Huron Islands",,US,46.9567,-87.9792,4996865,
+Q6368086,"Karakaralong Islands","Karakaralong Islands",,ID,4.1549902,126.7696665,,
+Q6721784,"MacCormaig Isles","MacCormaig Isles",,GB,55.917239,-5.719329,,
+Q27601,"Joinville Island group","Joinville Island group",ja:ジョインビル諸島|zh:茹安維爾群島,,-63.25,-55.75,6635745,
+Q29460,"Senkaku Islands","Senkaku Islands","ja:尖閣諸島|zh:釣魚台列嶼|en-alias:Senkaku|en-alias:Pinnacle Islands|en-alias:Diaoyu Dao|en-alias:Diaoyu Islands|en-alias:Tiaoyutai Islands|en-alias:Tiauyutai Islands|zh-cn:钓鱼岛及其附属岛屿|zh-tw:釣魚臺列嶼",TW|JP|CN,25.745,123.485,8738611,3445960
+Q634740,"Comoros Islands","Comoro Islands","en-alias:Comoro Islands|en-alias:Comoros|ja:コモロ諸島|zh:科摩罗群岛|fr:archipel des Comores|ar:جزر القمر",YT|KM|FR,-12.2,44.25,921930,7174449
+Q639648,"Dahlak Archipelago","Dahlak Archipelago","en-alias:Dahlaq Islands|ja:ダフラク諸島|zh:達赫拉克群島|ar:أرخبيل دهلك",ER,15.833333333,40.2,340218,
+Q640228,"Houtman Abrolhos","Houtman Abrolhos","en-alias:Abrolhos Islands|en-alias:Houtman Abrolhos, Western Australia|en-alias:Houtman Abrolhos, Western Australia, Australia|en-alias:Houtman Rocks|ja:フートマン・アブロラス諸島|zh:霍特曼 阿布洛霍斯",AU,-28.716666666,113.783333333,2069568,11689961
+Q643715,"Islas Marías","Islas Marías","en-alias:Islas Tres Marías|en-alias:Islas Marias|ja:マリアス諸島|zh:瑪麗亞群島|es:Islas Marías|nah:Marías Tlālhuāctli",MX,21.479166666,-106.455555555,3981079,9622058
+Q609255,"Matsu Islands","Matsu Islands","ja:馬祖島|zh:馬祖列島|szy:Ma-cu kasikac a subal|zh-tw:馬祖列島",TW,26.15,119.933333333,6724655,12109258
+Q610364,"Hen and Chicken Islands","Hen and Chicken Islands","zh:母鸡小鸡岛|en-alias:Hen and Chickens|en-alias:Hen and Chickens Islands|mi:Marotere",NZ,-35.933333333,174.733333333,2190076,
+Q611007,"Broughton Archipelago","Broughton Archipelago","ja:ブロートン群島|zh:布洛頓群島|fr:archipel de Broughton",CA,50.7,-126.5,5909679,
+Q1447036,"Leti Islands","Letti Islands","en-alias:Leti-eilanden|en-alias:Kepulauan Leti|zh:勒蒂群島|id:Kepulauan Leti",ID,-8.216666666,127.833333333,1637899,
+Q3593520,"Îles Laval","Îles Laval","en-alias:Îles-Laval|en-alias:Iles Laval|en-alias:Iles-Laval|ja:ラヴァル島|fr:îles Laval",CA,45.51825589,-73.85267261,,
+Q3593535,"Hinako islands","Hinako Islands","en-alias:Hinako|en-alias:Hinako-Eilanden|zh:西納卡群島|id:Kepulauan Hinako",ID,0.855,97.340555555,1215068,
+Q3593538,"Îles Leygues","Îles Leygues","en-alias:iles Leygues|en-alias:Iles Swains|en-alias:Îles Swains|en-alias:Leygues Islands|zh:萊格群島|fr:îles Leygues",TF|FR,-48.6833,69.4833,1546348,
+Q3593545,"Padaido Islands","Padaido Islands","en-alias:Padaido Archipelago|en-alias:Padaido Islands|en-alias:Padaido-eilanden|en-alias:Padaidori eilanden|en-alias:Padaidori Islands|en-alias:Padeaido-eilanden|en-alias:Pulau Pulau Padaido|zh:帕代多群島|id:Pulau-pulau Padaido",ID,-1.274722222,136.504444444,1633425,
+Q3593548,"îles Saint-Marcouf","Îles Saint-Marcouf","en-alias:Iles Saint-Marcouf|ja:サン・マルクフ諸島|zh:聖馬爾庫群島|fr:îles Saint-Marcouf",FR,49.494444444,-1.15,2978555,1286941
+Q3593555,"Chuuk Lagoon","Chuuk Lagoon",en-alias:Chuuk|ja:チューク諸島|zh:楚克群島,FM,7.415,151.735,7667985,
+Q3593561,"Îles Boynes","Îles de Boynes","en-alias:Iles Boynes|zh:博伊恩斯群島|fr:îles de Boynes",TF|FR,-50.016666666,68.866666666,1547087,9529971
+Q1371403,"Similan Islands","Similan Islands",th:หมู่เกาะสิมิลัน|zh:西密兰群岛|ja:シミラン諸島,TH,8.6525,97.640833333,1150645,
+Q1387897,"Seven Brothers","Seven Brothers Islands","ar:جزر السوابع|fr:îles des Sept Frères|en-alias:Sawâbi‘",DJ,12.460555555,43.424166666,220936,
+Q624535,"Cayos Cochinos","Cayos Cochinos","en-alias:Hog Islands|ja:カヨス・コチーノス諸島|zh:霍格島|es:Cayos Cochinos",HN,15.973608333,-86.478502777,3613426,
+Q639185,"Peros Banhos","Peros Banhos",ja:ペロスバンホス島|zh:佩魯斯巴紐斯島,IO,-5.333333333,71.85,1282532,
+Q1385577,Exuma,Exuma,"en-alias:Exuma Islands|ja:エグズーマ|zh:埃克蘇馬",BS,23.71666667,-76.08333333,3572427,3776652
+Q1396187,"Farallon Islands","Farallon Islands","en-alias:Farallones|en-alias:Los Farallones|ja:ファラロン諸島|zh:法拉隆群岛|es:Los Farallones",US,37.73888889,-123.06666667,5347698,
+Q1424581,"Schouten Islands","Biak Archipelago","en-alias:Biak Islands|en-alias:Geelvink Islands|en-alias:Kepulauan Schouten|en-alias:Misore Islands|en-alias:Schouten Islands|en-alias:Schouten-eilanden|ja:ビアク諸島|zh:斯考滕群島|id:Kepulauan Biak",ID,-0.916666666,135.916666666,1628403,3244474
+Q1428101,"Ross Archipelago","Ross Archipelago",zh:羅斯群島,,-77.5,167.0,6624394,
+Q3237424,"Archipelagoes of Patagonia","Archipelagoes of Patagonia","ja:パタゴニア群島|zh:巴塔哥尼亞群島|es:Archipiélago de Patagónico",CL,-50.0,-75.0,,
+Q3289762,"Selayar Islands","Selayar Islands",zh:塞拉亞群島,ID,-6.0,120.5,,
+Q3357290,Froan,Froan,zh:弗魯群島|nb:Froan|nn:Froan,NO,63.9928,9.0535,3156474,
+Q1385966,Hirsholmene,Hirsholmene,zh:希斯霍尔梅讷群岛|da:Hirsholmene,DK,57.485555555,10.624444444,2620281,
+Q620481,"Alphonse Group","Alphonse Group","fr:Groupe Alphonse|ja:アルフォンス諸島|zh:阿方斯群島",SC,-7.083333333,52.733333333,,
+Q645941,"Argentine Islands","Argentine Islands",ja:アルゼンチン諸島|zh:阿根廷群島,,-65.15,-64.16,6633427,
+Q1365603,Ona,"Ona, Møre og Romsdal",ja:オナ|nb:Ona|nn:Ona,NO,62.8603,6.5543,3143544,
+Q615609,"Formiche di Grosseto","Formiche di Grosseto","ja:フォルミッチェ・ディ・グロッセート島|it:Formiche di Grosseto",IT,42.566666666,10.883333333,3176736,
+Q618573,"Lamu Archipelago","Lamu Archipelago","ja:ラム群島|zh:拉穆群島|sw:Funguvisiwa ya Lamu",KE,-2.192638888,41.004194444,,
+Q628731,"Poor Knights Islands","Poor Knights Islands","ja:プアー・ナイツ諸島|zh:普尔内茨群岛|mi:Tawhiti Rahi",NZ,-35.465417,174.738056,2184419,
+Q3360255,Vaigattøyane,Vaigattøyane,nb:Vaigattøyane|nn:Vaigattøyane,NO,79.31806,20.01972,2728031,
+Q3472073,Sandværet,Sandværet,nb:Sandværet,NO,65.7753,12.27,3140217,
+Q1401374,"Western Islands, Papua New Guinea","Western Islands, Papua New Guinea",,PG,-1.5,143.0,,
+Q3312642,"Middle Keys","Middle Keys",,US,24.75,-80.983333333,,
+Q3361819,"Copeland Islands","Copeland Islands",,GB,54.6746,-5.5289,,
+Q20317,"Liancourt Rocks","Liancourt Rocks","ja:竹島|zh:獨島|en-alias:Takeshima|en-alias:Dokdo|en-alias:Hornet Islands|en-alias:Kajido|en-alias:Liancourt Islands|en-alias:Liancourt Islets|en-alias:Sambongdo|en-alias:Tok Island|en-alias:Tok Islets|ko:독도",KR|JP,37.241666666,131.866666666,8062537,6646538
+Q33654,"Campbell Island group","Campbell Islands",ja:キャンベル諸島|zh:坎貝爾群島,NZ,-52.548888888,169.149722222,,9450499
+Q35672,"Pitcairn Islands","Pitcairn Islands","ja:ピトケアン諸島|en-alias:Pitcairn, Henderson, Ducie and Oeno Islands|zh:皮特凯恩群岛|en-alias:pn|en-alias:Occas Island|pih:Pitkern Ailen",GB|PN,-25.0677812,-130.1045778,4030699,2185375
+Q35942,Polynesia,Polynesia,"ja:ポリネシア|zh:玻里尼西亞|en-alias:Polynesian Triangle|fr:Polynésie|es:Polinesia|haw:Polenekia|mi:Poronēhia|sm:Polenisia",US|FR|CL|NZ|TV|TO|WS|KI|PN,-16.852961,148.40522,7729901,
+Q1257783,"Bajo Nuevo Bank","Bajo Nuevo Bank","en-alias:Bajo Nuevo|en-alias:Islas Petrel|en-alias:Petrel Islands|ja:バホヌエボ|zh:巴霍努埃沃浅滩|es:Bajo Nuevo",NI|CO|US|JM,15.883333333,-78.633333333,4743779,5748709
+Q1268823,"Palliser Islands","Palliser Islands","en-alias:Îles Palliser|zh:帕利瑟群島|fr:îles Palliser",PF|FR,-15.5,-146.5,4033964,1401899
+Q1271796,"Nomoi Islands","Nomoi Islands","en-alias:Mortlock Islands|ja:ノモイ諸島|zh:莫特洛克群島",FM,5.5,153.66666667,7626811,
+Q1319369,"Si Phan Don","Si Phan Don","en-alias:Four Thousand Islands|ja:シーパンドン|zh:四千美岛|lo:ສີພັນດອນ",LA,14.05,105.84,,
+Q1321946,"Nordenskiöld Archipelago","Nordenskiöld Archipelago","en-alias:Arkhipelag Nordenshel'da|ja:ノルデンショルド列島|zh:諾登舍爾德群島|ru:Архипелаг Норденшельда",RU,76.75,96.0,1497342,
+Q1323403,"Kai Islands","Kai Islands","en-alias:Ewab-Eilanden|en-alias:Ewaf Islands|en-alias:Kai-Eilanden|en-alias:Kei Island|en-alias:Kei Islands|en-alias:Pulau-Pulau Kai|zh:卡伊群島|ja:カイ諸島|id:Kei",ID,-5.75,132.73333333,1642153,
+Q3100269,Kneiss,Kneiss,"en-alias:Kneiss iles|ja:クナイス諸島|ar:أرخبيل الكنائس",TN,34.365833333,10.311388888,2469765,
+Q3139199,"Formigues Islands","Formigues Islands","en-alias:Illes Formigues|es:Islas Formigues",ES,41.8625,3.18666667,6355205,4232916
+Q520323,"Dampier Archipelago","Dampier Archipelago","zh:丹皮爾群島|en-alias:Dampier Archipelago, Western Australia|en-alias:Dampier Archipelago, Western Australia, Australia",AU,-20.53333333,116.68333333,8621817,11690016
+Q521002,"Mapia Islands","Mapia Atoll","ja:マピア環礁|zh:马皮亚环礁|en-alias:Saint Davids|en-alias:Freewill Islands|en-alias:Mapia-eilanden|en-alias:Saint David Islands|id:Kepulauan Mapia",ID,0.879444444,134.3125,1636210,
+Q537749,"Florida Keys","Florida Keys","ja:フロリダキーズ|zh:佛羅里達礁島群|es:Cayos de la Florida",US,24.666944444,-81.544166666,4155701,17989249
+Q575828,"Maddalena archipelago","Maddalena archipelago","ja:ラ・マッダレーナ諸島|zh:拉马达莱娜群岛|en-alias:La Maddalena archipelago|it:arcipelago La Maddalena",IT,41.2203,9.38917,3174361,
+Q577808,"De Long Islands","De Long Islands","ja:デロング諸島|zh:德朗群島|ru:Острова Де-Лонга",RU,76.64333333,153.65111111,2126010,
+Q1289337,"Aleipata Islands","Aleipata Islands","ja:アレイパタ諸島|zh:阿萊帕塔群島|sm:Motu i Aleipata",WS,-14.072222222,-171.411111111,,
+Q1324957,"Elaphiti Islands","Elaphiti Islands","zh:埃拉菲蒂群岛|en-alias:Elephites|hr:Elafitski otoci",HR,42.7167,17.893325,,8080911
+Q1325658,"Medvezhy Islands","Medvezhyi Islands","ja:メドヴェージー諸島|zh:熊島群島|en-alias:Bear Islands|en-alias:Medvezhyi Islands|ru:Медвежьи острова",RU,70.75,161.5,2123358,
+Q1329507,"Treshnish Isles","Treshnish Isles",zh:特里什尼什群島,GB,56.497,-6.418,2635493,
+Q2906599,Bliksvær,Bliksvær,en-alias:Briksvær|zh:布利克斯岛|nb:Bliksvær|nn:Bliksvær,NO,67.28333333,14.0,3160002,7509301
+Q2989562,Houmets,Houmets,"en-alias:Les Houmets|ja:ウーメッツ島|fr:Houmets",GG,49.495278,-2.498611,3042356,
+Q3051528,Kangean,"Kangean Islands","en-alias:Anakkangean-Eilanden|en-alias:kangean archipelago|en-alias:Kangean archipelago|en-alias:Kangean Archipelago|en-alias:Kangean Eilanden|en-alias:kangean islands|en-alias:Kangean islands|en-alias:Kangean Islands|ja:カンゲアン諸島|zh:康厄安群島|id:Kangean",ID,-7.00556,115.498,1641509,
+Q5415832,"Evangelistas Islets","Evangelistas Islets","ja:エバンヘリスタス諸島|es:Islotes Evangelistas",CL,-52.386,-75.0866,3889676,
+Q5758591,"Highjump Archipelago","Highjump Archipelago",zh:海詹普群島,,-66.0833,101.0,6634909,
+Q5901745,"Oskarshamn archipelago","Oskarshamn archipelago","zh:奧斯卡港群島|sv:Oskarshamns skärgård",SE,57.2187,16.4933,,
+Q5922359,"Guañape Islands","Guañape Islands","zh:瓜纳普群岛|es:Islas Guañape",PE,-8.54472222,-78.96361111,3696824,
+Q1298289,"Egmont Islands","Egmont Islands","ja:エグモント諸島|zh:埃格蒙特群岛|fr:îles Egmont",GB|IO|MU,-6.666666666,71.35,1282569,
+Q1317450,"Lihir Group","Lihir Group",ja:リヒア諸島|zh:利希爾群島,PG,-3.03,152.678055555,2092348,
+Q2916889,"Bass Islands","Bass Islands (French Polynesia)","ja:バス諸島|zh:巴斯群島|fr:îlots de Bass",PF|FR,-27.91666667,-143.4333333,,8081361
+Q3593572,"Apostle Islands","Apostle Islands",ja:アポストル群島|zh:使徒島,US,46.965277777,-90.664166666,5244036,20106801
+Q559798,"Colorados Archipelago","Colorados Archipelago","es:Archipiélago de los Colorados",CU,22.4,-84.416666666,3563754,
+Q3143509,Husvær,Husvær,nb:Husvær|nn:Husvær,NO,65.91666667,12.11666667,3151330,
+Q5625944,Gåsvær,Gåsvær,"nb:Gåsvær|nn:Gåsvær i Herøy",NO,66.0587,12.0655,3156006,
+Q5765297,Chauques,"Chauques Islands",es:Chauques,CL,-42.303107,-73.173049,,
+Q5922354,"Group Huaura Islands","Huaura Islands","es:Islas Grupo de Huaura",PE,-11.4,-77.7589,,
+Q5430186,"Fairfax Islands","Fairfax Islands",,AU,-23.8589,152.37,2166959,
+Q5713357,"Henderson Islets","Henderson Islets",,AU,-40.633333333,144.733333333,2163600,
+Q5908126,"Hoskyn Islands","Hoskyn Islands",,AU,-23.8056,152.296,8180131,
+Q25231,Svalbard,Svalbard,"en-alias:Spitzbergen|en-alias:Spitsburgen|en-alias:Spitzbergen Archipelago|en-alias:Spitzburgen|en-alias:Svaalbard|en-alias:Sval'bard|en-alias:Svalbard Archipelago|en-alias:Svalbard Island|en-alias:Svalbard Islands|en-alias:Svaldbard|zh:斯瓦尔巴|ja:スヴァールバル諸島|nn:Svalbard|nb:Svalbard",NO,78.15706,15.86426,7521757,1337397
+Q26262,"Virgin Islands","Virgin Islands",zh:维尔京群岛|en-alias:VI|en-alias:V.I.|ja:ヴァージン諸島,GB,18.2,-64.8,3577322,
+Q504043,"Gambier Islands","Gambier Islands","ja:ガンビエ諸島|zh:甘比爾群島|en-alias:Gambier archipelago|en-alias:Iles Gambier|en-alias:Mangareva Islands|fr:îles Gambier",PF|FR,-23.14,-134.94,4030655,6063134
+Q1141500,"South China Sea Islands","South China Sea Islands",zh:南海诸岛|ja:南海諸島,,15.0,115.0,,
+Q490697,Geomundo,Geomundo,"en-alias:Komun Do|en-alias:Port Hamilton|en-alias:Santo Group|ja:巨文島|zh:巨文島|ko:거문도",KR,34.033333333,127.316666666,1842649,
+Q503482,Grenadines,Grenadines,ja:グレナディーン諸島|zh:格林納丁斯群島,VC|GD,12.666666666,-61.25,3577891,
+Q503712,"Antipodes Island Group","Antipodes Islands","ja:アンティポデス諸島|zh:安蒂波德斯群岛|en-alias:Antipodes Islands|mi:Moutere Mahue",NZ,-49.6709,178.766403,2193911,9450536
+Q4981820,Brækmoholmane,Brækmoholmane,"en-alias:Brækmo Islands|nb:Brækmoholmane",NO,77.066666666,22.5,607429,
+Q5036265,"Capricorn and Bunker Group","Capricorn and Bunker Group","en-alias:Capricorn Group|ja:カプリコーンとバンカー群",AU,-23.37944,151.81861,2172400,
+Q5238909,"Svenska Högarna","Svenska Högarna","en-alias:Swedish Hillocks|zh:瑞典小丘群岛|sv:Svenska Högarna",SE,59.431692367,19.496058763,2669975,13212844
+Q502678,Ertholmene,Ertholmene,ja:Christiansø群島|zh:埃特群岛|da:Ertholmene,DK,55.3215,15.1856,2623168,
+Q1142129,"Pearl Islands","Pearl Islands","ja:パール島|zh:珍珠群岛|en-alias:Islas de las Perlas|es:Archipiélago de las Perlas",PA,8.39087,-79.02603,3703023,
+Q1146733,"Cuyo Archipelago","Cuyo Archipelago","ja:クヨ諸島|zh:庫約群島|en-alias:Cuyo Group of Islands|en-alias:Cuyo Islands",PH,10.8447222,121.0388889,1716393,
+Q1160526,"Desventuradas Islands","Desventuradas Islands","ja:デスベントゥラダス諸島|zh:德斯文图拉多斯群岛|en-alias:Islas Desventuradas|es:Islas Desventuradas",CL,-26.32,-80.0,10124146,11771679
+Q1190997,"Riau Islands","Riau Archipelago","en-alias:Gugusan Riau|en-alias:Kepulauan Riau|en-alias:Rhio Archipelago|en-alias:Riau Archipelago|en-alias:Riow-archipel|ja:リアウ諸島|zh:廖內群島|id:Riau",ID,0.45,104.16667,1629653,
+Q2689646,"Cô Tô","Cô Tô","en-alias:Co To|en-alias:Co To Islands|ja:コートー県|zh:姑苏县|vi:Cô Tô",VN,20.971714,107.765537,1905120,7134111
+Q2739116,"Sgat Mòr and Sgat Beag","Sgat Mòr and Sgat Beag","en-alias:Sgat Mor and Sgat Beag",GB,55.84805,-5.308211111,,
+Q2860218,"Socotra Archipelago","Socotra Archipelago","en-alias:Socotra|zh:索科特拉群岛|ar:أرخبيل سقطرى",YE,12.5,53.4,,
+Q2860228,"Guaitecas Archipelago","Guaitecas Archipelago","en-alias:Islas Guaitecas|zh:瓜伊特卡斯群島|es:Archipiélago de las Guaitecas",CL,-43.92132,-73.82584,3888572,
+Q2855295,"The Cumbraes","The Cumbraes",ja:カンブレ島|zh:坎布雷島,GB,55.768055555,-4.920277777,,
+Q2860206,"Bazaruto Archipelago","Bazaruto Archipelago","ja:バザルト諸島|zh:巴扎魯托群島|pt:Arquipélago de Bazaruto",MZ,-21.75,35.45,6942134,
+Q2860207,"Queen Adelaide Archipelago","Queen Adelaide Archipelago","ja:Reina Adelaida諸島|zh:阿德萊達皇后群島|es:Archipiélago Reina Adelaida",CL,-52.1667,-74.6667,3873529,6474067
+Q2860209,"Upernavik Archipelago","Upernavik Archipelago",ja:ウペルナビク諸島,GL,73.0,-56.0,,
+Q2682091,"Kalix archipelago","Kalix archipelago","ja:カーリクス諸島|sv:Kalix skärgård",SE,65.655727,23.052642,,
+Q2688904,"Bugge Islands","Bugge Islands",zh:巴格群島,,-69.2,-68.4167,6630515,
+Q2749240,"Ballestas Islands","Ballestas Islands","ja:バジェスタス島|es:Islas Ballestas|qu:Ballestas wat'akuna",PE,-13.73583333,-76.39638889,3936803,
+Q2860232,"Archipel du Lac Saint-Pierre","Archipelago of Saint-Pierre Lake","ja:サン＝ピエール湖諸島|fr:archipel du Lac Saint-Pierre",CA,46.09917,-73.06694,5886714,
+Q4942786,"Boobyalla Islands","Boobyalla Islands",zh:布比亞拉群島,,-67.25,46.5667,6627896,
+Q5159488,"Conejohela Flats","Conejohela Flats",zh:康尼尤赫拉淺灘,US,39.986,-76.474,,
+Q1165876,"Hawar Islands","Hawar Islands","ja:ハワール諸島|zh:侯瓦尔群岛|ar:جزر حوار",QA|BH,25.65,50.783333333,7284881,12216206
+Q1184963,"Alhucemas Islands","Alhucemas Islands","zh:阿卢塞马斯群岛|es:islas Alhucemas",ES,35.215,-3.89611111,9855511,
+Q2888085,"Calbuco Archipelago","Calbuco Archipelago","es:Archipiélago de Calbuco",CL,-41.8,-73.03333333,,
+Q4987217,Bulandet,Bulandet,nb:Bulandet|nn:Bulandet,NO,61.29111111,4.64388889,,
+Q5021639,"Norrbotten archipelago","Norrbotten archipelago","sv:Norrbottens skärgård",SE,65.487335,22.435241,,
+Q5050834,Castrénøyane,Castrénøyane,nb:Castrenøyane,NO,80.49737,20.22128,607412,
+Q2822064,Absyrtides,Absyrtides,,HR,44.7577,14.3151,,
+Q2860198,"Bonaparte Archipelago","Bonaparte Archipelago",,AU,-14.283333333,125.3,2076202,
+Q4802353,"Arvalik Islands","Arvalik Islands",,CA,58.6,-66.6497,5887445,
+Q5037847,"Carbery's Hundred Isles","Carbery's Hundred Isles",,IE,51.487,-9.459,,
+Q5241918,"Davis Islands","Davis Islands (Tampa)",,US,27.92194444,-82.45555556,4152835,
+Q3038,Heligoland,Heligoland,ja:ヘルゴラント島|zh:黑尔戈兰|en-alias:Helgoland|de:Helgoland|frr:Halaglun,DE,54.1825,7.885277777,6551689,1157962
+Q3628422,"Madeira Archipelago","Madeira Archipelago","en-alias:Madeira Islands|zh:马德拉群岛|pt:arquipélago da Madeira",PT,32.8,-16.66666667,,
+Q3777194,"Rabbit Islands","Rabbit Islands, Scotland","en-alias:Eilean nan Gaill|en-alias:Eilean-na-Gaeil|en-alias:Eileanan nan Gall",GB,58.53,-4.4,2639741,
+Q4117117,"South Natuna","South Natuna","en-alias:Kepulauan Natuna Selatan|en-alias:South Natoena Islands|en-alias:South Natuna Islands|en-alias:Subi Group|en-alias:Zuid Natoena-eilanden|zh:南纳土纳群岛|ja:南ナトゥナ諸島|id:Kepulauan Natuna Selatan",ID,2.75,109.0,1634309,
+Q5363289,"Lucayan Archipelago","Lucayan Archipelago","en-alias:Bahamas|en-alias:Bahama Islands|ja:バハマ諸島|zh:卢卡亚群岛",GB|BS|TC,23.74,-75.37,,11931224
+Q5399915,"Essingen Islands","Essingen Islands",en-alias:Essingeöarna|sv:Essingeöarna,SE,59.3228,17.9958,,
+Q7111986,"Outer Lands","Outer Lands","en-alias:Isles of Stirling|ja:アウターランズ|es:Tierras Outer",US,40.8,-73.3,,
+Q650847,Fakaofo,Fakaofo,"en-alias:Bowditch Island|en-alias:Fakaofo Atoll|ja:ファカオフォ島|zh:法考福環礁",TK|NZ,-9.38,-171.219,4031112,
+Q652659,"Ilhas Cagarras","Ilhas Cagarras","en-alias:Arquipélago das Cagarras|pt:Ilhas Cagarras",BR,-23.030277777,-43.200277777,3468258,
+Q664609,Caribbean,Caribbean,"en-alias:Caribe|en-alias:The Caribbean|en-alias:Caribbean region|zh:加勒比地区|ja:カリブ海地域",,15.0,-73.0,7729891,
+Q670647,"Rocas Alijos","Rocas Alijos","en-alias:Alijos Rocks|ja:ロカスアリホス島|zh:阿利霍斯群島|es:Rocas Alijos",MX,24.958611,-115.749722,,
+Q3237,Rügen,Rügen,"en-alias:Rugia|en-alias:Ruegen|en-alias:Rugen|en-alias:Rugia Island|ja:リューゲン島|zh:吕根岛|de:Rügen",DE,54.45,13.4,2843325,1434381
+Q3803,"Lesser Sunda Islands","Lesser Sunda Islands","en-alias:Southeastern Islands|en-alias:Southeast Islands|en-alias:Lesser Sunda Group|en-alias:Lesser Sundas|ja:小スンダ列島|zh:小巽他群岛|pt:Pequenas Ilhas da Sonda|id:Kepulauan Nusa Tenggara",ID|TL,-10.163611111,123.590277777,1624114,7226026
+Q668784,"Jardines del Rey","Jardines del Rey","ja:ハルディネス・デル・レイ|zh:國王花園群島|es:Jardines del Rey",CU,22.15,-77.883333333,,
+Q1464773,"West Estonian archipelago","West Estonian archipelago","en-alias:Moonsund archipelago|ja:西エストニア諸島|zh:西愛沙尼亞群島|et:Lääne-Eesti saarestik",EE,58.5,23.0,,13518539
+Q1464953,"Frioul Islands","Frioul Archipelago","en-alias:Free Republic of Fioul|en-alias:Frioul archipelago|en-alias:Les Îles, Marseille|zh:弗里尤勒群岛|fr:îles du Frioul",FR,43.2754868,5.3066473,,6598068
+Q1499683,"Togian Islands","Togian Islands","en-alias:Kepulauan Togian|en-alias:Schildpad-eilanden|en-alias:Tegion Islands|en-alias:Togean Archipelago|en-alias:Togean Islands|en-alias:Togian Archipelago|en-alias:Togian-eilanden|ja:トギアン諸島|zh:托吉安群島|id:Kepulauan Togean",ID,-0.333333333,122.0,1623595,
+Q1532665,"Glénan Islands","Glénan Islands","en-alias:Glenan Islands|ja:グレナン諸島|zh:格莱南群岛|fr:archipel des Glénan",FR,47.721666666,-3.998333333,3015820,332410
+Q1551908,"Out Skerries","Out Skerries","en-alias:Skerries|en-alias:Da Skerries|ja:アウト・スカリーズ島|zh:外斯凱里斯群島",GB,60.416666666,-0.766666666,2640784,
+Q646300,"Burkett Islands","Burkett Islands",zh:伯克特群島,,-66.93,50.31,6630572,
+Q673757,"Brissago Islands","Brissago Islands","ja:サンタポッリナーレ島|zh:布里萨戈群岛|de:Isole di Brissago|fr:îles de Brissago|it:Isole di Brissago|rm:Isole di Brissago",CH,46.133333333,8.735,2661387,
+Q653377,"Ari Atoll","Ari Atoll",ja:アリ環礁|zh:阿里環礁,MV,3.86425,72.8339,1282486,
+Q1567562,Sjuøyane,Sjuøyane,ja:七島群島|zh:七島群島|nb:Sjuøyane|nn:Sjuøyane,NO,80.683333333,20.95,607102,
+Q5313141,"Duke of York Archipelago","Duke of York Archipelago",ja:デュークオブヨーク群島|zh:約克公爵群島,CA,68.25,-112.5,5943700,
+Q6930596,"Mu Ko Phayam","Mu Ko Phayam",zh:帕延島|th:หมู่เกาะพยาม,TH,9.83,98.45,,
+Q7142466,"Passage Islands","Passage Islands",zh:帕西奇群岛,FK|GB,-51.592,-60.724,3831852,
+Q3646413,"Guayaneco Archipelago","Guayaneco Archipelago","ja:グアヤネコ諸島|zh:瓜亞內科群島|es:Archipiélago Guayaneco",CL,-47.754222222,-75.085083333,3888305,13393202
+Q3911374,"Prickly Pear Cays","Prickly Pear Cays",zh:霸王树群岛,AI|GB,18.26666667,-63.18333333,3573415,
+Q4070767,"Anson Archipelago","Anson Archipelago",ja:アンソン諸島,,30.75,154.41666667,,
+Q1571136,"Lobos de Afuera Islands","Lobos de Afuera","es:Islas Lobos de Afuera",PE,-6.94466,-80.72067,3695286,
+Q3649489,"Islets of Granada","Islets of Granada","es:Isletas de Granada",NI,11.902,-85.909,3619134,5719094
+Q7210939,"Five West Sea Islands","Five West Sea Islands","ja:西海五島|zh:西海五岛|ko:서해 5도",KR,37.69012,126.32841,,
+Q3803158,"Maltese Islands","Maltese islands","mt:Gżejjer Maltin",MT,35.9,14.4,2562768,
+Q6895760,"Molde Archipelago","Molde Archipelago",nb:Moldeøyane|nn:Moldeøyane,NO,62.718333333,7.169444444,,
+Q6930594,"Mu Ko Kam","Mu Ko Kam",th:หมู่เกาะกำ,TH,9.96722222,98.63388889,,
+Q7114027,"Overton Islands","Overton Islands (Nevada)","es:Islas Overton",US,36.2664,-114.391,5509785,
+Q667910,"Lake Erie Islands","List of Lake Erie Islands",,,41.72,-82.693,,
+Q6864692,"Mingan Archipelago","Mingan Archipelago",,CA,50.209166666,-63.589444444,,
+Q6895696,"Molasses Keys","Molasses Keys",,US,24.685416666,-81.188833333,,
+Q6976531,"Scalloway Islands","Scalloway Islands",,GB,60.0833,-1.33333,,
+Q38095,"Galapagos Islands","Galápagos Islands","ja:ガラパゴス諸島|zh:加拉帕戈斯群岛|en-alias:Enchanted Isles|en-alias:Insular Region|en-alias:Las Encantadas|en-alias:Archipelago of Colon|en-alias:Archipelago of Columbus|en-alias:Archipelago of Ecuador|en-alias:Archipelago of the Equator|en-alias:Bewitched Islands|en-alias:Colon Archipelago|en-alias:Colon Islands|en-alias:Colons|en-alias:Columbus Archipelago|en-alias:Columbus Islands|en-alias:Ecuador Archipelago|en-alias:Enchanted Islands|en-alias:Enchanteds|en-alias:Galapagos Archipelago|en-alias:Galápagos Archipelago|en-alias:Galapagoses|en-alias:Galápagoses|en-alias:Gallapagos|en-alias:Gallapagos I.|en-alias:Gallapagos Isl.|en-alias:Gallapagos Islands|en-alias:I. Gallapagos|en-alias:Inchanted Islands|en-alias:Inchanteds|en-alias:Insular Region of Ecuador|en-alias:Islands of the Equator|en-alias:Isles of Gallapagos|en-alias:the Galapagos|en-alias:the Galapagoses|es:Islas Galápagos",EC,-0.666666666,-90.55,3658931,7283808
+Q38272,"British Isles","British Isles","ja:ブリテン諸島|zh:不列顛群島|en-alias:Great Britain and Ireland|en-alias:The Isles|en-alias:British Islands|en-alias:Atlantic Archipelago|en-alias:Britain and Ireland|en-alias:the Britains|fr:îles Britanniques|gv:ny h-Ellanyn Goaldagh|ga:na hOileáin Bhriotanacha",IE|GB|JE|IM|GG,55.0,-4.0,2654669,
+Q130574,"Chafarinas Islands","Chafarinas Islands","ja:チャファリナス諸島|zh:查法里纳斯群岛|es:Islas Chafarinas",ES,35.176525387,-2.430398763,2519574,3067610
+Q140510,"Alexander Archipelago","Alexander Archipelago","ja:アレグザンダー諸島|zh:亚历山大群岛|es:Archipiélago Alexander",US,56.6666667,-134.0833333,5844324,
+Q140948,"South Shetland Islands","South Shetland Islands","ja:サウス・シェトランド諸島|en-alias:Buena Nueva Islands|en-alias:Gospel Islands|en-alias:Shetland del Sur|zh:南设得兰群岛",,-62.0,-58.0,6625769,938065
+Q761460,Kerkennah,"Kerkennah Islands","en-alias:Kerkennah Islands|ja:ケルケナ諸島|zh:克肯纳群岛|ar:قرقنة",TN,34.715555555,11.190277777,2468249,273483
+Q764547,"Stockholm archipelago","Stockholm Archipelago","en-alias:Stockholms skärgård|ja:ストックホルム群島|zh:斯德哥爾摩群島|sv:Stockholms skärgård",SE,59.383333333,18.733333333,2673718,
+Q1062438,"Lau Islands","Lau Islands","en-alias:Eastern Archipelago|en-alias:Eastern Group|en-alias:Lau Group|zh:劳群岛|ja:ラウ諸島|fj:Lau Group|hif:Lau Group",FJ,-17.833333333,178.666666666,4036133,
+Q1068224,"Rock Islands","Rock Islands",en-alias:Chelbacheb|ja:ロックアイランド|zh:罗克群岛,PW,7.25,134.35,1559887,
+Q1592071,"Hà Tiên Islands","Hà Tiên Islands","en-alias:Ha Tien Islands|en-alias:Quần Đảo Hà Tiên|vi:Quần đảo Hà Tiên",VN,10.295277777,104.326388888,1581293,
+Q1606513,"Monach Islands","Monach Islands",en-alias:Heiskeir|ja:モナック諸島|zh:莫納赫群島,GB,57.525,-7.633333,2647181,9627067
+Q698931,"Pratas Islands","Pratas Islands","en-alias:Dongsha Islands|en-alias:Tungsha Islands|ja:東沙諸島|zh:東沙群島|zh-tw:東沙群島",TW,20.702222222,116.7275,1821061,12954016
+Q756987,"Kornati Archipelago",Kornati,"en-alias:Kornatsko otočje|ja:コルナティ島|zh:科尔纳蒂群岛|hr:Kornati",HR,43.783333333,15.333333333,,8063774
+Q733162,"Kirov Islands","Kirov Islands","ja:キーロフ島|zh:基羅夫群島|ru:Острова Сергея Кирова",RU,77.6,91.916666666,1492696,
+Q748866,"Izvestiy TSIK Islands","Izvestiy TSIK Islands","ja:イズベスチTSIK諸島|zh:中央执行委员会消息报群岛|ru:Острова Известий ЦИК",RU,75.966666666,82.35,1505211,
+Q1070802,"Chesterfield Islands","Chesterfield Islands","ja:チェスターフィールド諸島|zh:舍斯特菲耶爾德群島|fr:îles Chesterfield",FR|NC,-20.0,159.0,2141596,1573091
+Q1581297,"Medes Islands","Medes Islands","ja:マデス群島|zh:梅德斯群島|es:Islas Medas",ES,42.05,3.220833333,3117035,4232917
+Q1631429,"Raeffsky Islands","Raeffsky Islands","en-alias:Groupe Raevski|en-alias:Raevski Group|en-alias:Raevski Islands|en-alias:Sea Gull Group|zh:拉耶夫斯基群島|fr:îles Raevski",PF|FR,-16.75,-144.217,4033748,6063111
+Q1729382,"Karimata Islands","Karimata Islands","en-alias:Karimata Archipelago|en-alias:Karimata-eilanden|en-alias:Kepulauan Karimata|zh:卡里馬塔群島|ja:カリマタ諸島|id:Kepulauan Karimata",ID,-1.61666667,108.88333333,1641099,
+Q1729398,Karimunjawa,Karimunjawa,"en-alias:Carimon Java|en-alias:Karimun Jawa|en-alias:Karimundjawa|en-alias:Karimunjawa Islands|en-alias:Krimon Java|en-alias:Karaman Group|en-alias:Karimoendja-eilanden|en-alias:Karimoendjawa-eilanden|en-alias:Karimoendjowo-eilanden|en-alias:Karimun Jawa Islands|en-alias:Pulau-pulau Karimunjawa|ja:カリムン・ジャワ諸島|zh:迷濛爪哇|id:Karimunjawa",ID,-5.833333333,110.416666666,1641095,
+Q7234770,"Potawatomi Islands","Potawatomi Islands","en-alias:Grand Traverse Islands|ja:ポタワトミ諸島",US,45.366666666,-86.9,,
+Q7366205,"Rookery Islands","Rookery Islands","en-alias:ASPA-102|en-alias:Rookery Islands, Holme Bay, Mac. Robertson Land|ja:ルッカリー諸島|zh:魯克里群島",,-67.61,62.535,6624362,
+Q7563419,"Søren Norby Islands","Søren Norby Islands","en-alias:Soren Norby Islands",GL,64.566666666,-40.333333333,3419707,
+Q7652144,Svenner,Svenner,en-alias:Svenöer|nb:Svenner|nn:Svenner|no:Svenner,NO,58.9667,10.15,3135110,
+Q7754280,"The Noises","The Noises","en-alias:The Noisies|en-alias:Noises Islands|mi:Ngā Pōito-o-Te Kupenga O Taramainuku",NZ,-36.69315,174.97006,2181238,8538161
+Q7762410,"The Scares","The Scares",en-alias:Scares,GB,54.669968,-4.69691,2638412,
+Q7784200,"Thimble Islands","Thimble Islands","en-alias:The Thimbles|zh:頂針群島",US,41.250555555,-72.754166666,4844160,
+Q7243391,"Primeiras and Segundas Archipelago","Primeiras and Segundas Archipelago","ja:プリメリア・セグンダス諸島|pt:Arquipélago das Primeiras e Segundas",MZ,-17.089604,39.120941,9260794,
+Q7411790,"Samuel Islands","Samuel Islands",zh:塞繆爾群島,GB|GS,-54.1833,-37.6167,10787733,
+Q10943979,"Mukojima Islands","Mukojima Islands",ja:聟島列島|zh:婿岛列岛,JP,27.68194444,142.14,2111813,
+Q11353806,"Vanguard Bank","Vanguard Bank","ja:万安灘|zh:万安滩|vi:Bãi Tư Chính",VN,7.51666667,109.76666667,,
+Q1670879,"San Blas Islands","San Blas Islands","ja:サンブラス諸島|zh:圣布拉斯群岛|es:Archipiélago de San Blas",PA,9.495833333,-78.648888888,3701539,
+Q1724998,"Sabana-Camagüey Archipelago","Sabana-Camagüey Archipelago","ja:サバナ＝カマグエイ諸島|zh:薩瓦納-卡馬圭群島|es:Archipiélago de Sabana-Camagüey",CU,23.0,-80.0,,
+Q753719,Fjäderholmarna,Fjäderholmarna,sv:Fjäderholmarna,SE,59.330555555,18.175,2714781,12694237
+Q11229438,Værlandet,Værlandet,nb:Værlandet|nn:Værlandet,NO,61.3021,4.701,3133082,7668093
+Q7659795,Sydhavsøerne,Sydhavsøerne,da:Sydhavsøerne,DK,54.8,11.7333,,
+Q7230903,"Port Royal Cays","Port Royal Cays",,JM,17.918433333,-76.819988888,,
+Q7289747,"Ramna Stacks","Ramna Stacks",,GB,60.6619,-1.31194,2639673,
+Q7414590,"San Juan Islands","San Juan Islands (Alaska)",,US,57.28722222,-134.005,5556979,
+Q7622445,"Strawberry Islands","Strawberry Islands",,US,45.1711,-87.2683,5274819,17135601
+Q41451,"Bounty Islands","Bounty Islands","ja:バウンティ諸島|zh:邦蒂群岛|en-alias:The Bounty Isles|mi:Moutere Hauriri",NZ,-47.756,179.047,2193043,13446915
+Q41455,"Snares Islands/Tini Heke","Snares Islands","ja:スネアーズ諸島|zh:斯奈尔斯群岛|en-alias:High Island|en-alias:Snares Islands|en-alias:The Snares|en-alias:Tini Heke|mi:Tini Heke",NZ,-48.03,166.55,2189997,9466190
+Q42314,"Channel Islands","Channel Islands",ja:チャンネル諸島|zh:海峡群岛,GB,49.43,-2.35,3042400,6031891
+Q46275,"New Zealand Subantarctic Islands","New Zealand Subantarctic Islands",zh:新西兰亚南极群岛|ja:ニュージーランドの亜南極諸島,NZ,-50.75,166.104,,
+Q80967,"Outer Hebrides","Outer Hebrides","en-alias:Innse Gall|en-alias:Long Island|ja:アウター・ヘブリディーズ|zh:埃利安锡尔",GB,57.76,-7.02,2640801,1959008
+Q85377,"Canadian Arctic Archipelago","Arctic Archipelago","en-alias:Arctic Archipelago|ja:北極諸島|zh:北极群岛|fr:archipel Arctique",CA,75.0,-90.0,9062327,
+Q46623,"Prince Edward Islands","Prince Edward Islands","en-alias:Marion Island|en-alias:Prince Edward Island|ja:プリンス・エドワード諸島|zh:爱德华王子群岛|af:Prins Eduard-eilande|xh:Iziqithi zasePrince Edward",ZA,-46.88,37.75,9281111,
+Q46439,"Judge and Clerk Islets","Judge and Clerk Islets",zh:Judge及Clerk島,AU,-54.35,159.0,2162114,
+Q46489,"Bishop and Clerk Islets","Bishop and Clerk Islets",zh:Bishop及Clerk島,AU,-55.05,158.766666666,8538794,
+Q80389,"Kuril Islands","Kuril Islands","en-alias:Chishima Islands|en-alias:Kurile Islands|zh:千島群島|ja:千島列島|ru:Курильские острова",RU,47.0,152.1,2131689,7273443
+Q81052,"Inner Hebrides","Inner Hebrides",ja:インナー・ヘブリディーズ|zh:内赫布里底群岛,GB,56.5,-6.0,2646177,16304867
+Q918799,"Penghu Islands",Penghu,en-alias:Pescadores|en-alias:Hōko|en-alias:Houko|en-alias:Houkotou|en-alias:P'eng-hu|en-alias:Pehoe|en-alias:Péou|en-alias:Phîⁿ-ô͘|en-alias:Phînn-ôo|en-alias:Ponghou|ja:澎湖諸島|zh:澎湖群島|zh-tw:澎湖群島,TW,23.5675,119.5775,1670653,12579220
+Q921587,"Tukangbesi Islands","Tukangbesi Islands","en-alias:Kepulauan Tukangbesi|en-alias:Toekang Besi Eilanden|en-alias:Tukan Besi Archipelago|en-alias:Tukang Besi Islands|en-alias:Wakatohi Archipelago|en-alias:Wakatoi Islands|ja:トゥカンベシ諸島|zh:圖康伯西群島|id:Kepulauan Tukang besi",ID,-5.32639,123.595,1623119,
+Q930426,"Austral Islands","Austral Islands","en-alias:Austral Islands|en-alias:Îles Tubuaï|en-alias:Tubuai Group|en-alias:Tubuai Islands|ja:オーストラル諸島|zh:南方群岛|fr:îles Australes",PF|FR,-23.0,-150.0,4033250,1363095
+Q1789795,"Shiant Islands","Shiant Islands","en-alias:Shiant Isles|ja:シャイアント諸島|zh:希恩特群島",GB,57.899,-6.3641,2638003,4537321
+Q2065277,"Watubela archipelago","Watubela archipelago","en-alias:Pulau-Pulau Watubela|en-alias:Watubela Islands|en-alias:Matabello Islands|zh:瓦圖貝拉群島|id:Kepulauan Watubela",ID,-4.619166666,131.746666666,1621837,
+Q1127200,"Louisiade Archipelago","Louisiade Archipelago",zh:路易西亞德群島|ja:ルイジアード諸島,PG,-11.2,153.0,2133000,
+Q4117367,"Greater Islands","Tengah Islands","en-alias:Great Paternoster Islands|en-alias:Groote Paternoster Eilanden|en-alias:Kepulauan Tengah|en-alias:Paternoster Islands|en-alias:Paternoster-eilanden|en-alias:Poeloe Tengah|en-alias:Tenga Islands|zh:廷加群島|id:Kepulauan Tengah",ID,-7.5,117.5,1624129,
+Q4260286,"Masalembu Islands","Masalembu Islands","en-alias:Masalembo|en-alias:Kepulauan Masalembu|en-alias:Masalembo Eilanden|en-alias:Salembau-eilanden|en-alias:Salèmbau-eilanden|en-alias:Solombo Islands|ja:マサリエンブ島|zh:馬薩倫布群島|id:Masalembu",ID,-5.5,114.43333,1635989,
+Q4582537,Grasholmen,"Grasholmen, Troms",en-alias:Gressholman|nb:Gressholman|nn:Gressholman,NO,68.6697,16.6361,3155224,
+Q4683763,"Admiralty Group","Admiralty Group","en-alias:Admiralty Islands|ja:アドミラリティー諸島",AU,-31.5,159.07,2178258,
+Q7851254,"Tudjuh Archipelago","Tudjuh Archipelago","en-alias:Seven Islands|en-alias:Toedjoe Eilanden|en-alias:Toedjoeh-eilanden|en-alias:Tujoh Islands|en-alias:Tuju Islands|en-alias:Toedjoe Islands|ja:トゥジュ諸島|zh:圖朱群島|id:Kepulauan Tujuh",ID,-1.2,105.3,1623128,
+Q927361,Grip,"Grip, Norway",ja:グリップ|zh:格里普|nb:Grip|nn:Grip,NO,63.216666666,7.6,,5627777
+Q928636,"Semidi Islands","Semidi Islands",ja:セミディ諸島|zh:塞米迪群島,US,56.0619,-156.698,5873702,18558261
+Q913470,"Loyalty Islands","Loyalty Islands","ja:ロイヤルティ諸島|zh:洛亚蒂群岛|fr:Îles Loyauté",NC|FR,-20.996111111,167.272222222,2140374,
+Q915908,Dionysades,Dionysades,zh:狄奧尼薩德斯群島|el:Διονυσάδες,GR,35.3525,26.178333333,251354,
+Q7796210,"Thorfinn Islands","Thorfinn Islands",zh:托爾芬群島,,-67.35,60.9,6626677,
+Q8079056,"Östergötland archipelago","Östergötland archipelago",ja:エステルイェータランド諸島|sv:Östgötaskärgården,SE,58.2496,16.9646,,
+Q2033674,"Wilhelm Archipelago","Wilhelm Archipelago",zh:威廉群島,,-65.133333333,-64.333333333,6628100,
+Q1783891,Gjesværstappan,Gjesværstappan,nb:Gjesværstappan|nn:Gjesværstappan,NO,71.13583333,25.35722222,777507,11619065
+Q4274246,"Ilhéus da Madalena","Madalena Islets","pt:Ilhéus da Madalena",PT,38.53706,-28.54643,3372907,
+Q4352471,"Oura Archipelago","Oura Archipelago","fi:Ouran saaristo|sv:Skarvörarna, Sastmola",FI,61.833358,21.331949,,
+Q4568777,Bispøyan,Bispøyan,nb:Bispøyan|nn:Bispøyan,NO,63.5881,8.4105,,16186400
+Q4582241,Arøya,Arøya,nn:Arøya|nb:Arøya|no:Arøya,NO,59.002222222,9.798888888,2609881,
+Q1785427,Helligvær,Helligvær,nb:Helligvær|nn:Helligvær,NO,67.41666667,13.93333333,3153044,
+Q2051148,"Haparanda archipelago","Haparanda archipelago",,SE,65.662236,23.923888,,
+Q4708407,"Alas Islands","Alas Islands",,PG,-4.65,153.06666667,2101058,
+Q7826920,"Torran Rocks","Torran Rocks",,GB,56.2372,-6.41306,2635647,
+Q7856405,"Turtle Group","Turtle Group",,AU,-14.721,145.201,2145783,
+Q7917677,"Ve Skerries","Ve Skerries",,GB,60.373055555,-1.812333333,2634972,
+Q76936,"Frisian Islands","Frisian Islands","ja:フリースラント諸島|zh:弗里西亞群島|nl:Waddeneilanden|da:Vadehavsøerne|de:Friesische Inseln",DK|DE,53.95,8.5,2621860,
+Q93259,"Lesser Antilles","Lesser Antilles","ja:小アンティル諸島|zh:小安的列斯群岛|en-alias:Caribbees|en-alias:Small Antilles|en-alias:the Lesser Antilles|en-alias:the Small Antilles|nl:Kleine Antillen|es:Antillas Menores|fr:Petites Antilles",FR|BB|VE|TT|VC|LC|KN|GD|AG|DM|VI|MS|AI|VG,14.0,-61.0,3578932,13888531
+Q100166,"Orkney Islands",Orkney,"ja:オークニー諸島|zh:奥克尼群岛|en-alias:Orkney I.|en-alias:Orkney Is.|en-alias:Orkney Isl.|en-alias:the Orkneys|nb:Orknøyene|nn:Orknøyane",GB|NO,59.0,-3.0,2640923,
+Q118350,"Caroline Islands","Caroline Islands","en-alias:Carolinas|en-alias:New Philippines|en-alias:Nuevas Filipinas|ja:カロリン諸島|zh:加罗林群岛|en-alias:Carolines|en-alias:Chickpea Islands|en-alias:Islands of the Kings|en-alias:Islas de los Reyes|en-alias:Isles des Rois|en-alias:Isles of the Kings|en-alias:the Carolines",PW|FM,7.3825,147.0375,11185873,
+Q118920,"Society Islands","Society Islands","ja:ソシエテ諸島|zh:社會群島|en-alias:Society Archipelago|fr:archipel de la Société",PF|FR,-16.85,-151.4,4033681,
+Q123377,Hebrides,Hebrides,"ja:ヘブリディーズ諸島|zh:赫布里底群岛|en-alias:Western Islands",GB,58.0,-7.0,2647204,16304905
+Q768065,"Christiana Islands","Christiana Islands","zh:克里斯蒂安娜群島|en-alias:Christiania Islands|el:Χριστιανά Θήρας",GR,36.233333333,25.216666666,259846,7081785
+Q770646,"Batu Islands","Batu Islands","ja:バトゥ諸島|zh:巴都群島|id:Kepulauan Batu",ID,-0.23487,98.36794,1215444,
+Q776075,Écréhous,Écréhous,"ja:エクレウ|zh:艾奎胡岛|en-alias:Ecreho|en-alias:Êcrého|en-alias:Ecrehous|en-alias:Les Ecrehou|en-alias:Les Écréhou",GG|JE,49.283,-1.933,3042119,
+Q24853646,"Spermonde Archipelago","Spermonde Archipelago","en-alias:Termonde|en-alias:Abiring|en-alias:Pabbiring Archipelago|en-alias:Pabbring Archipelago|en-alias:Sangkarang Archipelago|en-alias:Spermonde islands|en-alias:Stermonde|id:Kepulauan Sangkarang",ID,-4.875555555,119.114444444,1633492,
+Q24854716,"Natuna Islands","Natuna Islands","en-alias:Natuna Islands|ja:ナトゥナ諸島|zh:納土納群島|id:Kepulauan Natuna",ID,4.666666666,108.0,1634312,
+Q25046183,"Mu Ko Surin National Park","Surin Islands","en-alias:Surin Marine National Park|ja:ム・コ・スリン国立公園|zh:蘇林群島海洋國家公園|th:หมู่เกาะสุรินทร์",TH,9.417,97.867,,
+Q798019,"Bacan islands","Bacan Islands","ja:バカン島|zh:巴占群島|en-alias:Bachan Islands|en-alias:Bachian Islands|en-alias:Batchian Isalnds|en-alias:Batjan Eilanden|en-alias:Kepulauan Bacan|id:Kepulauan Bacan",ID,-0.615,127.515,1650852,
+Q934813,"Rotuma Group","Rotuma Group","ja:ロツマ諸島|hif:Rotuma Group",FJ,-12.583333333,177.166666666,,
+Q935795,Vesterålen,Vesterålen,ja:ベステローデン諸島|zh:西奧倫群島|nn:Vesterålen|nb:Vesterålen,NO,69.1,15.71666667,3132044,
+Q946258,"Discovery Islands","Discovery Islands","zh:迪斯卡弗里群岛|en-alias:Northern Gulf Islands|fr:îles Discovery",CA,50.2781,-125.152,,
+Q1061195,"Sulu Archipelago","Sulu Archipelago","en-alias:Soo Loo|en-alias:Sooloo|en-alias:Sulu Islands|ja:スールー諸島|zh:苏禄群岛",PH,6.0,121.0,1685367,
+Q2093907,"Manawatāwhi / Three Kings Islands","Manawatāwhi / Three Kings Islands","en-alias:Three Kings Group|en-alias:Three Kings islands|ja:スリーキングズ諸島|zh:三王群岛|mi:Manawatāwhi",NZ,-34.158,172.092,2181191,7259522
+Q2160141,"Tambelan Archipelago","Tambelan Islands","en-alias:Kepulauan Tambelan|en-alias:Tambelan Eilanden|ja:タンベラン諸島|zh:淡美蘭群島|id:Kepulauan Tambelan",ID,1.0,107.5,1625291,
+Q2165273,Strofades,Strofades,"en-alias:Nisides Stamfani Kai Arpyia (Strofades)|en-alias:Nisoi Strofades|ja:ストロファデス島|zh:斯特罗法泽斯群岛|el:Στροφάδες",GR,37.255,21.00944444,253117,
+Q2632038,"Bocas del Toro Archipelago","Bocas del Toro Archipelago","en-alias:Archipiéplago de Bocas del Toro|ja:ボカス・デル・トーロ列島|zh:博卡斯德爾托羅群島|es:Archipiélago de Bocas del Toro",PA,9.333333333,-82.25,3713958,
+Q2654640,"Beryozovye Islands","Beryozovye Islands","en-alias:Björkö|en-alias:Koivistonsaaret|ja:ベリョーザヴィエ諸島|zh:科伊維斯托島|ru:Берёзовые острова",RU,60.33,28.56,,1555721
+Q2658546,"Palm Jebel Ali","Palm Jebel Ali","en-alias:The Palm Jebel Ali|ja:パーム・ジェベル・アリ|zh:傑貝勒阿里棕櫚島|ar:نخلة جبل علي",AE,25.006666666,54.988333333,8469902,
+Q777436,"Eugénie Archipelago","Eugénie Archipelago","ja:イェフゲニー諸島|zh:叶夫根尼娅皇后群岛|en-alias:Eugenie Archipelago|ru:Архипелаг императрицы Евгении",RU,42.95,131.75,2012921,
+Q779027,"Solor Archipelago","Solor Archipelago","ja:ソロール諸島|zh:索洛群島|en-alias:Pulau-pulau Solor|en-alias:Solor-eilanden|id:Kepulauan Solor",ID,-8.416666666,123.5,1626639,
+Q797807,"Babuyan Islands","Babuyan Islands","ja:バブヤン諸島|zh:巴布延群岛|en-alias:Babuyanes Islands",PH,19.1,121.6,1729716,11296438
+Q987983,"Derawan Islands","Derawan Islands","zh:德拉旺群島|id:Kepulauan Derawan",ID,2.25,118.41666667,,
+Q1050549,"Thousand Islands","Thousand Islands","zh:千島群島|ja:サウザンド諸島|es:Islas Thousand|fr:archipel des Mille-Îles",US|CA,44.333333333,-76.0,5140907,
+Q941625,"Maatsuyker Islands","Maatsuyker Islands","en-alias:Maatsuyker Group",AU,-43.63527778,146.30638889,2159280,8661202
+Q2185317,Lolland-Falster,Lolland-Falster,zh:洛兰-法尔斯特|da:Lolland-Falster,DK,54.861111111,11.897222222,,
+Q2202610,"Blekinge archipelago","Blekinge archipelago","ja:ブレーキンゲ諸島|zh:布萊金厄群島|sv:Blekinge skärgård",SE,56.18333333,15.65,,
+Q2663661,"Great Andaman","Great Andaman","ja:大アンダマン諸島|hi:ग्रेट अंडमान",IN,12.5,92.83333333,1270838,
+Q2325506,"Baku Archipelago","Baku Archipelago","zh:巴库群岛|az:Bakı arxipelaqı",AZ,40.283333333,49.966666666,148397,
+Q2465406,"Minin Skerries","Minina Skerries","ja:シュヘリ・ミニナ群島|zh:米尼纳群礁|ru:Шхеры Минина",RU,74.616666666,85.666666666,1498709,
+Q2543245,"Luleå archipelago","Luleå archipelago","sv:Lule skärgård",SE,65.487335,22.435241,,
+Q24900953,"Marajó Archipelago Environmental Protection Area","Marajó Archipelago Environmental Protection Area","pt:Área de Proteção Ambiental do Arquipélago do Marajó",BR,-0.819212,-49.786265,,
+Q24950197,"Diyar Al Muharraq","Diyar Al Muharraq","ar:ديار المحرق",BH,26.31,50.63,,
+Q997637,"Buccaneer Archipelago","Buccaneer Archipelago",,AU,-16.116666666,123.333333333,2075615,
+Q2434403,"Piteå archipelago","Piteå archipelago",,SE,65.193979,21.787047,,
+Q25059169,"Torlesse Islands","Torlesse Islands",,PG,-10.82072,152.21263,2132428,
+Q46772,"Kerguelen Islands","Kerguelen Islands","ja:ケルゲレン諸島|zh:凯尔盖朗群岛|en-alias:Archipel des Kerguelen|en-alias:Desolation Islands|en-alias:Kerguelen's Land|fr:îles Kerguelen",TF|FR,-49.25,69.15,1546556,6063085
+Q179883,"Aeolian Islands","Aeolian Islands","ja:エオリア諸島|zh:埃奥利群岛|en-alias:Æolian Islands|en-alias:Lipari Islands|it:isole Eolie",IT,38.496666666,14.935833333,6941096,3868740
+Q51930,"Isole Tremiti","Tremiti Islands","ja:イーゾレ・トレーミティ|zh:伊索莱特雷米蒂|it:Isole Tremiti",IT,42.116666666,15.5,3175411,41796
+Q59913,"Nuyts Archipelago","Nuyts Archipelago",zh:納茨群島,AU,-32.32888889,133.62527778,2064331,
+Q47134,"Shetland Islands",Shetland,"ja:シェトランド諸島|zh:设德兰群岛|en-alias:Zetland|en-alias:Shetland|en-alias:Shetlands|en-alias:Hjaltland|en-alias:Isl. of Schetland|en-alias:Isle of Schetland|en-alias:Isle of Shetland|en-alias:Isles of Shetland|en-alias:Schetland|en-alias:Schetland I.|en-alias:Schetland Islands|en-alias:Schetlands|en-alias:Shetland Archipelago|en-alias:Shetland I.",GB,60.356666666,-1.260555555,2638010,
+Q180209,"Isles of Scilly","Isles of Scilly","zh:锡利群岛|ja:シリー諸島|en-alias:Scilly|en-alias:Isles of Scilly Rural District|en-alias:Scillonia|en-alias:Scilly Islands|en-alias:the Isles of Scilly",GB,49.92,-6.3,2638384,158039
+Q183110,"Northwestern Hawaiian Islands","Northwestern Hawaiian Islands","ja:北西ハワイ諸島|zh:西北夏威夷群島|en-alias:Leeward Islands|en-alias:Leeward Hawaiian Islands|en-alias:Northwest Hawaiian Islands|en-alias:Northwest Islands|es:Islas de Sotavento",UM|US,25.0,-168.0,5851564,7259241
+Q183416,"Windward Islands","Windward Islands","ja:ウィンドワード諸島|zh:向风群岛|en-alias:South-East Caribbean|en-alias:Windward Islands (southern part)|fr:Windward Islands",FR|BB|TT|VC|LC|GD,13.25,-61.2,3578263,
+Q829084,Vegaøyan,Vegaøyan,"en-alias:Vega Archipelago|en-alias:Vega Islands|zh:維加群島|nn:Vegaøyan|nb:Vegaøyene",NO,65.633333333,11.9,,
+Q841337,"Japanese archipelago","Japanese archipelago","en-alias:Japanese islands|en-alias:Home Islands|en-alias:Japanese Islands|en-alias:the Japanese archipelago|ja:日本列島|zh:日本列島",JP,36.0,138.0,,
+Q1073664,"Chincha Islands","Chincha Islands","en-alias:Islas Chincha|es:Islas Chincha|qu:Chincha wat'akuna|zh:钦查群岛|ja:チンチャ諸島",PE,-13.64,-76.4,3943791,
+Q185018,"Franz Josef Land","Franz Josef Land","en-alias:FJL|en-alias:Franz-Josef Land|ja:ゼムリャフランツァヨシファ|zh:法兰士约瑟夫地群岛|ru:Земля Франца-Иосифа",RU,80.566666666,54.783333333,562426,
+Q183963,Tuamotus,Tuamotus,"ja:トゥアモトゥ諸島|zh:土阿莫土群岛|fr:îles Tuamotu",PF|FR,-18.75,-141.76,4033263,
+Q827173,"Berry Islands","Berry Islands",ja:ベリー諸島|zh:貝里群島,BS,25.566666666,-77.75,3571809,3776644
+Q1937191,"Gorong archipelago","Gorong archipelago","en-alias:Goram Group|en-alias:Goram-Eilanden|en-alias:Gorong Islands|en-alias:Gorong-eilanden|en-alias:Kepulauan Gorom|en-alias:Kepulauan Gorong|en-alias:Kepulauan Gorong Island|en-alias:Pulau Kepulauan Gorong|zh:戈龙群岛|id:Kepulauan Gorong",ID,-4.02283663,131.41691208,1643839,
+Q1943179,"Mokohinau Islands","Mokohinau Islands","en-alias:Moko Hinau Islands|zh:莫科希納烏群島",NZ,-35.917232,175.115346,6244992,
+Q16179843,Geochagundo,Geochagundo,"en-alias:Goecha Islands|ja:巨次群島|ko:거차군도",KR,34.25,125.925,,
+Q24818562,"Achton Friis Islands","Achton Friis Islands","en-alias:Achton Friis Øer",GL,78.966666666,-19.233333333,3263385,15587269
+Q24841965,"Sapudi Islands","Sapudi Islands","en-alias:Sapoedi Eilanden|zh:萨布迪岛|id:Kepulauan Sapudi",ID,-7.166666666,114.5,1628656,
+Q1087292,"Ayu Islands","Ayu Islands","en-alias:Aiou|en-alias:Ajoe Islands|en-alias:Ajoe-eilanden|en-alias:Alou|en-alias:Ayau|en-alias:Ayu Islands|en-alias:Jowl|en-alias:Yowl|id:Kepulauan Ayau|ja:アユ諸島|zh:阿尤群島",ID,0.46666667,131.05,1650971,
+Q1811115,"Barra Isles","Bishop's Isles","en-alias:Bishop's Isles|en-alias:Eileanan Bharraigh|ja:バラ諸島|zh:巴拉群岛",GB,56.811388888,-7.6375,,
+Q1819363,"Archipelago of the Recherche","Recherche Archipelago","en-alias:islands of the Recherche|en-alias:Recherche Archipelago|ja:ルシェルシュ群島",AU,-34.09944444,123.18972222,2062636,
+Q1866307,"Alor Archipelago","Alor Archipelago","en-alias:Allor|en-alias:Alor Eilanden|en-alias:Alor Islands|en-alias:Kepulauan Alor|id:Kepulauan Alor|ja:アロール諸島|zh:阿洛群島",ID,-8.25,124.75,1651607,
+Q1076210,"Chonos Archipelago","Chonos Archipelago","es:Archipiélago de los Chonos|ja:Chonos群島|zh:喬諾斯群島",CL,-45.13333333,-73.95,3894869,
+Q1087314,"Asia Islands","Asia Islands","id:Kepulauan Asia|ja:アシア諸島|zh:阿西亞群島",ID,1.040277777,131.249444444,1651125,
+Q1112052,"Yam Islands","Yam Islands","ru:Ямские острова|zh:亞姆群島",RU,59.205277777,155.523333333,2119598,
+Q1794762,Bolærne,Bolærne,nb:Bolærne|nn:Bolærne|no:Bolærne,NO,59.21453,10.54554,3160809,
+Q1796700,Tarva,"Tarva (Norway)",nb:Tarva|nn:Tarva|zh:塔爾瓦群島,NO,63.8125,9.4207,3134783,6214788
+Q16851776,"Cape Farewell Archipelago","Cape Farewell Archipelago",zh:告别角群岛,GL,59.8167,-43.5833,,9727307
+Q846021,"Southern Coral Group","Southern Coral Group","ja:サザン・コーラル・グループ|zh:南部珊瑚群島|fr:Groupe corallien méridional",SC,-6.5,55.733333333,,
+Q1968721,"Cabrera National Park","Cabrera Archipelago Maritime-Terrestrial National Park","ja:カブレラ群島マリティメ＝テレストリアル国立公園|zh:卡夫雷拉島國家公園|es:Parque Nacional marítimo-terrestre del Archipiélago de Cabrera",ES,39.15833333,2.96666667,,10036151
+Q1999082,"Leeward Islands","Leeward Islands (Society Islands)","ja:リーワード諸島|zh:背风群岛|fr:îles Sous-le-Vent",PF|FR,-16.672015405,-151.479135324,4034364,1363096
+Q16878267,"Småland archipelago","Småland archipelago",,SE,57.5,16.75,,
+Q24727772,"Henrik Krøyer Holme","Henrik Krøyer Holme",,GL,80.63333333,-13.71666667,2760301,
+Q24842961,"Kitsissut Islands","Kitsissut Islands",,GL,59.93333,-45.08333,3425280,10791567
+Q16891371,Fosterøyane,Fosterøyane,nb:Fosterøyane,NO,79.578,19.2393,2731132,
+Q16896592,Dolomittøyane,Dolomittøyane,nb:Dolomittøyane,NO,79.79924,18.35608,2731483,
+Q1915097,"McDonald Islands","McDonald Islands",zh:麥克唐納群島,HM|AU,-53.04166667,72.59888889,1547300,7250946
+Q1917496,"Reef Islands","Reef Islands",ja:リーフ諸島|zh:羅夫群島,SB,-10.244166666,166.304722222,2178525,
+Q1919137,"Melchior Islands","Melchior Islands",zh:梅爾基奧群島,,-64.316666666,-62.95,6637952,
+Q252,Indonesia,Indonesia,"ja:インドネシア|en-alias:id|en-alias:Republic of Indonesia|id:Indonesia|zh:印度尼西亚",ID,-2.0,118.0,1643084,304751
+Q148966,"Solomon Islands","Solomon Islands (archipelago)","en-alias:Solomon Islands archipelago|en-alias:the Solomons|ja:ソロモン諸島|zh:所羅門群島",PG|SB,-8.0,159.0,2086420,
+Q153732,"Mariana Islands","Mariana Islands","en-alias:Ladrones|en-alias:Mariannes|en-alias:Ladrone Islands|en-alias:Mariana Archipelago|en-alias:Marianne Archipelago|en-alias:Marianne Islands|en-alias:the Marianas|ja:マリアナ諸島|zh:马里亚纳群岛|ch:Islas Mariånas|es:islas Marianas",MP|GU|US,16.7,145.78,6269450,7811079
+Q672,Tuvalu,Tuvalu,"en-alias:tv|en-alias:TUV|en-alias:Ellice Islands|ja:ツバル|zh:吐瓦魯",TV,-7.475,178.005556,2110297,2177266
+Q156325,"Juan Fernández Islands","Juan Fernández Islands","en-alias:Juan Fernandez|en-alias:Archipielago Juan Fernandez|en-alias:Archipiélago Juan Fernández|en-alias:Juan Fernandez Islands|zh:胡安·費爾南德斯群島|ja:ファン・フェルナンデス諸島|es:Archipiélago Juan Fernández",CL,-33.641388888,-78.841111111,3886788,7283743
+Q166479,"St Kilda","St Kilda, Scotland","en-alias:St. Kilda|ja:セントキルダ島|zh:聖基爾達島",GB,57.815,-8.5875,,8307660
+Q171132,Cyclades,Cyclades,en-alias:Kykládes|en-alias:Kykládhes|ja:キクラデス諸島|zh:基克拉泽斯群岛|el:Κυκλάδες,GR,37.0,25.166666666,259820,
+Q162126,"Samoan Islands","Samoan Islands","en-alias:Samoa|en-alias:Navigators' Islands|en-alias:Samoa Islands|ja:サモア諸島|zh:萨摩亚群岛|es:Archipiélago de Samoa",US|WS|AS,-14.0,-171.0,5881002,
+Q166131,Antilles,Antilles,"en-alias:Caribbean|en-alias:Caribbean Islands|en-alias:Antillas|en-alias:Antillas Islands|en-alias:Antilles Archipelago|en-alias:Antilles Islands|en-alias:Antilles Isles|en-alias:Caraibe Archipelago|en-alias:Caraibe Islands|en-alias:Caribbe Archipelago|en-alias:Caribbe I.|en-alias:Caribbe Isl.|en-alias:Caribbe Islands|en-alias:Caribbean Archipelago|en-alias:Caribbean Isles|en-alias:Insular America|en-alias:Islands of the Caraibes|en-alias:Islands of the Caribbean|en-alias:Isles of the Caraibes|en-alias:Isles of the Caribbean|en-alias:Lucayan Archipelago|en-alias:Lucayan Islands|en-alias:Lucayans|en-alias:the Antilles|ja:アンティル諸島|zh:安的列斯群島",,18.2176,-67.8639,3491552,11946074
+Q172697,"Marquesas Islands","Marquesas Islands","en-alias:Marquesas|en-alias:Tefenuaenata|ja:マルケサス諸島|zh:馬克薩斯群島|fr:îles Marquises",PF|FR,-8.9,-139.6,4019991,6062951
+Q179722,Föglö,Föglö,en-alias:Fyghelde|sv:Föglö|ja:フォーグロー|zh:弗格勒|fi:Föglö,AX|FI,60.030555555,20.3875,659951,2587475
+Q201698,"Crozet Islands","Crozet Islands","en-alias:Archipel des Crozet|en-alias:Crozet Archipelago|en-alias:Crozet Plateau|en-alias:Iles Crozet|en-alias:Îles Crozet|ja:クローゼー諸島|zh:克罗泽群岛|fr:archipel Crozet",TF|FR,-46.38,51.67,936339,1263891
+Q177608,"Chiloé Archipelago","Chiloé Archipelago","en-alias:Chiloe Archipelago|ja:チロエー群島|zh:奇洛埃群島|es:Archipiélago de Chiloé",CL,-42.6,-73.95,3895072,3072992
+Q14630786,"Sangihe Islands","Sangihe Islands","en-alias:Sangihe|en-alias:Sangihe Eilanden|en-alias:Sangihe Islands|en-alias:איי סנגי|en-alias:סנגי|en-alias:סנגיר|en-alias:Sangi Islands|ja:サンギヘ諸島|zh:桑義赫群島|id:Kepulauan Sangihe",ID,3.0,125.5,1628777,
+Q15088317,"Raja Ampat Islands","Raja Ampat Islands","en-alias:Raja Ampat|ja:ラジャ・アンパット諸島|zh:拉賈安帕特群島|id:Kepulauan Raja Ampat",ID,-0.23333333,130.51666667,11186055,
+Q18386225,"Calventuras Islands","Calventuras Islands",en-alias:Calventuras,MM,16.85276,94.27123,1327749,
+Q205695,"Mascarene Islands","Mascarene Islands","en-alias:Mascarenes|en-alias:Mascarenhas Archipelago|ja:マスカリン諸島|zh:马斯克林群岛|fr:Mascareignes",FR,-20.2,57.75,935495,
+Q12880241,Lichades,Lichades,"en-alias:Likhadhes islands|en-alias:Lichadonisia|el:Λιχάδες",GR,38.82055556,22.81777778,258373,
+Q13383295,"Ogasawara Archipelago","Ogasawara Islands","en-alias:Ogasawara|en-alias:Ogasawara Islands|en-alias:Bonin Archipelago|en-alias:Bonin Islands|en-alias:Ogasawara Shoto|en-alias:Ogasawara Shotō|en-alias:Ogasawara-shotō|en-alias:Ogasawara-Shotō|ja:小笠原諸島|zh:小笠原群岛",JP,27.0,142.16667,2111519,
+Q175057,"Fernando de Noronha","Fernando de Noronha","ja:フェルナンド・デ・ノローニャ|zh:费尔南多·迪诺罗尼亚群岛|pt:Fernando de Noronha",BR,-3.855,-32.425,3399637,303650
+Q197893,"Zhongsha Islands","Zhongsha Islands",ja:中沙諸島|zh:中沙群島|zh-cn:中沙群岛,CN,16.0,114.5,,6753119
+Q205711,"Solovetsky Islands","Solovetsky Islands","ja:ソロヴェツキー諸島|zh:索洛韦茨基群岛|ru:Соловецкие острова",RU,65.024444,35.710556,490834,7251333
+Q25162136,"Greek Islands","Greek Islands","ja:ギリシャの島々|el:Ελληνικά νησιά",GR,38.0,25.0,8133598,
+Q28670474,"Zadar archipelago","Zadar Archipelago",zh:扎达尔群岛,HR,44.01666667,15.01666667,,
+Q16976168,"Södermanland archipelago","Södermanland archipelago",ja:セーデルマンランド諸島,,58.7,17.28333333,,
+Q18127645,Maenggolgundo,Maenggolgundo,ja:孟骨群島,KR,34.2167,125.85,,
+Q18217630,"Virginia Barrier Islands","Virginia Barrier Islands",ja:バリアー諸島,US,37.583333333,-75.616666666,,
+Q30632618,"Saros Islands","Saros Islands",tr:Üçadalar,TR,40.616666666,26.75,739980,
+Q16896733,Kalydon,"Kalydon (Elounda)",el:Καλυδών,GR,35.275,25.749,,11276495
+Q18559944,Nordøyan,Nordøyan,nb:Nordøyan,NO,64.804167,10.545,,
+Q11998890,Rønnbeckøyane,"Rønnbeck Islands",nb:Rønnbeckøyane,NO,78.92616,21.47877,607134,
+Q12004799,Sør-Gjæslingan,Sør-Gjæslingan,nb:Sør-Gjæslingan|nn:Sør-Gjæslingan,NO,64.73979111,10.78153611,,
+Q12241380,"Umm al-Qamari islands in Saudi Arabia","Umm al-Qamari Islands","ar:محمية جزر أم القماري",SA,18.982938888,41.100808333,,
+Q12377862,Utvær,Utvær,nb:Utvær|nn:Utvær,NO,61.033,4.5044,3133129,
+Q17067423,"Tata Islands","Tata Islands",,NZ,-40.802,172.911,2181809,11518604
+Q27221052,"Northern Gilbert Islands","Northern Gilbert Islands",,KI,3.31602,173.11707,2110154,
+Q27221080,"Southern Gilbert Islands","Southern Gilbert Islands",,KI,-0.79099,175.29785,2110117,
+Q27941712,"East Volcano Islands","East Volcano Islands",,IN,13.45,94.27,,
+Q27986852,"Cut in Two Island","Cut in Two Island",,US,41.2547601,-72.7491944,4832317,11105423
+Q28154225,"Interview Group","Interview Group",,IN,12.88,92.7,,
+Q685,"Solomon Islands","Solomon Islands","zh:所罗门群岛|ja:ソロモン諸島|en-alias:the Solomon Islands|en-alias:SOL|en-alias:sb",SB,-9.466666666,159.816666666,2103350,1857436
+Q686,Vanuatu,Vanuatu,"ja:バヌアツ|zh:萬那杜|en-alias:van|en-alias:VAN|en-alias:vu|en-alias:Republic of Vanuatu|en-alias:vut|fr:Vanuatu|bi:Vanuatu",VU,-16.633330555,168.016669444,2134431,2177246
+Q691,"Papua New Guinea","Papua New Guinea","en-alias:Independent State of Papua New Guinea|ja:パプアニューギニア|zh:巴布亚新几内亚|tpi:Papua Niugini",PG,-6.3,147.0,2088628,307866
+Q186233,"Andaman Islands","Andaman Islands","en-alias:Andamans|en-alias:Island of Angamanain|zh:安达曼群岛|ja:アンダマン諸島|hi:अण्डमान",IN,12.5,92.75,1278646,9493295
+Q766,Jamaica,Jamaica,"en-alias:JA|en-alias:Commonwealth of Jamaica|ja:ジャマイカ|zh:牙買加|jam:Jumieka",JM,18.18,-77.4,3489940,555017
+Q769,Grenada,Grenada,en-alias:GRN|en-alias:gd|zh:格瑞那達|ja:グレナダ,GD,12.1,-61.7,3580239,550727
+Q186822,Lofoten,Lofoten,"en-alias:Lofoten Islands|en-alias:Lofoden Islands|zh:罗弗敦群岛|ja:ロフォーテン諸島|nb:Lofoten|nn:Lofoten",NO,68.333055555,14.666388888,3147088,
+Q187251,Vestmannaeyjar,Vestmannaeyjar,"en-alias:Vestmann Islands|ja:ヴェストマン諸島|zh:韦斯特曼纳埃亚尔|is:Vestmannaeyjar",IS,63.387989468,-20.341899494,3412094,3342236
+Q21883880,"Vernon Islands","Vernon Islands","en-alias:Vernon Islands, Northern Territory, Australia|en-alias:Vernon Islands, Northern Territory",AU,-12.0833,131.0333,2059483,11716457
+Q21907896,"Low Isles","Low Isles, Queensland","en-alias:Low Isles, Queensland|en-alias:Low Isles, Queensland, Australia",AU,-16.38216,145.55928,2159427,11677494
+Q32172262,"Ambai Islands","Ambai Archipelago","en-alias:Ambai-eilanden|id:Kepulauan Ambai",ID,-1.942777777,136.343611111,1651566,
+Q47455969,"Aru Islands","Aru Islands","en-alias:Arru|en-alias:Aru Islands|en-alias:Aroe Islands|en-alias:Aroe-eilanden|en-alias:Aru Islands Moluccas|id:Kepulauan Aru",ID,-6.192222222,134.550555555,1651192,
+Q47456053,"Sula Islands","Sula Islands","en-alias:Sulla|en-alias:Zulla|en-alias:Xulla|en-alias:Soela-eilanden|id:Kepulauan Sula",ID,-2.015833333,125.633888888,1626240,
+Q55526474,"Great Natuna","Bunguran Islands","en-alias:Great Natuna Islands|en-alias:Laut Islands|en-alias:North Natuna Islands|en-alias:Noord Natuna Islands|en-alias:North Natoena Islands|id:Kepulauan Natuna Besar",ID,4.0,108.25,1634311,
+Q56064932,Väderöarna,Väderöarna,"en-alias:Weather Islands|sv:Väderöarna",SE,58.56667,11.05,2665933,
+Q56065057,"Koster Islands","Koster Islands",en-alias:Kosteröarna|ja:コステル島|zh:科斯特群島|sv:Kosteröarna,SE,58.9,11.03333,2699553,
+Q56405839,Solvær,Solvær,en-alias:Solværøyene|nb:Solværøyene|nn:Solværøyene,NO,66.363,12.593,3137737,
+Q58176635,"Small Isles","Small Isles, Argyll","en-alias:Small Isles, Argyll and Bute",GB,55.85,-5.91667,2637617,
+Q60787313,"Krakatoa archipelago","Krakatoa archipelago","en-alias:Krakatau Islands|en-alias:Krakatau-Groep|ja:クラカタウ諸島|zh:喀拉喀托群島|id:Pulau-Pulau Krakatau",ID,-6.102,105.423,1639432,
+Q102285156,"Gornja Siga","Gornja Siga","en-alias:Siga|en-alias:Pocket 4|en-alias:Pocket 1",,45.7693,18.8709,,16381727
+Q115216179,Brattværet,Brattværet,en-alias:Brattvær|nb:Brattværet|nn:Brattværet,NO,63.45259,7.81313,,16264307
+Q709,"Marshall Islands","Marshall Islands","en-alias:mh|en-alias:Republic of the Marshall Islands|ja:マーシャル諸島|mh:M̧ajeļ|zh:馬紹爾群島",MH,9.82,169.29,2080185,571771
+Q192188,"Chagos Archipelago","Chagos Archipelago","en-alias:Chagos Islands|ja:チャゴス諸島|zh:查戈斯群岛",IO|GB,-6.283333333,72.083333333,1281792,7810654
+Q207383,"South Orkney Islands","South Orkney Islands","en-alias:Orcadas del Sur|ja:サウス・オークニー諸島|zh:南奥克尼群岛",,-60.6,-45.5,6625763,938061
+Q21052112,"Solentiname Islands","Solentiname Islands",en-alias:Solentiname|ja:ソレンティナメ列島|es:Solentiname,NI,11.181875,-85.029061111,3616237,16404171
+Q192281,"Severnaya Zemlya","Severnaya Zemlya","en-alias:Northern Zemlya|ja:セヴェルナヤ・ゼムリャ諸島|zh:北地群岛|ru:Северная Земля",RU,79.75,98.25,1492613,
+Q192626,"Hawaiian Islands","Hawaiian Islands","en-alias:Sandwich Islands|en-alias:Mokupuni o Hawai‘i|zh:夏威夷群島|ja:ハワイ諸島|es:Archipiélago de Hawái|haw:Mokupuni o Hawai‘i",US,20.75,-156.15,5855811,7259209
+Q208643,"Malay Archipelago","Malay Archipelago","ja:マレー諸島|zh:马来群岛|id:Kepulauan Melayu|ms:Kepulauan Melayu|pt:Arquipélago malaio|ta:மலாய் தீவுக்கூட்டம்",ID|SG|TL|PG|MY|BN|PH,-2.080581841,126.546886941,1636682,
+Q22495712,"Thirty Thousand Islands","Thirty Thousand Islands","ja:サーティ・サウザンド・アイランズ|fr:Trente Mille Îles",CA,45.372777777,-80.4175,6165253,
+Q19868346,Beşadalar,Beşadalar,"tr:Beş Adalar",TR,36.1825,30.4053,321407,3502443
+Q22449325,"Archipel de Ouapitagone","Ouapitagone Archipelago","fr:archipel de Ouapitagone",CA,50.195555555,-60.279722222,5886701,
+Q49295623,"Chokaa Islands","Chokaa Islands","sw:Visiwa vya Chokaa",TZ,-7.40928,39.43242,160398,
+Q49296288,"Makatumbi Islands","Makatumbi Islands","sw:Visiwa vya Makatumbe",TZ,-6.79518,39.33449,155172,
+Q21895344,"Cervantes Islands","Cervantes Islands",,AU,-30.526460398,115.045842695,2074663,
+Q65040290,"Danske Islands","Danske Islands",,GL,78.15859,-19.2669,,
+Q65040412,"Western Group","Western Group",,PT,39.443611111,-31.199166666,,
+Q65040441,"Monjes del Norte","Monjes del Norte",,VE,12.485,-70.915,,
+Q65075807,"Minong Traditional Cultural Property","Minong Traditional Cultural Property",,US,48.0,-88.916666666,,
+Q104859208,"Chipping Norton Islands","Chipping Norton Islands",,AU,-33.901221,150.961327,,
+Q109284719,"Porcupine Islands","Porcupine Islands",,US,44.397222222,-68.179166666,,
+Q710,Kiribati,Kiribati,"en-alias:ki|en-alias:Republic of Kiribati|ja:キリバス|zh:吉里巴斯",KI,1.466666666,173.033333333,4030945,571178
+Q712,Fiji,Fiji,"en-alias:Viti|en-alias:fj|en-alias:Fijī|en-alias:Fijī Gaṇarājya|en-alias:Matanitu Tugalala o Viti|en-alias:Republic of Fiji|en-alias:Republic of the Fiji Islands|zh:斐濟|ja:フィジー|fj:Viti|hif:Fiji",FJ,-18.0,178.0,2205218,571747
+Q781,"Antigua and Barbuda","Antigua and Barbuda","en-alias:Antigua & Barbuda|en-alias:Antigua–Barbuda|en-alias:Antigua-Barbuda|ja:アンティグア・バーブーダ|zh:安提瓜和巴布达|es:Antigua y Barbuda",AG,17.116666666,-61.85,3576396,536900
+Q786,"Dominican Republic","Dominican Republic","en-alias:RD|en-alias:Dominicana|en-alias:DomRep|en-alias:Republica Dominicana|en-alias:República Dominicana|zh:多明尼加|ja:ドミニカ共和国|es:República Dominicana",DO,18.8,-70.2,3508796,307828
+Q826,Maldives,Maldives,"en-alias:MDV|en-alias:mv|en-alias:Republic of Maldives|ja:モルディブ|zh:馬爾代夫|dv:ދިވެހިރާއްޖެ",MV,4.18,73.51,1282028,536773
+Q778,"The Bahamas","The Bahamas","en-alias:Bahamas|en-alias:bs|en-alias:Bahama Islands|en-alias:Commonwealth of the Bahamas|en-alias:Commonwealth of The Bahamas|en-alias:Bahamas, The|zh:巴哈馬|ja:バハマ",BS,25.0,-77.4,3572887,547469
+Q754,"Trinidad and Tobago","Trinidad and Tobago","en-alias:Republic of Trinidad and Tobago|en-alias:tt|en-alias:Trinidad & Tobago|ja:トリニダード・トバゴ|zh:千里達及托巴哥",TT,10.666666666,-61.516666666,3573591,555717
+Q757,"Saint Vincent and the Grenadines","Saint Vincent and the Grenadines","en-alias:St. Vincent|en-alias:St Vincent|en-alias:Saint Vincent|en-alias:vc|en-alias:St Vincent and the Grenadines|en-alias:St. Vincent and the Grenadines|en-alias:vct|zh:圣文森特和格林纳丁斯|ja:セントビンセント・グレナディーン",VC,13.25,-61.2,3577815,550725
+Q210907,"Haida Gwaii","Haida Gwaii","en-alias:Queen Charlotte Islands|ja:ハイダ・グワイ|zh:夏洛特皇后群岛|fr:Haïda Gwaïi",CA,53.0,-132.0,6115068,6439518
+Q212893,"Aran Islands","Aran Islands","en-alias:The Arans|en-alias:Arans|ja:アラン諸島|zh:阿倫群島|ga:Oileáin Árann",IE,53.116666666,-9.7,2966947,16265240
+Q249870,"Kinmen County",Kinmen,"en-alias:Jinmen County|en-alias:Chin-men|en-alias:Chin-men Tao|en-alias:Quemoy|en-alias:Wudao|en-alias:Chinmen|zh:金門縣|ja:金門県|zh-tw:金門縣|szy:Cin-men a kuwan",TW,24.44,118.33,1676511,3339695
+Q270844,"World Islands","The World (archipelago)","en-alias:The World|en-alias:Community 303|en-alias:The World Islands|ja:The World|zh:世界群島|ar:جزر العالم",AE,25.235570132,55.164501769,8469718,
+Q271674,"Phoenix Islands","Phoenix Islands","en-alias:Rawaki|en-alias:Phoenix Islands|en-alias:Rawaki Islands|ja:フェニックス諸島|zh:菲尼克斯群岛",KI,-3.66666667,-172.33333333,7521379,7229955
+Q271876,"Gilbert Islands","Gilbert Islands","en-alias:Gilberts|en-alias:Kingsmill|en-alias:King's-Mill Islands|en-alias:Kingsmill Group|en-alias:Tungaru|ja:ギルバート諸島|zh:吉尔伯特群岛",KI,0.581636,173.508587,2110215,7229957
+Q273303,Langkawi,Langkawi,"en-alias:Langkawi Island|en-alias:Langkawi Islands|en-alias:Langkawi, the Jewel of Kedah|en-alias:Pulau Langkawi|ja:ランカウイ島|zh:浮罗交怡|ms:Langkawi",MY,6.34567,99.86349,1222461,3513653
+Q277294,"Palm Jumeirah","Palm Jumeirah","en-alias:The Palm Jumeirah|ja:パーム・ジュメイラ|zh:朱美拉棕櫚島|ar:نخلة الجميرة",AE,25.117222222,55.134444444,,1297972
+Q292072,"Lavezzi Islands","Lavezzi archipelago","en-alias:Lavezzi|en-alias:Iles Lavezzi|en-alias:Îles Lavezzi|en-alias:Lavezzi Island|ja:ラヴェジ島|zh:拉韋齊群島|fr:îles Lavezzi",FR,41.340916666,9.254111111,3005613,3579402
+Q292411,"Magdalen Islands","Îles de la Madeleine (Senegal)","en-alias:Iles des Madeleines|en-alias:Islands of the Madeleine|ja:マドレーヌ諸島|zh:馬德萊娜群島|fr:îles de la Madeleine",SN,14.65374,-17.47108,2249074,
+Q292600,Chausey,Chausey,"en-alias:Chausey Islands|ja:ショゼー諸島|zh:绍塞群岛|fr:îles Chausey",FR,48.886944444,-1.8225,3025851,224243
+Q3284315,"Samudra Pasai","Samudera Pasai Sultanate","en-alias:Samudra Pasai Sultanate|en-alias:Sultanate of Samudra Pasai|en-alias:Sumadera Pasai|ja:サムドラ・パサイ王国|zh:苏木都剌国",,5.1340555,97.2005618,,
+Q125758885,"Once Islas","Once Islas","en-alias:Eleven Islands",PH,7.149166666,122.263611111,,
+Q292684,"Disappointment Islands","Disappointment Islands","en-alias:Iles du Desappointement|en-alias:Îles du Désappointement|ja:ディサポイントメント諸島|zh:失望群島|fr:îles du Désappointement",PF|FR,-14.166666666,-141.266666666,4034571,
+Q292688,"King George Islands","King George Islands","en-alias:Iles du Roi Georges|en-alias:Îles du Roi Georges|zh:喬治王群島|fr:îles du Roi Georges",PF|FR,-14.53333,-145.13333,4033704,1401904
+Q292695,"Salvation's Islands","Salvation Islands","en-alias:Safety Islands|ja:ロワイヤル島|zh:萨吕群岛|fr:îles du Salut",GF|FR,5.285833333,-52.585833333,3380359,
+Q292728,"Îles d'Hyères","Îles d'Hyères","en-alias:Hyeres Islands|en-alias:Hyères Islands|en-alias:Iles d'Hyeres|en-alias:Iles d'Hyères|en-alias:Îles d'Or|en-alias:Iles des Hyeres|ja:イエール諸島|zh:耶尔群岛|fr:îles d'Hyères",FR,43.01,6.4045,3012936,
+Q2746725,"Archipelago of Gothenburg","Gothenburg archipelago","en-alias:Gothenburg Archipelago|zh:哥德堡群島|sv:Göteborgs skärgård",SE,57.616666666,11.783333333,,
+Q2797542,"Scotia Arc","Scotia Arc","en-alias:Scotia Ridge|ja:スコシア弧|zh:斯科舍島弧",,-57.5,-40.0,,
+Q292608,"îles Nuageuses","Îles Nuageuses","en-alias:Iles Nuageuses|en-alias:Nuageuses|zh:尼阿熱斯群島|fr:îles Nuageuses",TF|FR,-48.605555555,68.715277777,1546191,1559837
+Q292642,"Lérins Islands","Lérins Islands","en-alias:Iles de Lerins|en-alias:Îles de Lérins|en-alias:Isles of Lerins|en-alias:Isles of Lérins|en-alias:Lerins Islands|ja:レランス島|zh:萊蘭群島|fr:îles de Lérins",FR,43.5175,7.045,3002333,8774633
+Q292647,"Petite Terre Islands","Petite Terre Islands","en-alias:Iles de la Petite Terre|en-alias:Îles de la Petite Terre|en-alias:National Nature Reserve of Iles de la Petite-Terre|en-alias:National Nature Reserve of Îles de la Petite-Terre|en-alias:Petite-Terre Islands|ja:プティト・テール諸島|zh:珀蒂特特爾群島|fr:îles de la Petite-Terre",FR,16.170833333,-61.115277777,3578652,448615
+Q292657,"Îles des Saintes","Îles des Saintes","en-alias:Sent|en-alias:Les Saintes|en-alias:Climate of les Saintes|en-alias:Culture of les Saintes|en-alias:Economy of les Saintes|en-alias:Environment of les Saintes|en-alias:Fauna of Les Saintes|en-alias:Flora of les Saintes|en-alias:Geography of les Saintes|en-alias:History of les Saintes|en-alias:Iles des Saintes|en-alias:Isles des Saintes|en-alias:Language of les Saintes|en-alias:Les Saintes earthquake|en-alias:Les Saintes Islands|en-alias:Lésent|en-alias:Saintes Islands|en-alias:Transport in les Saintes|ja:サント諸島|zh:桑特群島|fr:îles des Saintes",GP|FR,15.85,-61.6,3578934,4174184
+Q292672,"Duke of Gloucester Islands","Duke of Gloucester Islands","en-alias:Îles du Duc de Gloucester|zh:格洛斯特公爵群島|fr:îles du Duc de Gloucester",PF|FR,-20.565472222,-143.295777777,4034568,
+Q211844,"Palm Islands","Palm Islands","ja:パーム・アイランド|zh:棕櫚群島|ar:جزر النخيل",AE,25.116944,55.131944,,
+Q234796,"Line Islands","Line Islands","ja:ライン諸島|zh:莱恩群岛|es:Islas de la Línea",US|KI,1.7,-157.2,4030941,11138433
+Q236601,"Glorioso Islands","Glorioso Islands","ja:グロリオソ諸島|zh:格洛里厄斯群岛|fr:îles Glorieuses|mg:Nosy Glorieuses",TF|FR|MG,-11.55,47.333333333,1024033,6080163
+Q7385537,"Ryukyu arc","Ryukyu Arc",ja:琉球弧|zh:琉球弧,JP,26.33333333,128.66666667,,
+Q292594,"Two Groups Islands","Two Groups Islands","zh:雙子群島|fr:îles Deux Groupes",PF|FR,-18.13333333,-142.25,,6063079
+Q2302018,"Sunda Arc","Sunda Arc","ja:スンダ弧|zh:巽他島弧|id:Busur Sunda",ID,-7.491667,110.004444,,
+Q12015812,"Marker Wadden","Marker Wadden","nl:Marker Wadden",NL,52.583333333,5.383333333,,
+Q250574,"Kent Group","Kent Group",,AU,-39.466666666,147.308333333,2161603,
+Q928,Philippines,Philippines,"ja:フィリピン|zh:菲律賓|en-alias:RP|en-alias:Republic of the Philippines|en-alias:Philippine Islands|en-alias:The Philippines",PH,12.0,123.0,1694008,443174
+Q970,Comoros,Comoros,"en-alias:the Comoros|en-alias:km|zh:葛摩|ja:コモロ|en-alias:al-Ittiḥād al-Qumurī|en-alias:Juzur al-Qamar|en-alias:Juzur al-Qumur|en-alias:Massiwa ya komori|en-alias:ouvoimoja wakomori|en-alias:Udzima wa Komori|en-alias:Union des Comores|en-alias:Union of the Comoros|ar:جزر القمر|fr:Comores",KM,-12.3,43.7,921929,535790
+Q1042,Seychelles,Seychelles,"en-alias:Republic of Seychelles|en-alias:sc|en-alias:SEY|ja:セーシェル|zh:塞舌尔|fr:Seychelles",SC,-7.1,52.766667,241170,536765
+Q1011,"Cape Verde","Cape Verde","ja:カーボベルデ|en-alias:Cape Verde Islands|en-alias:Republic of Cabo Verde|en-alias:Republic of Cape Verde|zh:佛得角|kea:Kabu Verdi|pt:Cabo Verde",CV,15.3,-23.7,3374766,535774
+Q1027,Mauritius,Mauritius,"en-alias:Maurice|en-alias:MRI|en-alias:MU|en-alias:Moris|en-alias:Republic of Mauritius|zh:毛里求斯|ja:モーリシャス|fr:Maurice",MU,-20.2,57.5,934292,535828
+Q1039,"São Tomé and Príncipe","São Tomé and Príncipe","en-alias:Sao Tome and Principe|en-alias:Democratic Republic of São Tomé and Príncipe|en-alias:Sao Tome & Principe|en-alias:São Tomé og Príncipe|en-alias:st|ja:サントメ・プリンシペ|pt:São Tomé e Príncipe|zh:圣多美和普林西比",ST,0.316667,6.6,2410758,535880

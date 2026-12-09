@@ -11,7 +11,7 @@ An example of such a parser is the [Edinburgh Geoparser](https://www.ltg.ed.ac.u
 Bearing this in mind, the approach I’ve taken here is to create a very simple geoparser that is focussed on fairly large areas, especially those relevant to biodiversity, and is aimed at geoparsing text such as abstracts of scientific papers. It is not intended to be used to parse locality data for specimens, for example. For that level of granularity I think GBIF is probably the best gazetteer we have (see [GBIF Geocoder](https://rdmpage.github.io/gbif-geocoder)).
 
 To create the Glasgow Geoparser I fetch localities from Wikidata and create a CSV file with basic data including names and geographic coordinates, along the lines of [wikidata-gazetteer
-Public](https://github.com/Wikidata-Gazetteer/wikidata-gazetteer) but with fewer terms, and with a much smaller subset of Wikidata. Once this data is assembled I parse it and create a  trie. This makes it easy to quickly test for any string whether it occurs in the dataset. I use the FlashText algorithm to parse a block of text and extract all string that match names in the dataset. 
+Public](https://github.com/Wikidata-Gazetteer/wikidata-gazetteer) but with fewer terms, and with a much smaller subset of Wikidata. Once this data is assembled I parse it and create a table of names (originally a trie). This makes it easy to quickly test for any string whether it occurs in the dataset. I use the FlashText algorithm to parse a block of text and extract all string that match names in the dataset. 
 
 
 ## Wikidata
@@ -30,16 +30,18 @@ longitude | longitude in decimal degrees
 geonames_id | id in GeoNames
 osm_id | id in OpenStreetMap
 
-For some queries Wikidata times out, so an alternative is to use two queries. The first finds a set of ids that match a query (e.g., islands > 20,000 km<sup>2</sup> in area) then run those ids through `idquery.php` which chunks the set of ids into smaller pieces and runs a query for that set of ids. In other words, we are simply asking for properties of a known id. This approach also enable us to have a list of localities that might not match a simple query (e.g., countries) but which is of interest.
+For some queries Wikidata times out, so we use two queries. The first finds a set of ids that match a query (e.g., islands > 10 km<sup>2</sup> in area), then `wikidata.php` chunks the set of ids into smaller pieces and runs a details query for each chunk. In other words, we are simply asking for properties of a known id. This approach also enable us to have a list of localities that might not match a simple query (e.g., countries) but which is of interest.
 
 
 ## FlashText
 
-The algorithm for locating geographic names in text uses a [trie](https://en.wikipedia.org/wiki/Trie) and is described in a paper by [Vikash Singh](https://github.com/vi3k6i5).
+The algorithm for locating geographic names in text is described in a paper by [Vikash Singh](https://github.com/vi3k6i5).
 
 > Singh, V. (2017). Replace or Retrieve Keywords In Documents at Scale. CoRR, abs/1711.00046. http://arxiv.org/abs/1711.00046
 
-To implement this algorithm I used [Trie tree (prefix tree) detailed-PHP code implementation](https://www.programmerall.com/article/4530755185/) as a starting point, then modified it following the Python code given in the article by Vikash Singh. Typically in a trie there is a “stop” character to indicate the end of a word. In this case we also have a pointer to a data object, namely the data from Wikidata. Hence if we find a term in the trie we can instantly retrieve the corresponding data.
+FlashText walks along the text once, and at each word start finds the longest name that begins there and ends at a word boundary. The first version of this project stored names in a [trie](https://en.wikipedia.org/wiki/Trie), using [Trie tree (prefix tree) detailed-PHP code implementation](https://www.programmerall.com/article/4530755185/) as a starting point, modified following the Python code given in the article by Vikash Singh. Once the gazetteer grew to ~8,000 places and ~40,000 names the trie (a PHP object per character) took 366 MB to load, so `gazetteer.php` now keeps names in a hash table and, at each word start, tries the longest run of words first. The matches are the same; loading takes ~35 MB and a few hundredths of a second.
+
+The gazetteer is stored in `gazetteer.json`, one JSON object per line (a header, then one line per place, then one line per name with the ids of the places it may refer to), sorted so that rebuilding after small data changes gives small diffs.
 
 ## Output
 
@@ -48,7 +50,23 @@ The output of the algorithm is a list of all the strings in the text that match 
 
 ## Build database
 
-Datasets are created in `Wikidata` folder. Run `wikidata-to-trie.php` in root folder to parse csv files into trie structure.
+Datasets are created in the `wikidata` folder by `php wikidata.php` (or `php wikidata.php countries adm1` to rebuild only some). Each dataset is a list of Wikidata ids, either from a SPARQL query (countries: anything with an ISO 3166-1 code that hasn't been dissolved; adm1: their first-level subdivisions; islands over 10 km²; archipelagos with an English Wikipedia article; capitals of countries and territories) or from a text file (`islands.txt`, `extra.txt`), followed by a details query run in chunks.
+
+Alternate names are tagged with their language (e.g. `pt:Amazonas`, `en-alias:State of Amazonas`). Only English aliases, Chinese and Japanese labels, and labels in the official language(s) of the place or its country are fetched. Labels in other languages caused false matches (e.g., the German label "Western" for several "Western Province"s).
+
+Run `php build-gazetteer.php` in the root folder to build `gazetteer.json`. It adds the English name, the English Wikipedia title (minus any disambiguation), short forms of administrative names ("Amazonas Department" → "Amazonas"), and alternate names, except those that are lower case, shorter than four characters, made only of generic words ("Western", "Central"), or listed in `wikidata/stopnames.txt`.
+
+Matching is case-sensitive (so ordinary words such as "chad" don't match), but words in all capitals are converted to title case first, so headings such as "INSECTS OF SAMOA" still match.
+
+## Resolving ambiguous names
+
+Many names match more than one place ("Amazonas" is in Brazil, Colombia, Peru and Venezuela). The gazetteer keeps every candidate, and `resolve.php` picks one using the other names in the text:
+
+- each name votes for the countries and continents of its candidates (an ambiguous name splits its vote)
+- other names nearby on the map add support that decays with distance
+- a name immediately followed by a country, as in "Amazonas, Colombia" or "Sabah (Malaysia)", strongly favours the candidate in that country
+
+Each result gets a `resolution` object with the number of candidates, a score, the alternatives, and flags: `tied` (context didn't decide), `isolated` (little support from the rest of the text, possibly a false positive), and `explicit_parent`. Run `php examples.php` to see the resolver on some example sentences.
 
 
 ## Queries

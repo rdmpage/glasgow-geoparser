@@ -1,186 +1,255 @@
 wikidata_id,name,enwiki_title,alternate_names,country_code,latitude,longitude,geonames_id,osm_id
-Q258,South Africa,South Africa,Afrique du Sud|Sudáfrica|南非|Südafrika,ZA,-29.0,24.0,953987,87565
-Q16,Canada,Canada,Canadá|Canada|Kanada|加拿大,CA,56.0,-109.0,6251999,1428125
-Q298,Chile,Chile,智利|Chili|Chile|Chile,CL,-33.0,-71.0,3895114,167454
-Q20,Norway,Norway,挪威|Norvège|Noruega|Norwegen,NO,65.0,11.0,3144096,1059668
-Q27,Ireland,Republic of Ireland,愛爾蘭共和國|Irland|Irlanda|Irlande,IE,53.0,-8.0,2963597,62273
-Q334,Singapore,Singapore,Singapur|Singapour|Singapur|新加坡,SG,1.3,103.8,1880251,536780
-Q17,Japan,Japan,日本|Japón|Japon|Japan,JP,35.0,136.0,1861060,382313
-Q262,Algeria,Algeria,阿爾及利亞|Algérie|Algerien|Argelia,DZ,28.0,1.0,2589581,192756
-Q265,Uzbekistan,Uzbekistan,乌兹别克斯坦|Usbekistan|Uzbekistán|Ouzbékistan,UZ,41.0,66.0,1512440,196240
-Q28,Hungary,Hungary,匈牙利|Ungarn|Hongrie|Hungría,HU,47.0,19.0,719819,21335
-Q347,Liechtenstein,Liechtenstein,列支敦斯登|Liechtenstein|Liechtenstein|Liechtenstein,LI,47.145,9.553889,3042058,1155955
-Q423,North Korea,North Korea,朝鮮民主主義人民共和國|Nordkorea|Corea del Norte|Corée du Nord,KP,40.0,127.0,1873107,192734
-Q29,Spain,Spain,西班牙|Espagne|Spanien|España,ES,40.2,-3.5,2510769,1311341
-Q398,Bahrain,Bahrain,巴林|Bahreïn|Baréin|Bahrain,BH,26.0675,50.55111,290291,378734
-Q399,Armenia,Armenia,Armenien|亞美尼亞|Arménie|Armenia,AM,40.38333,44.95,174982,364066
-Q30,United States,United States,Vereinigte Staaten|Estados Unidos|美國|États-Unis,US,39.828175,-98.5795,6252001,148838
-Q31,Belgium,Belgium,比利時|Belgique|Bélgica|Belgien,BE,50.64111,4.6680555,2802361,52411
-Q408,Australia,Australia,Australie|Australien|Australia|澳大利亚,AU,-25.0,133.0,2077456,80500
-Q32,Luxembourg,Luxembourg,卢森堡|Luxemburg|Luxembourg|Luxemburgo,LU,49.77,6.13,2960313,2171347
-Q414,Argentina,Argentina,Argentinien|阿根廷|Argentine|Argentina,AR,-34.0,-64.0,3865483,286393
-Q33,Finland,Finland,Finnland|芬蘭|Finlande|Finlandia,FI,65.0,27.0,660013,54224
-Q34,Sweden,Sweden,Schweden|Suecia|Suède|瑞典,SE,61.0,15.0,2661886,52822
-Q424,Cambodia,Cambodia,Kambodscha|Camboya|Cambodge|柬埔寨,KH,12.5,105.0,1831722,49898
-Q36,Poland,Poland,波蘭|Polen|Pologne|Polonia,PL,52.0,19.0,798544,49715
-Q664,New Zealand,New Zealand,新西兰|Nueva Zelanda|Neuseeland|Nouvelle-Zélande,NZ,-41.2,174.0,2186224,556706
-Q668,India,India,印度|Inde|Indien|India,IN,22.8,83.0,1269750,304716
-Q35,Denmark,Denmark,丹麥|Dänemark|Danemark|Dinamarca,DK,56.0,10.0,2623032,50046
-Q574,Timor-Leste,Timor-Leste,Timor oriental|Timor Oriental|Osttimor|東帝汶,TL,-8.966667,125.75,1966436,305142
-Q657,Chad,Chad,乍得|Tschad|Chad|Tchad,TD,15.466667,19.4,2434508,2361304
-Q37,Lithuania,Lithuania,Lituanie|立陶宛|Litauen|Lituania,LT,55.2,24.0,597427,72596
-Q38,Italy,Italy,Italie|Italia|Italien|意大利,IT,42.5,12.5,3175395,365331
-Q672,Tuvalu,Tuvalu,Tuvalu|Tuvalu|Tuvalu|吐瓦魯,TV,-7.475,178.00555,2110297,2177266
-Q39,Switzerland,Switzerland,瑞士|Suiza|Schweiz|Suisse,CH,46.79856,8.231973,2658434,51701
-Q683,Samoa,Samoa,Samoa|Samoa|Samoa|萨摩亚,WS,-13.745,-172.2175,4034894,1872673
-Q685,Solomon Islands,Solomon Islands,Salomonen|Îles Salomon|Islas Salomón|所罗门群岛,SB,-9.466666,159.81667,2103350,1857436
-Q40,Austria,Austria,奧地利|Österreich|Autriche|Austria,AT,48.0,14.0,2782113,16239
-Q686,Vanuatu,Vanuatu,Vanuatu|Vanuatu|Vanuatu|萬那杜,VU,-16.633331,168.01666,2134431,2177246
-Q691,Papua New Guinea,Papua New Guinea,巴布亚新几内亚|Papouasie-Nouvelle-Guinée|Papua-Neuguinea|Papúa Nueva Guinea,PG,-6.3,147.0,2088628,307866
-Q41,Greece,Greece,希腊|Griechenland|Grecia|Grèce,GR,38.5,23.0,390903,192307
-Q43,Turkey,Turkey,土耳其|Turquie|Türkei|Turquía,TR,39.0,36.0,298795,174737
-Q695,Palau,Palau,帛琉|Palaos|Palaos|Palau,PW,7.466667,134.55,1559582,571805
-Q697,Nauru,Nauru,瑙鲁|Nauru|Nauru|Nauru,NR,-0.5275,166.935,2110425,571804
-Q45,Portugal,Portugal,葡萄牙|Portugal|Portugal|Portugal,PT,38.7,-9.183333,2264397,295480
-Q702,Federated States of Micronesia,Federated States of Micronesia,États fédérés de Micronésie|Estados Federados de Micronesia|Föderierte Staaten von Mikronesien|密克罗尼西亚联邦,FM,6.9166665,158.18333,2081918,571802
-Q711,Mongolia,Mongolia,蒙古國|Mongolei|Mongolie|Mongolia,MN,46.0,105.0,2029969,161033
-Q96,Mexico,Mexico,Mexiko|墨西哥|Mexique|México,MX,23.0,-102.0,3996063,114686
-Q114,Kenya,Kenya,Kenia|肯尼亚|Kenia|Kenya,KE,0.1,38.0,192950,192798
-Q733,Paraguay,Paraguay,Paraguay|巴拉圭|Paraguay|Paraguay,PY,-23.5,-58.0,3437598,287077
-Q77,Uruguay,Uruguay,Uruguay|Uruguay|烏拉圭|Uruguay,UY,-33.0,-56.0,3439705,287072
-Q79,Egypt,Egypt,埃及|Ägypten|Égypte|Egipto,EG,27.0,29.0,357994,1473947
-Q712,Fiji,Fiji,斐濟|Fidji|Fiyi|Fidschi,FJ,-18.0,178.0,2205218,571747
-Q717,Venezuela,Venezuela,委內瑞拉|Venezuela|Venezuela|Venezuela,VE,8.0,-67.0,3625428,272644
-Q142,France,France,法國|Frankreich|France|Francia,FR,47.0,2.0,3017382,2202162
-Q739,Colombia,Colombia,Kolumbien|哥伦比亚|Colombie|Colombia,CO,4.0,-73.25,3686110,120027
-Q115,Ethiopia,Ethiopia,埃塞俄比亚|Äthiopien|Etiopía|Éthiopie,ET,9.0,40.0,337996,192800
-Q117,Ghana,Ghana,Ghana|Ghana|Ghana|迦納,GH,8.03,-1.08,2300660,192781
-Q734,Guyana,Guyana,圭亚那|Guyana|Guyana|Guyana,GY,5.733333,-59.316666,3378535,287083
-Q736,Ecuador,Ecuador,厄瓜多尔|Ecuador|Ecuador|Équateur,EC,-1.0,-78.0,3658394,108089
-Q145,United Kingdom,United Kingdom,英国|Vereinigtes Königreich|Royaume-Uni|Reino Unido,GB,54.6,-2.0,2635167,62149
-Q148,People's Republic of China,China,république populaire de Chine|中华人民共和国|República Popular China|Volksrepublik China,CN,35.844723,103.45194,1814991,270056
-Q750,Bolivia,Bolivia,玻利維亞|Bolivie|Bolivia|Bolivien,BO,-17.05687,-64.99123,3923057,252645
-Q754,Trinidad and Tobago,Trinidad and Tobago,Trinidad und Tobago|Trinidad y Tobago|Trinité-et-Tobago|千里達及托巴哥,TT,10.666667,-61.516666,3573591,555717
-Q155,Brazil,Brazil,巴西|Brésil|Brasil|Brasilien,BR,-14.0,-53.0,3469034,59470
-Q757,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Saint-Vincent-et-les-Grenadines|San Vicente y las Granadinas|St. Vincent und die Grenadinen|圣文森特和格林纳丁斯,VC,13.0139,-61.2296,3577815,550725
-Q159,Russia,Russia,俄罗斯|Russland|Russie|Rusia,RU,66.416664,94.25,2017370,60189
-Q183,Germany,Germany,德國|Allemagne|Alemania|Deutschland,DE,51.5,10.5,2921044,51477
-Q183,Germany,Germany,德國|Allemagne|Alemania|Deutschland,DE,51.0,10.0,2921044,51477
-Q760,Saint Lucia,Saint Lucia,Sainte-Lucie|St. Lucia|圣卢西亚|Santa Lucía,LC,13.883333,-60.966667,3576468,550728
-Q763,Saint Kitts and Nevis,Saint Kitts and Nevis,Saint-Christophe-et-Niévès|San Cristóbal y Nieves|St. Kitts und Nevis|聖克里斯多福及尼維斯,KN,17.271667,-62.666668,3575174,536899
-Q213,Czech Republic,Czech Republic,捷克|Tchéquie|Tschechien|República Checa,CZ,50.0,15.0,3077311,51684
-Q784,Dominica,Dominica,Dominica|Dominica|多米尼克|Dominique,DM,15.416667,-61.333332,3575830,307823
-Q184,Belarus,Belarus,Bielorrusia|白俄羅斯|Biélorussie|Belarus,BY,53.52833,28.046667,630336,59065
-Q766,Jamaica,Jamaica,Jamaïque|Jamaika|牙買加|Jamaica,JM,18.18,-77.4,3489940,555017
-Q769,Grenada,Grenada,格瑞那達|Grenade|Grenada|Granada,GD,12.1,-61.7,3580239,550727
-Q211,Latvia,Latvia,拉脫維亞|Letonia|Lettland|Lettonie,LV,57.0,25.0,458258,72594
-Q781,Antigua and Barbuda,Antigua and Barbuda,安提瓜和巴布达|Antigua-et-Barbuda|Antigua y Barbuda|Antigua und Barbuda,AG,17.116667,-61.85,3576396,536900
-Q783,Honduras,Honduras,洪都拉斯|Honduras|Honduras|Honduras,HN,14.633333,-86.816666,3608932,287670
-Q189,Iceland,Iceland,Islande|Islandia|Island|冰島,IS,65.0,-19.0,2629691,299133
-Q191,Estonia,Estonia,愛沙尼亞|Estland|Estonie|Estonia,EE,59.0,26.0,453733,79510
-Q774,Guatemala,Guatemala,危地马拉|Guatemala|Guatemala|Guatemala,GT,15.5,-90.25,3595528,1521463
-Q778,The Bahamas,The Bahamas,巴哈馬|Bahamas|Bahamas|Bahamas,BS,25.0,-77.4,3572887,547469
-Q218,Romania,Romania,Roumanie|Rumänien|Rumania|羅馬尼亞,RO,46.0,25.0,798549,90689
-Q794,Iran,Iran,伊朗|Irán|Iran|Iran,IR,32.0,53.0,130758,304938
-Q214,Slovakia,Slovakia,Slowakei|Slovaquie|斯洛伐克|Eslovaquia,SK,49.0,20.0,3057568,14296
-Q215,Slovenia,Slovenia,斯洛文尼亞|Slowenien|Slovénie|Eslovenia,SI,46.0,15.0,3190538,218657
-Q786,Dominican Republic,Dominican Republic,多明尼加|République dominicaine|Dominikanische Republik|República Dominicana,DO,18.8,-70.2,3508796,307828
-Q792,El Salvador,El Salvador,El Salvador|El Salvador|薩爾瓦多|Salvador,SV,13.668889,-88.86611,3585968,1520612
-Q219,Bulgaria,Bulgaria,Bulgarie|Bulgarien|保加利亚|Bulgaria,BG,42.75,25.5,732800,186382
-Q221,North Macedonia,North Macedonia,北马其顿|Macédoine du Nord|Macedonia del Norte|Nordmazedonien,MK,41.65,21.716667,718075,53293
-Q796,Iraq,Iraq,Irak|Irak|伊拉克|Irak,IQ,33.0,43.0,99237,304934
-Q800,Costa Rica,Costa Rica,Costa Rica|Costa Rica|Costa Rica|哥斯达黎加,CR,10.0,-84.0,3624060,287667
-Q222,Albania,Albania,Albanie|Albanien|阿爾巴尼亞|Albania,AL,41.0,20.0,783754,53292
-Q801,Israel,Israel,以色列|Israël|Israel|Israel,IL,31.0,35.0,294640,1473946
-Q224,Croatia,Croatia,克羅地亞|Kroatien|Croatie|Croacia,HR,45.25,15.466667,3202326,214885
-Q805,Yemen,Yemen,也门|Yémen|Yemen|Jemen,YE,15.5,48.0,69543,305092
-Q810,Jordan,Jordan,約旦|Jordanie|Jordanien|Jordania,JO,31.2,36.5,248816,184818
-Q225,Bosnia and Herzegovina,Bosnia and Herzegovina,波斯尼亚和黑塞哥维那|Bosnie-Herzégovine|Bosnien und Herzegowina|Bosnia y Herzegovina,BA,44.0,18.0,3277605,2528142
-Q227,Azerbaijan,Azerbaijan,阿塞拜疆|Aserbaidschan|Azerbaïdjan|Azerbaiyán,AZ,40.3,47.7,587116,364110
-Q811,Nicaragua,Nicaragua,尼加拉瓜|Nicaragua|Nicaragua|Nicaragua,NI,13.0,-85.0,3617476,287666
-Q228,Andorra,Andorra,Andorre|安道尔|Andorra|Andorra,AD,42.558334,1.5552778,3041565,9407
-Q229,Cyprus,Cyprus,Chipre|Zypern|塞浦路斯|Chypre,CY,35.0,33.0,146669,3263726
-Q813,Kyrgyzstan,Kyrgyzstan,吉尔吉斯斯坦|Kirghizistan|Kirguistán|Kirgisistan,KG,41.0,75.0,1527747,178009
-Q819,Laos,Laos,老撾|Laos|Laos|Laos,LA,18.2,104.1,1655842,49903
-Q236,Montenegro,Montenegro,蒙特內哥羅|Monténégro|Montenegro|Montenegro,ME,42.766666,19.216667,3194884,53296
-Q241,Cuba,Cuba,Kuba|古巴|Cuba|Cuba,CU,22.0,-79.5,3562981,307833
-Q843,Pakistan,Pakistan,巴基斯坦|Pakistan|Pakistan|Pakistán,PK,30.0,71.0,1168579,307573
-Q232,Kazakhstan,Kazakhstan,哈萨克斯坦|Kazajistán|Kasachstan|Kazakhstan,KZ,48.0,68.0,1522867,214665
-Q822,Lebanon,Lebanon,Liban|Libanon|黎巴嫩|Líbano,LB,33.833332,35.766666,272103,184843
-Q826,Maldives,Maldives,馬爾代夫|Maldives|Maldivas|Malediven,MV,4.18,73.51,1282028,536773
-Q233,Malta,Malta,馬耳他|Malte|Malta|Malta,MT,35.883335,14.5,2562770,365307
-Q833,Malaysia,Malaysia,Malaysia|Malaisie|Malasia|馬來西亞,MY,3.7805111,102.31436,1733045,2108121
-Q836,Myanmar,Myanmar,緬甸|Birmanie|Myanmar|Birmania,MM,22.0,96.0,1327865,50371
-Q1008,Ivory Coast,Ivory Coast,科特迪瓦|Elfenbeinküste|Côte d'Ivoire|Costa de Marfil,CI,8.0,-6.0,2287781,192779
-Q237,Vatican City,Vatican City,梵蒂岡城國|Ciudad del Vaticano|Vatikanstadt|Vatican,VA,41.904,12.453,3164670,36989
-Q837,Nepal,Nepal,尼泊爾|Nepal|Nepal|Népal,NP,28.0,84.0,1282988,184633
-Q842,Oman,Oman,阿曼|Omán|Oman|Oman,OM,21.0,57.0,286963,305138
-Q252,Indonesia,Indonesia,印度尼西亚|Indonésie|Indonesia|Indonesien,ID,-2.0,118.0,1643084,304751
-Q846,Qatar,Qatar,Qatar|Catar|卡塔尔|Katar,QA,25.269535,51.21277,289688,305095
-Q851,Saudi Arabia,Saudi Arabia,沙特阿拉伯|Arabie saoudite|Arabia Saudí|Saudi-Arabien,SA,23.716667,44.11667,102358,307584
-Q854,Sri Lanka,Sri Lanka,斯里蘭卡|Sri Lanka|Sri Lanka|Sri Lanka,LK,7.0,81.0,1227603,536807
-Q858,Syria,Syria,Syrie|Syrien|Siria|敘利亞,SY,35.216667,38.583332,163843,184840
-Q1009,Cameroon,Cameroon,喀麦隆|Cameroun|Camerún|Kamerun,CM,5.133333,12.65,2233387,192830
-Q1011,Cape Verde,Cape Verde,佛得角|Kap Verde|Cabo Verde|Cap-Vert,CV,15.3,-23.7,3374766,535774
-Q874,Turkmenistan,Turkmenistan,Turkménistan|Turkmenistán|Turkmenistan|土庫曼斯坦,TM,39.0,60.0,1218197,223026
-Q878,United Arab Emirates,United Arab Emirates,阿拉伯联合酋长国|Émirats arabes unis|Emiratos Árabes Unidos|Vereinigte Arabische Emirate,AE,24.4,54.3,290557,307763
-Q1020,Malawi,Malawi,馬拉威|Malaui|Malawi|Malawi,MW,-13.0,34.0,927384,195290
-Q865,Taiwan,Taiwan,Taïwan|中華民國|República de China|Republik China,TW,24.0,121.0,1668284,449220
-Q869,Thailand,Thailand,泰國|Thaïlande|Tailandia|Thailand,TH,14.0,101.0,1605651,2067731
-Q1016,Libya,Libya,利比亞|Libye|Libia|Libyen,LY,27.0,17.0,2215636,192758
-Q863,Tajikistan,Tajikistan,Tadjikistan|Tayikistán|Tadschikistan|塔吉克斯坦,TJ,38.583332,71.36667,1220409,214626
-Q1013,Lesotho,Lesotho,莱索托|Lesoto|Lesotho|Lesotho,LS,-29.55,28.25,932692,2093234
-Q1014,Liberia,Liberia,利比里亞|Liberia|Liberia|Liberia,LR,6.533333,-9.75,2275384,192780
-Q917,Bhutan,Bhutan,不丹|Bhoutan|Bután|Bhutan,BT,27.45,90.5,1252634,184629
-Q881,Vietnam,Vietnam,越南|Vietnam|Vietnam|Viêt Nam,VN,16.0,108.0,1562822,49915
-Q1025,Mauritania,Mauritania,Mauritanie|毛里塔尼亞|Mauritania|Mauretanien,MR,21.0,-11.0,2378080,192763
-Q1025,Mauritania,Mauritania,Mauritanie|毛里塔尼亞|Mauritania|Mauretanien,MR,21.0,-11.0,2378080,2695812
-Q1027,Mauritius,Mauritius,Mauricio|Mauritius|Maurice|毛里求斯,MU,-20.2,57.5,934292,535828
-Q902,Bangladesh,Bangladesh,孟加拉國|Bangladesch|Bangladés|Bangladesh,BD,24.016666,89.86667,1210997,184640
-Q1029,Mozambique,Mozambique,莫桑比克|Mosambik|Mozambique|Mozambique,MZ,-19.0,35.0,1036973,195273
-Q1030,Namibia,Namibia,纳米比亚|Namibie|Namibia|Namibia,NA,-23.0,17.0,3355338,195266
-Q884,South Korea,South Korea,大韩民国|Corea del Sur|Corée du Sud|Südkorea,KR,36.0,128.0,1835841,307756
-Q889,Afghanistan,Afghanistan,阿富汗|Afganistán|Afghanistan|Afghanistan,AF,33.0,66.0,1149361,303427
-Q1028,Morocco,Morocco,摩洛哥|Marokko|Maroc|Marruecos,MA,32.0,-6.0,2542007,3630439
-Q921,Brunei,Brunei,汶莱|Brunéi|Brunei|Brunei,BN,4.4,114.566666,1820814,2103120
-Q1036,Uganda,Uganda,烏干達|Ouganda|Uganda|Uganda,UG,1.28,32.39,226074,192796
-Q945,Togo,Togo,Togo|Togo|Togo|多哥,TG,8.25,1.183333,2363686,192782
-Q1044,Sierra Leone,Sierra Leone,塞拉利昂|Sierra Leone|Sierra Leona|Sierra Leone,SL,8.5,-12.1,2403846,192777
-Q912,Mali,Mali,马里|Mali|Mali|Mali,ML,17.0,-4.0,2453866,192785
-Q916,Angola,Angola,安哥拉|Angola|Angola|Angola,AO,-12.35,17.35,3351879,195267
-Q1032,Niger,Niger,Níger|Niger|Niger|尼日尔,NE,17.0,10.0,2440476,192786
-Q1033,Nigeria,Nigeria,奈及利亞|Nigeria|Nigeria|Nigeria,NG,9.0,8.0,2328926,192787
-Q924,Tanzania,Tanzania,坦桑尼亞|Tansania|Tanzania|Tanzanie,TZ,-6.3069444,34.85389,149590,195270
-Q928,Philippines,Philippines,菲律賓|Philippinen|Philippines|Filipinas,PH,12.0,123.0,1694008,443174
-Q1037,Rwanda,Rwanda,卢旺达|Rwanda|Ruanda|Ruanda,RW,-2.0,30.0,49518,171496
-Q1039,São Tomé and Príncipe,São Tomé and Príncipe,圣多美和普林西比|Sao Tomé-et-Principe|Santo Tomé y Príncipe|São Tomé und Príncipe,ST,0.316667,6.6,2410758,535880
-Q929,Central African Republic,Central African Republic,中非共和國|République centrafricaine|República Centroafricana|Zentralafrikanische Republik,CF,6.7,20.9,239880,192790
-Q1041,Senegal,Senegal,塞内加尔|Senegal|Sénégal|Senegal,SN,14.366667,-14.283333,2245662,192775
-Q1042,Seychelles,Seychelles,Seychellen|Seychelles|Seychelles|塞舌尔,SC,-7.1,52.766666,241170,536765
-Q958,South Sudan,South Sudan,南蘇丹|Soudan du Sud|Südsudan|Sudán del Sur,SS,7.0,30.0,7909807,1656678
-Q21203,Aruba,Aruba,Aruba|Aruba|Aruba|阿魯巴,AW,12.511063,-69.97422,3577279,1231749
-Q954,Zimbabwe,Zimbabwe,津巴布韦|Zimbabue|Simbabwe|Zimbabwe,ZW,-19.0,30.0,878675,195272
-Q1246,Kosovo,Kosovo,科索沃|Kosovo|Kosovo|Kosovo,XK,42.55,20.833334,831053,2088990
-Q948,Tunisia,Tunisia,突尼西亞|Tunisie|Túnez|Tunesien,TN,34.0,10.0,2464461,192757
-Q953,Zambia,Zambia,贊比亞|Zambie|Sambia|Zambia,ZM,-14.0,28.0,895949,195271
-Q1045,Somalia,Somalia,索馬里|Somalia|Somalie|Somalia,SO,6.0,47.0,51537,192799
-Q1049,Sudan,Sudan,苏丹|Soudan|Sudán|Sudan,SD,15.0,32.0,366755,192789
-Q970,Comoros,Comoros,葛摩|Comoras|Komoren|Comores,KM,-12.3,43.7,921929,535790
-Q971,Republic of the Congo,Republic of the Congo,Republik Kongo|República del Congo|République du Congo|剛果共和國,CG,-0.75,15.38333,2260494,192794
-Q974,Democratic Republic of the Congo,Democratic Republic of the Congo,刚果民主共和国|Demokratische Republik Kongo|République démocratique du Congo|República Democrática del Congo,CD,-2.88,23.65611,203312,192795
-Q962,Benin,Benin,貝南|Bénin|Benín|Benin,BJ,8.833333,2.1833334,2395170,192784
-Q963,Botswana,Botswana,波札那|Botswana|Botswana|Botsuana,BW,-22.2,23.7,933860,1889339
-Q26273,Sint Maarten,Sint Maarten,Sint Maarten|Saint-Martin|San Martín|荷屬聖馬丁,SX,18.031944,-63.06778,7609695,1231790
-Q26988,Cook Islands,Cook Islands,库克群岛|Îles Cook|Islas Cook|Cookinseln,CK,-21.233334,-159.78334,1899402,2184233
-Q29999,Kingdom of the Netherlands,Kingdom of the Netherlands,Reino de los Países Bajos|Königreich der Niederlande|Royaume des Pays-Bas|荷兰王国,NL,52.366665,4.883333,,2323309
-Q34020,Niue,Niue,Niue|Niue|Niue|紐埃,NU,-19.05,-169.91667,4036232,3548481
-Q34020,Niue,Niue,Niue|Niue|Niue|紐埃,NU,-19.05,-169.91667,4036232,1558556
-Q965,Burkina Faso,Burkina Faso,布吉納法索|Burkina Faso|Burkina Faso|Burkina Faso,BF,12.266667,-2.066667,2361809,192783
-Q967,Burundi,Burundi,蒲隆地|Burundi|Burundi|Burundi,BI,-3.666667,29.816668,433561,195269
-Q977,Djibouti,Djibouti,吉布提|Dschibuti|Yibuti|Djibouti,DJ,11.8,42.433334,223816,192801
-Q986,Eritrea,Eritrea,厄立特里亞|Érythrée|Eritrea|Eritrea,ER,15.483333,38.25,338010,296961
-Q1000,Gabon,Gabon,Gabón|加蓬|Gabon|Gabun,GA,-0.68333054,11.5,2400553,192793
-Q1005,The Gambia,The Gambia,岡比亞|Gambia|Gambie|Gambia,GM,13.5,-15.5,2413451,192774
-Q1006,Guinea,Guinea,几内亚|Guinée|Guinea|Guinea,GN,10.0,-11.0,2420477,192778
-Q1007,Guinea-Bissau,Guinea-Bissau,畿內亞比紹|Guinée-Bissau|Guinea-Bisáu|Guinea-Bissau,GW,12.0,-15.0,2372248,192776
-Q219060,Palestine,Palestine,État de Palestine|Staat Palästina|Estado de Palestina|巴勒斯坦,PS,32.0,35.25,6254930,1703814
+Q36,Poland,Poland,"ja:ポーランド|zh:波蘭|pl:Polska|en-alias:Republic of Poland",PL,52.0,19.0,798544,49715
+Q40,Austria,Austria,"en-alias:Republic of Austria|de:Österreich|ja:オーストリア|zh:奧地利",AT,48.0,14.0,2782113,16239
+Q37,Lithuania,Lithuania,"zh:立陶宛|en-alias:Republic of Lithuania|ja:リトアニア|lt:Lietuva",LT,55.2,24.0,597427,72596
+Q38,Italy,Italy,"en-alias:Italian Republic|en-alias:Republic of Italy|it:Italia|zh:意大利|ja:イタリア",IT,42.5,12.5,3175395,365331
+Q45,Portugal,Portugal,"en-alias:POR|en-alias:Portuguese Republic|ja:ポルトガル|pt:Portugal|zh:葡萄牙",PT,38.7,-9.183333333,2264397,295480
+Q79,Egypt,Egypt,"en-alias:Misr|en-alias:Republic of Egypt|en-alias:Arab Rep. Egypt|en-alias:Arab Republic of Egypt|en-alias:Rep. Egypt|ar:مصر|ja:エジプト|zh:埃及",EG,27.0,29.0,357994,1473947
+Q39,Switzerland,Switzerland,"en-alias:Swiss|en-alias:Confoederatio Helvetica|en-alias:Swiss Confederation|ja:スイス|zh:瑞士|de:Schweiz|it:Svizzera|fr:Suisse|rm:Svizra",CH,46.798562,8.231973,2658434,51701
+Q96,Mexico,Mexico,"en-alias:United States of Mexico|en-alias:Mexican Republic|en-alias:Mexican United States|en-alias:US of M|es:México|en-alias:United Mexican States|en-alias:mx|en-alias:MXN|nah:Mexko|zh:墨西哥|ja:メキシコ|yua:Meejikoo",MX,23.0,-102.0,3996063,114686
+Q115,Ethiopia,Ethiopia,"en-alias:et|en-alias:Federal Democratic Republic of Ethiopia|zh:埃塞俄比亚|ja:エチオピア|am:ኢትዮጵያ",ET,9.0,40.0,337996,192800
+Q145,"United Kingdom","United Kingdom","en-alias:the UK|en-alias:the United Kingdom|en-alias:Great Britain|en-alias:the United Kingdom of Great Britain and Northern Ireland|en-alias:G B|en-alias:Great Britain and Northern Ireland|en-alias:U K|en-alias:United Kingdom of Great Britain and Northern Ireland|zh:英国|ja:イギリス",GB,54.6,-2.0,2635167,62149
+Q43,Turkey,Turkey,"tr:Türkiye|zh:土耳其|ja:トルコ|en-alias:Republic of Turkey|en-alias:Republic of Türkiye",TR,39.0,36.0,298795,174737
+Q142,France,France,"en-alias:French Republic|ja:フランス|zh:法國|fr:France",FR,47.0,2.0,3017382,2202162
+Q159,Russia,Russia,"en-alias:Russian Federation|ja:ロシア|zh:俄罗斯|ru:Россия",RU,66.416666666,94.25,2017370,60189
+Q213,"Czech Republic","Czech Republic","en-alias:Czechia|en-alias:the Czech Republic|zh:捷克|ja:チェコ共和国|cs:Česko",CZ,50.0,15.0,3077311,51684
+Q219,Bulgaria,Bulgaria,"en-alias:Republic of Bulgaria|en-alias:Bulgarian Republic|ja:ブルガリア|bg:България|zh:保加利亚",BG,42.75,25.5,732800,186382
+Q148,"People's Republic of China",China,"en-alias:China PR|en-alias:P.R.C.|en-alias:PR China|en-alias:The PRC|en-alias:cn|en-alias:Red China|en-alias:Communist China|zh:中华人民共和国|en-alias:the People's Republic of China|zh-cn:中华人民共和国|ja:中華人民共和国",CN,35.844722222,103.451944444,1814991,270056
+Q222,Albania,Albania,"en-alias:Republic of Albania|en-alias:People's Republic of Albania|en-alias:People's Socialist Republic of Albania|en-alias:Republika Popullore e Shqiperise|en-alias:Republika Popullore Socialiste e Shqiperise|en-alias:Shqipërisë|ja:アルバニア|zh:阿爾巴尼亞|sq:Shqipëria",AL,41.0,20.0,783754,53292
+Q214,Slovakia,Slovakia,"en-alias:Slovak Republic|en-alias:SVK|en-alias:SK|ja:スロバキア|zh:斯洛伐克|sk:Slovensko",SK,48.7,19.7,3057568,14296
+Q215,Slovenia,Slovenia,"en-alias:si|en-alias:svn|en-alias:Slovenija|en-alias:Republic of Slovenia|en-alias:slo|sl:Slovenija|ja:スロベニア|zh:斯洛文尼亞",SI,46.0,15.0,3190538,218657
+Q218,Romania,Romania,en-alias:Roumania|en-alias:Rumania|ro:România|ja:ルーマニア|zh:羅馬尼亞,RO,46.0,25.0,798549,90689
+Q230,Georgia,"Georgia (country)","en-alias:Georgia (country)|en-alias:Sakartvelo|en-alias:Republic of Georgia|en-alias:Georgia (Sakartvelo)|ka:საქართველო|ja:ジョージア|zh:格鲁吉亚",GE,42.0,44.0,614540,28699
+Q228,Andorra,Andorra,"en-alias:Principality of Andorra|en-alias:Principality of the Valleys of Andorra|ja:アンドラ|zh:安道尔|ca:Andorra",AD,42.5425,1.6,3041565,9407
+Q211,Latvia,Latvia,"en-alias:lv|en-alias:Latveja|en-alias:Latvejas Republika|en-alias:Latvian Republic|en-alias:Latvija|en-alias:Latvijas Republika|en-alias:Leţmо̄|en-alias:Leţmо̄ Vabāmо̄|en-alias:Republic of Latvia|ja:ラトビア|zh:拉脫維亞|lv:Latvija",LV,57.0,25.0,458258,72594
+Q238,"San Marino","San Marino","en-alias:sm|en-alias:Most Serene Republic of San Marino|ja:サンマリノ|zh:圣马力诺|it:San Marino",SM,43.933333333,12.466666666,3168068,54624
+Q183,Germany,Germany,"en-alias:Federal Republic of Germany|en-alias:FRG|en-alias:BRD|en-alias:DE|en-alias:DEU|ja:ドイツ|zh:德國|de:Deutschland",DE,51.0,10.0,2921044,51477
+Q34020,Niue,Niue,en-alias:nu|ja:ニウエ|zh:紐埃,NU,-19.05,-169.916666666,4036232,3548481
+Q34617,"Saint Pierre and Miquelon","Saint Pierre and Miquelon","en-alias:pm|en-alias:FR-PM|en-alias:Saint Pierre & Miquelon|en-alias:Saint-Pierre & Miquelon|en-alias:Saint-Pierre and Miquelon|en-alias:St Pierre & Miquelon|en-alias:St Pierre and Miquelon|en-alias:St-Pierre & Miquelon|en-alias:St. Pierre & Miquelon|en-alias:St. Pierre and Miquelon|en-alias:St.-Pierre & Miquelon|en-alias:St.-Pierre and Miquelon|en-alias:Territorial Collectivity of Saint Pierre and Miquelon|ja:サンピエール島・ミクロン島|zh:圣皮埃尔和密克隆|fr:Saint-Pierre-et-Miquelon",PM,46.85,-56.3,3424932,3406826
+Q155,Brazil,Brazil,"zh:巴西|ja:ブラジル|en-alias:Federative Republic of Brazil|pt:Brasil",BR,-14.0,-53.0,3469034,59470
+Q242,Belize,Belize,en-alias:bz|zh:伯利兹|ja:ベリーズ,BZ,17.066666666,-88.7,3582678,287827
+Q244,Barbados,Barbados,en-alias:BAR|en-alias:Barbadoes|en-alias:bb|ja:バルバドス|zh:巴巴多斯,BB,13.17,-59.5525,3374084,547511
+Q252,Indonesia,Indonesia,"en-alias:id|en-alias:Republic of Indonesia|ja:インドネシア|zh:印度尼西亚|id:Indonesia",ID,-2.0,118.0,1643084,304751
+Q35672,"Pitcairn Islands","Pitcairn Islands","en-alias:pn|en-alias:Occas Island|en-alias:Pitcairn, Henderson, Ducie and Oeno Islands|zh:皮特凯恩群岛|ja:ピトケアン諸島|pih:Pitkern Ailen",PN,-25.0677812,-130.1045778,4030699,2185375
+Q232,Kazakhstan,Kazakhstan,"en-alias:kz|en-alias:Republic of Kazakhstan|en-alias:Republic of Qazaqstan|kk:Қазақстан|ru:Казахстан|ja:カザフスタン|zh:哈萨克斯坦",KZ,48.0,68.0,1522867,214665
+Q237,"Vatican City","Vatican City","en-alias:Città del Vaticano|en-alias:State of Vatican City|en-alias:Stato della Città del Vaticano|en-alias:Status Civitatis Vaticanae|en-alias:Vatican City State|en-alias:Vatican|en-alias:The Vatican|en-alias:Holy See|en-alias:Papal State|it:Città del Vaticano|zh:梵蒂岡城國|ja:バチカン|la:Civitas Vaticana",VA,41.904,12.453,3164670,36989
+Q35555,"Wallis and Futuna","Wallis and Futuna","en-alias:Wallis & Futuna|en-alias:Wallis and Futuna Islands|fr:Wallis-et-Futuna|ja:ウォリス・フツナ|zh:瓦利斯和富圖納",WF,-14.30181,-178.10932,4034749,3412448
+Q233,Malta,Malta,"en-alias:Republic of Malta|ja:マルタ|zh:馬耳他|mt:Malta",MT,35.9,14.4,2562770,365307
+Q36004,"Cocos (Keeling) Islands","Cocos (Keeling) Islands","en-alias:cc|en-alias:Territory of the Cocos (Keeling) Islands|ja:ココス諸島|zh:科科斯（基林）群島",CC,-12.1175,96.895,1547376,82636
+Q36823,Tokelau,Tokelau,"en-alias:tk|en-alias:Tokelau Islands|en-alias:Union Islands|ja:トケラウ|zh:托克劳|mi:Tokerau (whenua)",TK,-9.166666666,-171.833333333,4031074,2186600
+Q236,Montenegro,Montenegro,"en-alias:Republic of Montenegro|en-alias:Cernogoria|ja:モンテネグロ|zh:蒙特內哥羅",ME,42.766667,19.216667,3194884,53296
+Q35086,"South Georgia and the South Sandwich Islands","South Georgia and the South Sandwich Islands","en-alias:South Georgia|en-alias:South Sandwich Islands|en-alias:gs|en-alias:SGSSI|en-alias:South Georgia and South Sandwich Islands|zh:南乔治亚和南桑威奇群岛|ja:サウスジョージア・サウスサンドウィッチ諸島",GS,-54.25,-36.75,3474415,1983628
+Q33,Finland,Finland,"zh:芬蘭|en-alias:fi|en-alias:Finnia|en-alias:Land of Thousand Lakes|en-alias:Republic of Finland|en-alias:Republiken Finland|en-alias:Suomen tasavalta|ja:フィンランド|sv:Finland|fi:Suomi",FI,65.0,27.0,660013,54224
+Q77,Uruguay,Uruguay,"en-alias:uy|en-alias:URU|en-alias:Eastern Republic of Uruguay|en-alias:Oriental Republic of Uruguay|ja:ウルグアイ|zh:烏拉圭",UY,-33.0,-56.0,3439705,287072
+Q41,Greece,Greece,"ja:ギリシャ|en-alias:el|en-alias:gr|en-alias:Hellenic Republic|en-alias:Greek Republic|en-alias:Hellas, Greece|zh:希腊|el:Ελλάδα",GR,38.5,23.0,390903,192307
+Q114,Kenya,Kenya,"ja:ケニア|en-alias:ke|en-alias:Republic of Kenya|zh:肯尼亚|sw:Kenya",KE,0.1,38.0,192950,192798
+Q51,Antarctica,Antarctica,ja:南極大陸|zh:南極洲,AQ,-90.0,0.0,6255152,2186646
+Q117,Ghana,Ghana,ja:ガーナ|zh:迦納,GH,7.9465,-1.0232,2300660,192781
+Q184,Belarus,Belarus,"zh:白俄羅斯|ja:ベラルーシ|en-alias:by|en-alias:White Russia|en-alias:Belorussia|en-alias:Bielaruś|en-alias:Bielorussia|en-alias:Byeloruss|en-alias:Byelorussia|en-alias:Republic of Belarus|en-alias:Respublika Belarus'|en-alias:Respublika Bielaruś|en-alias:White Ruthenia|be:Беларусь|ru:Беларусь",BY,53.528333333,28.046666666,630336,59065
+Q189,Iceland,Iceland,"ja:アイスランド|zh:冰島|en-alias:Ysland|en-alias:Icelandic republic|en-alias:Isl.|en-alias:Republic of Iceland|is:Ísland",IS,65.0,-19.0,2629691,299133
+Q191,Estonia,Estonia,"ja:エストニア|zh:愛沙尼亞|en-alias:ee|en-alias:Estland|en-alias:Eesti Vabariik|en-alias:Republic of Estonia|et:Eesti",EE,59.0,26.0,453733,79510
+Q212,Ukraine,Ukraine,ja:ウクライナ|zh:烏克蘭|en-alias:Ukrainia|en-alias:Ukr.|en-alias:Ukraïna|uk:Україна,UA,49.0,32.0,690791,60199
+Q217,Moldova,Moldova,"ja:モルドバ|zh:摩爾多瓦|en-alias:Republic of Moldova|ro:Republica Moldova",MD,47.25,28.516667,617790,58974
+Q221,"North Macedonia","North Macedonia","ja:北マケドニア|zh:北马其顿|en-alias:NM|en-alias:MK|en-alias:Makedonia|en-alias:MKD|en-alias:Macedonia|en-alias:Former Yugoslav Republic of Macedonia|en-alias:FYR Macedonia|en-alias:Republic of Macedonia|en-alias:Republic of North Macedonia|mk:Македонија|sq:Maqedonia e Veriut",MK,41.65,21.716667,718075,53293
+Q223,Greenland,Greenland,"ja:グリーンランド|zh:格陵兰|en-alias:Groenland|en-alias:Greenlandia|kl:Kalaallit Nunaat|da:Grønland|fo:Grønland",GL,72.0,-40.0,3425505,2184073
+Q227,Azerbaijan,Azerbaijan,"ja:アゼルバイジャン|zh:阿塞拜疆|en-alias:Republic of Azerbaijan|az:Azərbaycan",AZ,40.3,47.7,587116,364110
+Q817,Kuwait,Kuwait,"en-alias:kw|en-alias:State of Kuwait|ja:クウェート|zh:科威特|ar:الكويت",KW,29.166667,47.6,285570,305099
+Q33788,"New Caledonia","New Caledonia","en-alias:Territory of New Caledonia and Dependencies|en-alias:New Cal|zh:新喀里多尼亞|ja:ニューカレドニア|fr:Nouvelle-Calédonie",NC,-21.25,165.3,2139685,3407643
+Q224,Croatia,Croatia,"ja:クロアチア|zh:克羅地亞|en-alias:RH|en-alias:Republic of Croatia|hr:Hrvatska",HR,45.25,15.466667,3202326,214885
+Q43448,"British Indian Ocean Territory","British Indian Ocean Territory","en-alias:io|en-alias:The British Indian Ocean Territory|zh:英屬印度洋領地|ja:イギリス領インド洋地域",IO,-6.0,71.5,1282588,1993867
+Q403,Serbia,Serbia,"en-alias:RS|en-alias:Republic of Serbia|ja:セルビア|zh:塞爾維亞|sr:Србија",RS,43.95,20.933333333,6290252,1741311
+Q702,"Federated States of Micronesia","Federated States of Micronesia","en-alias:Micronesia|en-alias:FSM|en-alias:fm|en-alias:Fed. Sts. Micronesia|en-alias:Fed. Sts. of Micronesia|en-alias:Federated States of Micronesia, FSM|ja:ミクロネシア連邦|zh:密克罗尼西亚联邦",FM,6.916666666,158.183333333,2081918,571802
+Q781,"Antigua and Barbuda","Antigua and Barbuda","en-alias:Antigua-Barbuda|en-alias:Antigua & Barbuda|en-alias:Antigua–Barbuda|ja:アンティグア・バーブーダ|zh:安提瓜和巴布达|es:Antigua y Barbuda",AG,17.116666666,-61.85,3576396,536900
+Q785,Jersey,Jersey,"en-alias:Isle of Jersey|en-alias:Iersey|en-alias:je|en-alias:Jersey Island|en-alias:Jerri|en-alias:Bailliage de Jerri|en-alias:Bailliage de Jèrri|en-alias:Bailliage de Jersey|en-alias:Balliwick of Jersey|en-alias:I. Iersey|en-alias:I. Jersey|en-alias:Iersey I.|en-alias:Jèrri|en-alias:Jersey I.|ja:ジャージー|zh:澤西",JE,49.19,-2.11,3042142,367988
+Q126125,Saint-Martin,"Collectivity of Saint Martin","en-alias:St. Martin (French part)|en-alias:Saint Martin (French part)|en-alias:St. Martin|en-alias:St Martin|en-alias:Collectivity of Saint Martin|en-alias:FR-MF|en-alias:mf|en-alias:Saint Martin (France)|ja:サン・マルタン|zh:法屬聖馬丁|fr:Saint-Martin",MF,18.075277777,-63.06,3578421,1891583
+Q129003,"French Southern and Antarctic Lands","French Southern and Antarctic Lands","en-alias:French Southern Territories|en-alias:tf|zh:法属南部和南极领地|ja:フランス領南方・南極地域|fr:Terres australes et antarctiques françaises",TF,-43.0,67.0,1546748,2186658
+Q225,"Bosnia and Herzegovina","Bosnia and Herzegovina","ja:ボスニア・ヘルツェゴビナ|zh:波斯尼亚和黑塞哥维那|en-alias:ba|en-alias:B&H|en-alias:Bosnia & Herzegovina|en-alias:Bosnia and Hercegovina|en-alias:Bosnia-Herzegovina|sr:Босна и Херцеговина|bs:Bosna i Hercegovina|hr:Bosna i Hercegovina",BA,44.0,18.0,3277605,2528142
+Q219060,Palestine,Palestine,"en-alias:State of Palestine|en-alias:PSE|zh:巴勒斯坦|ja:パレスチナ国|ar:دولة فلسطين",PS,32.0,35.25,6254930,1703814
+Q131198,"Heard Island and McDonald Islands","Heard Island and McDonald Islands","en-alias:Heard and Macdonald Islands|en-alias:Heard and McDonald Islands|en-alias:HIMI|en-alias:Territory of Heard Island and McDonald Islands|en-alias:hm|ja:ハード島とマクドナルド諸島|zh:赫德島和麥克唐納群島",HM,-53.078333333,73.5075,1547314,8449400
+Q229,Cyprus,Cyprus,"ja:キプロス|zh:塞浦路斯|en-alias:Republic of Cyprus|en-alias:Greek Administration of Southern Cyprus|en-alias:Greek Cypriot State|tr:Kıbrıs|el:Κύπρος",CY,35.0,33.0,146669,3263726
+Q241,Cuba,Cuba,"ja:キューバ|zh:古巴|en-alias:Republic of Cuba|en-alias:cu|es:Cuba",CU,22.0,-79.5,3562981,307833
+Q161258,"Clipperton Island","Clipperton Island","en-alias:Passion Island|en-alias:La Passion–Clipperton|ja:クリッパートン島|zh:克利珀頓島|fr:La Passion–Clipperton",CP,10.293888888,-109.217222222,4020095,2573010
+Q192184,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha","en-alias:Saint Helena and Dependencies|en-alias:Saint Helena, Ascension, and Tristan da Cunha|zh:圣赫勒拿、阿森松和特里斯坦-达库尼亚|ja:セントヘレナ・アセンションおよびトリスタンダクーニャ",SH,-15.9245,-5.7181,3370751,1964272
+Q235,Monaco,Monaco,"ja:モナコ|zh:摩納哥|en-alias:mc|en-alias:Fort-Hercule|en-alias:Mùnegu|en-alias:Principality and Diocese of Monaco|en-alias:Principality of Monaco|en-alias:Principato di Monaco|en-alias:Principatu de Mu̍negu|en-alias:Prinçipatu de Mùnegu|en-alias:Principauté de Monaco|fr:Monaco",MC,43.731111111,7.42,2993457,36990
+Q334,Singapore,Singapore,"ja:シンガポール|en-alias:Garden City|en-alias:sg|en-alias:Lion City|en-alias:Singapore City|en-alias:Republic of Singapore|en-alias:S'pore|zh:新加坡|ms:Singapura|ta:சிங்கப்பூர்",SG,1.3,103.8,1880251,536780
+Q298,Chile,Chile,"en-alias:CHI|zh:智利|ja:チリ|en-alias:Republic of Chile|es:Chile",CL,-33.0,-71.0,3895114,167454
+Q644636,Cyprus,"Cyprus (island)","en-alias:Island of Cyprus|en-alias:Cyprus (island)|en-alias:Yadnana|ja:キプロス島|zh:塞浦路斯島|tr:Kıbrıs|el:Κύπρος",CY,35.0,33.0,146670,3263732
+Q842829,"Svalbard and Jan Mayen","Svalbard and Jan Mayen","en-alias:🇸🇯|en-alias:sj|ja:スヴァールバル諸島およびヤンマイエン島|zh:斯瓦巴和扬马延|nb:Svalbard og Jan Mayen|nn:Svalbard og Jan Mayen",SJ,78.6351661,21.9939078,607072,3245620
+Q3405693,Sark,Sark,en-alias:Ser|en-alias:Cerq|en-alias:Sèr|zh:薩克|ja:サーク島|fr:Sercq,CQ,49.433055555,-2.360833333,3042282,1973199
+Q31890709,Ascension,,ja:アセンション,AC,-7.941666666,-14.3625,2411430,156166
+Q34625512,"Tristan da Cunha",,ja:トリスタンダクーニャ,TA,-37.11284,-12.28343,3370684,3672278
+Q347,Liechtenstein,Liechtenstein,"ja:リヒテンシュタイン|zh:列支敦斯登|en-alias:li|en-alias:FL|en-alias:Principality of Liechtenstein|de:Liechtenstein",LI,47.145,9.553889,3042058,1155955
+Q398,Bahrain,Bahrain,"ja:バーレーン|zh:巴林|en-alias:bh|en-alias:Bahrein Islands|en-alias:Dawlat al-Bahrain|en-alias:ISO 3166-1:BH|en-alias:Kingdom of Bahrain|en-alias:Mamlakat al-Baḥrayn|ar:البحرين",BH,26.0675,50.551111,290291,378734
+Q258,"South Africa","South Africa","en-alias:SA|en-alias:RSA|en-alias:R.S.A.|en-alias:Republic of South Africa|en-alias:zaf|af:Suid-Afrika|zh:南非|ja:南アフリカ共和国|st:Afrika Borwa|tn:Aferika Borwa|ts:Afrika-Dzonga|ve:Afurika Tshipembe|nr:Isewula Afrika|nso:Afrika Borwa|ss:IRiphabhulikhi yeNingizimu Afrika|xh:UMzantsi Afrika|zu:IRiphabliki yaseNingizimu Afrika",ZA,-29.0,24.0,953987,87565
+Q399,Armenia,Armenia,"zh:亞美尼亞|ja:アルメニア|en-alias:Hayastani Hanrapetut’yun|en-alias:Republic of Armenia|en-alias:Հայաստան|hy:Հայաստան",AM,40.383333,44.95,174982,364066
+Q419,Peru,Peru,"zh:秘鲁|ja:ペルー|en-alias:Republic of Peru|en-alias:Republica del Peru|en-alias:per|en-alias:pe|es:Perú|qu:Piruw|ay:Piruw",PE,-9.4,-76.0,3932488,288247
+Q408,Australia,Australia,"ja:オーストラリア|zh:澳大利亚|en-alias:'Straya|en-alias:Down Under|en-alias:Oz|en-alias:Stria|en-alias:Commonwealth of Australia|en-alias:New Holland|en-alias:Straya|en-alias:Nova Hollandia|en-alias:Aussieland|en-alias:New Hollandia|en-alias:Stralia|en-alias:The Commonwealth of Australia",AU,-25.0,133.0,2077456,80500
+Q574,Timor-Leste,Timor-Leste,"ja:東ティモール|en-alias:East Timor|en-alias:Democratic Republic of Timor-Leste|zh:東帝汶|pt:Timor-Leste|tet:Timor-Leste",TL,-8.966667,125.75,1966436,305142
+Q414,Argentina,Argentina,"en-alias:Argentine Republic|en-alias:Republic of Argentina|en-alias:Republica Argentina|zh:阿根廷|ja:アルゼンチン|es:Argentina",AR,-34.0,-64.0,3865483,286393
+Q664,"New Zealand","New Zealand","ja:ニュージーランド|zh:新西兰|en-alias:NZL|en-alias:NZ|en-alias:Dominion of New Zealand|en-alias:Aotearoa New Zealand|mi:Aotearoa",NZ,-41.2,174.0,2186224,556706
+Q657,Chad,Chad,"en-alias:GUM|en-alias:CHA|en-alias:td|en-alias:Republic of Chad|zh:乍得|ja:チャド|ar:تشاد|fr:Tchad",TD,15.466667,19.4,2434508,2361304
+Q889,Afghanistan,Afghanistan,ps:افغانستان|en-alias:Affghanistan|en-alias:Affghanisthan|en-alias:Affghaunistan|en-alias:Afghania|en-alias:Afghanisthan|en-alias:Afghaunistan|en-alias:Afghaunistaun|zh:阿富汗|ja:アフガニスタン|ar:أفغانستان|tk:Owganystan|uz:Afgʻoniston,AF,33.0,66.0,1149361,303427
+Q672,Tuvalu,Tuvalu,"ja:ツバル|zh:吐瓦魯|en-alias:tv|en-alias:TUV|en-alias:Ellice Islands",TV,-7.475,178.005556,2110297,2177266
+Q668,India,India,"ja:インド|zh:印度|en-alias:Bharat Ganarajya|en-alias:Indostan|en-alias:Republic of India|en-alias:Hindustan|en-alias:Bharata|en-alias:Tianzhu|en-alias:Hindoostan|en-alias:Al Hind|en-alias:Bharatvarsh|en-alias:Tenjiku|hi:भारत",IN,22.8,83.0,1269750,304716
+Q710,Kiribati,Kiribati,"en-alias:ki|en-alias:Republic of Kiribati|ja:キリバス|zh:吉里巴斯",KI,1.466666666,173.033333333,4030945,571178
+Q709,"Marshall Islands","Marshall Islands","en-alias:Republic of the Marshall Islands|en-alias:mh|ja:マーシャル諸島|zh:馬紹爾群島|mh:M̧ajeļ",MH,9.82,169.29,2080185,571771
+Q686,Vanuatu,Vanuatu,"ja:バヌアツ|en-alias:van|en-alias:VAN|en-alias:vu|en-alias:Republic of Vanuatu|en-alias:vut|zh:萬那杜|fr:Vanuatu|bi:Vanuatu",VU,-16.633330555,168.016669444,2134431,2177246
+Q695,Palau,Palau,"en-alias:Belau|en-alias:pw|en-alias:Pellew|en-alias:Peeloo|en-alias:Pelew|en-alias:Pelew islands|en-alias:Republic of Belau|en-alias:Republic of Palau|ja:パラオ|zh:帛琉",PW,7.466667,134.55,1559582,571805
+Q796,Iraq,Iraq,"en-alias:Republic of Iraq|en-alias:iq|ja:イラク|zh:伊拉克|ar:العراق|ku:Iraq",IQ,33.0,43.0,99237,304934
+Q736,Ecuador,Ecuador,"en-alias:Republic of Ecuador|en-alias:Republic of the Equator|en-alias:The Ecuadorian State|en-alias:Republic of Equator|ja:エクアドル|zh:厄瓜多尔|es:Ecuador|qug:Ecuador",EC,-1.0,-78.0,3658394,108089
+Q711,Mongolia,Mongolia,"en-alias:Mongol State|en-alias:State of Mongolia|zh:蒙古國|ja:モンゴル国|mn:Монгол Улс",MN,46.0,105.0,2029969,161033
+Q717,Venezuela,Venezuela,"en-alias:Republic of Venezuela|en-alias:Bolivarian Republic of Venezuela|en-alias:BR Venezuela|ja:ベネズエラ|zh:委內瑞拉|es:Venezuela",VE,8.0,-67.0,3625428,272644
+Q878,"United Arab Emirates","United Arab Emirates","en-alias:Emirates|en-alias:ae|en-alias:the United Arab Emirates|en-alias:the Emirates|en-alias:the U.A.E.|en-alias:the UAE|en-alias:U.A.E.|ja:アラブ首長国連邦|zh:阿拉伯联合酋长国|ar:الإمارات العربية المتحدة",AE,24.4,54.3,290557,307763
+Q800,"Costa Rica","Costa Rica","en-alias:Republic of Costa Rica|en-alias:cr|ja:コスタリカ|zh:哥斯达黎加|es:Costa Rica",CR,10.0,-84.0,3624060,287667
+Q804,Panama,Panama,"en-alias:pa|en-alias:Republic of Panama|zh:巴拿馬|ja:パナマ|es:Panamá",PA,8.616667,-80.366667,3703430,287668
+Q813,Kyrgyzstan,Kyrgyzstan,"en-alias:kg|en-alias:Kyrgyz Republic|ja:キルギス|zh:吉尔吉斯斯坦|ky:Кыргызстан",KG,41.0,75.0,1527747,178009
+Q750,Bolivia,Bolivia,"en-alias:Bolivia (Plurinational State of)|en-alias:Plurinational State of Bolivia|en-alias:Republic of Bolivia|zh:玻利維亞|ja:ボリビア|ay:Wuliwya|es:Bolivia|qu:Wuliwya|gn:Volívia",BO,-17.056869611,-64.991228611,3923057,252645
+Q884,"South Korea","South Korea","en-alias:Choson|en-alias:Korea (South)|en-alias:Hanguk|en-alias:Daehan Minguk|en-alias:Daehanminguk|en-alias:Korea Republic|en-alias:Rep. Korea|en-alias:S. Korea|en-alias:Republic of Korea|en-alias:Silla|ja:大韓民国|zh:大韩民国|ko:대한민국",KR,36.0,128.0,1835841,307756
+Q865,Taiwan,Taiwan,"en-alias:China, Republic of|en-alias:Chinese Republic|en-alias:ROC|en-alias:Chinese Taipei|en-alias:TWN|en-alias:Taiwan|en-alias:Republic of China (Taiwan)|en-alias:TW|en-alias:Republic of China|en-alias:Nationalist China|en-alias:Free China|en-alias:Taiwan ROC|en-alias:Chunghwa Minkuo|en-alias:Chunghwa Minkwo|en-alias:The ROC|ja:中華民国|zh:中華民國|ami:Taywan|zh-tw:中華民國|trv:Taiwan|szy:Taywan|tay:Taywan|pwn:Taiwan",TW,24.0,121.0,1668284,449220
+Q730,Suriname,Suriname,"en-alias:sr|en-alias:Surinam|en-alias:Dutch Guiana|en-alias:Republic of Surinam|en-alias:Republic of Suriname|en-alias:Surrinam|ja:スリナム|zh:蘇利南|nl:Suriname",SR,4.0,-56.0,3382998,287082
+Q754,"Trinidad and Tobago","Trinidad and Tobago","en-alias:Republic of Trinidad and Tobago|en-alias:tt|en-alias:Trinidad & Tobago|ja:トリニダード・トバゴ|zh:千里達及托巴哥",TT,10.666666666,-61.516666666,3573591,555717
+Q851,"Saudi Arabia","Saudi Arabia","en-alias:Kingdom of Saudi Arabia|en-alias:Saudi|ja:サウジアラビア|zh:沙特阿拉伯|ar:السعودية",SA,23.716667,44.116667,102358,307584
+Q822,Lebanon,Lebanon,"en-alias:lb|en-alias:Lebanese Republic|en-alias:Lubnan|en-alias:Republic of Lebanon|en-alias:State of Lebanon|ja:レバノン|zh:黎巴嫩|ar:لبنان",LB,33.833333,35.766667,272103,184843
+Q843,Pakistan,Pakistan,"en-alias:pk|en-alias:Islamic Republic of Pakistan|en-alias:Republic of Pakistan|en-alias:Hồi Quốc|en-alias:Tây Hồi|ja:パキスタン|zh:巴基斯坦|ur:پاکستان",PK,30.0,71.0,1168579,307573
+Q778,"The Bahamas","The Bahamas","en-alias:Bahamas, The|en-alias:Bahamas|en-alias:bs|en-alias:Bahama Islands|en-alias:Commonwealth of the Bahamas|en-alias:Commonwealth of The Bahamas|zh:巴哈馬|ja:バハマ",BS,25.0,-77.4,3572887,547469
+Q783,Honduras,Honduras,"en-alias:HON|en-alias:hn|en-alias:Honduran Republic|en-alias:Republic of Honduras|ja:ホンジュラス|zh:洪都拉斯|es:Honduras",HN,14.633333,-86.816667,3608932,287670
+Q784,Dominica,Dominica,"en-alias:DOM|en-alias:dm|en-alias:Commonwealth of Dominica|en-alias:Island of Dominica|en-alias:The Commonwealth of Dominica|en-alias:Wai'tu kubuli|en-alias:Wai‘tu kubuli|zh:多米尼克|ja:ドミニカ国",DM,15.416667,-61.333333,3575830,307823
+Q858,Syria,Syria,"en-alias:Sūriyā|en-alias:Syrian Arab Republic|ja:シリア|zh:敘利亞|ar:سوريا",SY,35.216667,38.583333,163843,184840
+Q794,Iran,Iran,"en-alias:IRI|en-alias:ir|en-alias:Islamic Rep. Iran|en-alias:Islamic Republic of Iran|ja:イラン|zh:伊朗|fa:ایران",IR,32.0,53.0,130758,304938
+Q760,"Saint Lucia","Saint Lucia","ja:セントルシア|zh:圣卢西亚|en-alias:St Lucia|en-alias:St. Lucia|en-alias:lca|en-alias:Hewanorra|en-alias:Iyonola|en-alias:lc",LC,13.883333333,-60.966666666,3576468,550728
+Q769,Grenada,Grenada,ja:グレナダ|en-alias:GRN|en-alias:gd|zh:格瑞那達,GD,12.1,-61.7,3580239,550727
+Q262,Algeria,Algeria,"ja:アルジェリア|zh:阿爾及利亞|en-alias:Djazaïr|en-alias:Dzayer|en-alias:People's Democratic Republic of Algeria|ar:الجزائر",DZ,28.0,1.0,2589581,192756
+Q423,"North Korea","North Korea","en-alias:kp|en-alias:Democratic People's Republic of Korea|en-alias:DPRK|en-alias:N. Korea|en-alias:DPR Korea|ja:朝鮮民主主義人民共和国|ko:조선민주주의인민공화국|zh:朝鮮民主主義人民共和國|ko-kp:조선민주주의인민공화국",KP,40.0,127.0,1873107,192734
+Q265,Uzbekistan,Uzbekistan,"ja:ウズベキスタン|en-alias:Republic of Uzbekistan|zh:乌兹别克斯坦|uz:Oʻzbekiston",UZ,41.0,66.0,1512440,196240
+Q424,Cambodia,Cambodia,"en-alias:Camboya|en-alias:Campuchia|en-alias:Kambodzha|en-alias:Kampuchea|en-alias:Kamboja|en-alias:Kingdom of Cambodia|en-alias:kh|ja:カンボジア|zh:柬埔寨|km:កម្ពុជា",KH,12.5,105.0,1831722,49898
+Q678,Tonga,Tonga,"en-alias:to|en-alias:Kingdom of Tonga|en-alias:Tonga Islands|en-alias:Friendly Islands|zh:東加|ja:トンガ|to:Tonga",TO,-20.587778,-174.810278,4032283,2186665
+Q691,"Papua New Guinea","Papua New Guinea","en-alias:Independent State of Papua New Guinea|zh:巴布亚新几内亚|ja:パプアニューギニア|tpi:Papua Niugini",PG,-6.3,147.0,2088628,307866
+Q683,Samoa,Samoa,"en-alias:ws|en-alias:SAM|en-alias:Western Samoa|en-alias:Independent State of Samoa|zh:萨摩亚|ja:サモア|sm:Sāmoa",WS,-13.745,-172.2175,4034894,1872673
+Q685,"Solomon Islands","Solomon Islands","en-alias:the Solomon Islands|en-alias:SOL|en-alias:sb|ja:ソロモン諸島|zh:所罗门群岛",SB,-9.466666666,159.816666666,2103350,1857436
+Q697,Nauru,Nauru,"en-alias:Pleasant Island|en-alias:Naoero|en-alias:Republic of Nauru|en-alias:Republic of Naoero|ja:ナウル|zh:瑙鲁|na:Naoero",NR,-0.5275,166.935,2110425,571804
+Q712,Fiji,Fiji,"en-alias:Viti|en-alias:fj|en-alias:Fijī|en-alias:Fijī Gaṇarājya|en-alias:Matanitu Tugalala o Viti|en-alias:Republic of Fiji|en-alias:Republic of the Fiji Islands|zh:斐濟|ja:フィジー|fj:Viti|hif:Fiji",FJ,-18.0,178.0,2205218,571747
+Q734,Guyana,Guyana,"en-alias:gy|en-alias:Co-operative Republic of Guyana|en-alias:Republic of Guyana|zh:圭亚那|ja:ガイアナ",GY,5.733333,-59.316667,3378535,287083
+Q733,Paraguay,Paraguay,"en-alias:Heart of South America|en-alias:Republic of Paraguay|zh:巴拉圭|ja:パラグアイ|es:Paraguay|gn:Paraguái",PY,-23.5,-58.0,3437598,287077
+Q757,"Saint Vincent and the Grenadines","Saint Vincent and the Grenadines","en-alias:St. Vincent|en-alias:St Vincent|en-alias:Saint Vincent|en-alias:vc|en-alias:St Vincent and the Grenadines|en-alias:St. Vincent and the Grenadines|en-alias:vct|ja:セントビンセント・グレナディーン|zh:圣文森特和格林纳丁斯",VC,13.25,-61.2,3577815,550725
+Q763,"Saint Kitts and Nevis","Saint Kitts and Nevis","en-alias:Federation of Saint Christopher and Nevis|en-alias:Federation of Saint Kitts and Nevis|en-alias:Kitts & Nevis|en-alias:Kitts and Nevis|en-alias:Saint Christopher and Nevis|en-alias:St Kitts & Nevis|en-alias:St Kitts and Nevis|en-alias:St. Kitts & Nevis|en-alias:St. Kitts and Nevis|ja:セントクリストファー・ネイビス|zh:聖克里斯多福及尼維斯",KN,17.271666666,-62.666669444,3575174,536899
+Q739,Colombia,Colombia,"en-alias:Colombiá|en-alias:Republic of Colombia|en-alias:The Republic of Colombia|ja:コロンビア|zh:哥伦比亚|es:Colombia",CO,4.0,-73.25,3686110,120027
+Q766,Jamaica,Jamaica,"en-alias:JA|en-alias:Commonwealth of Jamaica|ja:ジャマイカ|zh:牙買加|jam:Jumieka",JM,18.18,-77.4,3489940,555017
+Q774,Guatemala,Guatemala,"en-alias:GT|en-alias:GTM|en-alias:gt|en-alias:Republic of Guatemala|ja:グアテマラ|zh:危地马拉|es:Guatemala",GT,15.5,-90.25,3595528,1521463
+Q786,"Dominican Republic","Dominican Republic","en-alias:RD|en-alias:Dominicana|en-alias:DomRep|en-alias:Republica Dominicana|en-alias:República Dominicana|ja:ドミニカ共和国|zh:多明尼加|es:República Dominicana",DO,18.8,-70.2,3508796,307828
+Q790,Haiti,Haiti,"en-alias:Hayti|en-alias:ht|en-alias:HAI|en-alias:Ayiti|en-alias:Haitian Republic|en-alias:Republic of Haiti|ja:ハイチ|zh:海地|fr:Haïti|ht:Ayiti",HT,19.0,-72.8,3723988,307829
+Q792,"El Salvador","El Salvador","en-alias:Salvador|en-alias:ESA|en-alias:sv|en-alias:Republic of El Salvador|zh:薩爾瓦多|ja:エルサルバドル|es:El Salvador",SV,13.668889,-88.866111,3585968,1520612
+Q805,Yemen,Yemen,"en-alias:ye|en-alias:Rep. Yemen|en-alias:Republic of Yemen|ja:イエメン|zh:也门|ar:اليمن",YE,15.5,48.0,69543,305092
+Q810,Jordan,Jordan,"en-alias:HKJ|en-alias:Yarden|en-alias:Giordania|en-alias:Hashemite Kingdom of Jordan|en-alias:ISO 3166-1:JO|en-alias:Kingdom of Jordan|en-alias:State of Jordan|ja:ヨルダン|zh:約旦|ar:الأردن",JO,31.2,36.5,248816,184818
+Q801,Israel,Israel,"en-alias:State of Israel|en-alias:il|en-alias:Yisrael|zh:以色列|ja:イスラエル|he:ישראל",IL,31.0,35.0,294640,1473946
+Q811,Nicaragua,Nicaragua,"en-alias:NCA|en-alias:NI|en-alias:NIC|en-alias:ni|en-alias:Republic of Nicaragua|zh:尼加拉瓜|ja:ニカラグア|es:Nicaragua",NI,13.0,-85.0,3617476,287666
+Q819,Laos,Laos,"en-alias:la|en-alias:Lao PDR|en-alias:Lao People's Democratic Republic|ja:ラオス|zh:老撾|lo:ປະເທດລາວ",LA,18.2,104.1,1655842,49903
+Q826,Maldives,Maldives,"en-alias:MDV|en-alias:mv|en-alias:Republic of Maldives|ja:モルディブ|zh:馬爾代夫|dv:ދިވެހިރާއްޖެ",MV,4.18,73.51,1282028,536773
+Q836,Myanmar,Myanmar,"en-alias:Republic of the Union of Myanmar|en-alias:MMR|en-alias:MM|en-alias:Union of Burma|en-alias:Birmania|zh:緬甸|ja:ミャンマー|my:မြန်မာ",MM,22.0,96.0,1327865,50371
+Q842,Oman,Oman,"en-alias:Uman|en-alias:om|en-alias:omn|en-alias:Sultanate of Oman|ja:オマーン|zh:阿曼|ar:سلطنة عمان",OM,21.0,57.0,286963,305138
+Q846,Qatar,Qatar,"en-alias:qat|en-alias:qa|en-alias:State of Qatar|zh:卡塔尔|ja:カタール|ar:قطر",QA,25.269535,51.212767,289688,305095
+Q833,Malaysia,Malaysia,"en-alias:Federation of Malaysia|en-alias:Malaysia Federation|zh:馬來西亞|ja:マレーシア|ms:Malaysia",MY,3.7805111,102.314361666,1733045,2108121
+Q837,Nepal,Nepal,"en-alias:Palpa|en-alias:Balbo|en-alias:Nekbal|en-alias:Bal-bo|en-alias:Bal-po'i yul|en-alias:Bal-yul|en-alias:Balpo|en-alias:Balpo-yul|en-alias:Federal Democratic Republic of Nepal|en-alias:Naipál|en-alias:Naipala|en-alias:Naipála|en-alias:Ne-pel|en-alias:Necbal|en-alias:Nehpal|en-alias:Nei-pal|en-alias:Nekpal|en-alias:Népaal|en-alias:Nepál|en-alias:Népál|en-alias:Nepall|en-alias:Nepaul|en-alias:Nercerri|en-alias:Ni-po-lo|en-alias:Ni-po-louo|en-alias:Niepal|en-alias:Nipal|en-alias:Pa-eul-pou|en-alias:Pa-le-pou|en-alias:Pa-lo-pou|en-alias:Pai-pou|en-alias:Paï-pou|en-alias:Palpou|ja:ネパール|zh:尼泊爾|ne:नेपाल",NP,28.0,84.0,1282988,184633
+Q869,Thailand,Thailand,"en-alias:th|en-alias:Thai|en-alias:Kingdom of Siam|en-alias:Kingdom of Thailand|en-alias:The Kingdom of Siam|en-alias:The Kingdom of Thailand|en-alias:Prathet Thai|en-alias:Ratcha-anachak Thai|ja:タイ王国|zh:泰國|th:ประเทศไทย",TH,14.0,101.0,1605651,2067731
+Q863,Tajikistan,Tajikistan,"en-alias:Republic of Tajikistan|en-alias:tj|ja:タジキスタン|zh:塔吉克斯坦|tg:Тоҷикистон",TJ,38.583333,71.366667,1220409,214626
+Q854,"Sri Lanka","Sri Lanka","en-alias:SRI|en-alias:Ceylan|en-alias:ce|en-alias:Serendib|en-alias:Taprobane|en-alias:sri|en-alias:Srilanka|en-alias:Democratic Socialist Republic of Sri Lanka|en-alias:Lanka, Sri|en-alias:lk|en-alias:lke|ja:スリランカ|zh:斯里蘭卡|ta:இலங்கை|si:ශ්රී ලංකාව",LK,7.0,81.0,1227603,536807
+Q11703,"United States Virgin Islands","United States Virgin Islands","en-alias:US Virgin Islands|en-alias:American Virgin Islands|en-alias:the United States Virgin Islands|en-alias:Virgin Islands of the United States|ja:アメリカ領ヴァージン諸島|zh:美屬維爾京群島|es:Islas Vírgenes de los Estados Unidos|haw:Pae Moku Wilikine ʻAmelika Hui Pū ʻia",VI,18.333333,-64.833333,4796775,286898
+Q874,Turkmenistan,Turkmenistan,en-alias:tm|en-alias:Turkmenia|ja:トルクメニスタン|zh:土庫曼|tk:Türkmenistan,TM,39.0,60.0,1218197,223026
+Q881,Vietnam,Vietnam,"en-alias:VNM|en-alias:SRV|en-alias:VIE|en-alias:Socialist Republic of Viet Nam|ja:ベトナム|zh:越南|vi:Việt Nam",VN,16.0,108.0,1562822,49915
+Q1028,Morocco,Morocco,"en-alias:al-Maġrib|en-alias:Kingdom of Morocco|en-alias:Lmaġrib|en-alias:Maroc|en-alias:Marocco|ja:モロッコ|zh:摩洛哥|ar:المغرب|zgh:ⵍⵎⵖⵔⵉⴱ",MA,32.0,-6.0,2542007,3630439
+Q1030,Namibia,Namibia,"en-alias:na|en-alias:Republic of Namibia|ja:ナミビア|zh:纳米比亚",NA,-23.0,17.0,3355338,195266
+Q1049,Sudan,Sudan,"en-alias:al-Sudan|en-alias:as-Sudan|en-alias:as-Sūdān|en-alias:North Sudan|en-alias:Republic of Sudan|en-alias:Republic of the Sudan|en-alias:sd|en-alias:Soudan|en-alias:SUD|en-alias:the Sudan|ja:スーダン|zh:苏丹|ar:السودان",SD,15.0,32.0,366755,192789
+Q17,Japan,Japan,"ja:日本|zh:日本|en-alias:Land of the Rising Sun|en-alias:Iapan|en-alias:Iapon|en-alias:Land of Rising Sun|en-alias:Nihon-koku|en-alias:Nippon-koku|en-alias:State of Japan",JP,35.0,136.0,1861060,382313
+Q16,Canada,Canada,zh:加拿大|ja:カナダ|en-alias:CA|en-alias:CAN|fr:Canada,CA,56.0,-109.0,6251999,1428125
+Q29,Spain,Spain,"en-alias:Kingdom of Spain|ja:スペイン|zh:西班牙|es:España",ES,40.2,-3.5,2510769,1311341
+Q30,"United States","United States","ja:アメリカ合衆国|zh:美國|en-alias:the States|en-alias:the U.S.|en-alias:the U.S. of A|en-alias:the U.S. of America|en-alias:the U.S.A.|en-alias:the United States of America|en-alias:the US|en-alias:the US of A|en-alias:the US of America|en-alias:U. S.|en-alias:U. S. A.|en-alias:U.S. of America|en-alias:US of A|en-alias:US of America|en-alias:the United States|en-alias:United States of America|en-alias:the USA|en-alias:Murica|en-alias:Merica|es:Estados Unidos|en-alias:'Murica|haw:‘Amelika Hui Pū ‘ia|ch:Estados Unidus|sm:Iunaite Sitete o Amerika",US,39.828175,-98.5795,6252001,148838
+Q31,Belgium,Belgium,"zh:比利時|ja:ベルギー|en-alias:Kingdom of Belgium|de:Belgien|nl:België|fr:Belgique",BE,50.641111111,4.668055555,2802361,52411
+Q34,Sweden,Sweden,"ja:スウェーデン|zh:瑞典|en-alias:Kingdom of Sweden|en-alias:se|en-alias:Swedish Kingdom|sv:Sverige",SE,61.0,15.0,2661886,52822
+Q35,Denmark,Denmark,"ja:デンマーク|zh:丹麥|en-alias:Danmark|en-alias:Dania|en-alias:TAN|en-alias:dk|en-alias:Danemark|en-alias:Denmark proper|en-alias:metropolitan Denmark|kl:Danmarki|da:Danmark|fo:Danmark",DK,56.0,10.0,2623032,50046
+Q958,"South Sudan","South Sudan","zh:南蘇丹|ja:南スーダン|en-alias:ss|en-alias:Southern Sudan|en-alias:Republic of South Sudan",SS,7.0,30.0,7909807,1656678
+Q912,Mali,Mali,"zh:马里|ja:マリ共和国|en-alias:ml|en-alias:Republic of Mali|ff:Maali|bm:Mali",ML,17.0,-4.0,2453866,192785
+Q948,Tunisia,Tunisia,"ja:チュニジア|zh:突尼西亞|en-alias:tn|en-alias:Republic of Tunisia|en-alias:Tunisian Republic|ar:تونس",TN,34.0,10.0,2464461,192757
+Q970,Comoros,Comoros,"zh:葛摩|ja:コモロ|en-alias:the Comoros|en-alias:km|en-alias:al-Ittiḥād al-Qumurī|en-alias:Juzur al-Qamar|en-alias:Juzur al-Qumur|en-alias:Massiwa ya komori|en-alias:ouvoimoja wakomori|en-alias:Udzima wa Komori|en-alias:Union des Comores|en-alias:Union of the Comoros|fr:Comores|ar:جزر القمر",KM,-12.3,43.7,921929,535790
+Q25362,"Saint Barthélemy","Saint Barthélemy","en-alias:Saint-Barthélémy|en-alias:St. Barts|en-alias:Collectivite de Saint-Barthelemy|en-alias:Collectivité de Saint-Barthélemy|en-alias:Collectivity of Saint Barthelemy|en-alias:Collectivity of Saint Barthélemy|en-alias:Ile Saint-Barthelemy|en-alias:Ile Saint-Barthélemy|en-alias:Île Saint-Barthélemy|en-alias:Ouanalao|en-alias:Saint Barth|en-alias:Saint Barthélémy|en-alias:Saint Barths|en-alias:Saint Barts|en-alias:Saint Bartz|en-alias:St barthelemy|en-alias:St barths|en-alias:St barts|en-alias:St. Barth|en-alias:St. Barthelemy|en-alias:St. Barthélemy|en-alias:St. Barths|ja:サン・バルテルミー島|zh:聖巴泰勒米|fr:Saint-Barthélemy",BL,17.897728,-62.8342438,3578476,7552779
+Q962,Benin,Benin,"ja:ベナン|zh:貝南|en-alias:Republic of Benin|fr:Bénin",BJ,8.833333333,2.183333333,2395170,192784
+Q1013,Lesotho,Lesotho,"en-alias:ls|en-alias:Kingdom of Lesotho|en-alias:LES|en-alias:The Mountain Kingdom|ja:レソト|zh:莱索托|st:Lesotho",LS,-29.55,28.25,932692,2093234
+Q1027,Mauritius,Mauritius,"en-alias:Maurice|en-alias:MRI|en-alias:MU|en-alias:Moris|en-alias:Republic of Mauritius|ja:モーリシャス|zh:毛里求斯|fr:Maurice",MU,-20.2,57.5,934292,535828
+Q6250,"Western Sahara","Western Sahara","en-alias:Southern Provinces|en-alias:West Sahara|en-alias:Spanish Sahara|zh:西撒哈拉|ja:西サハラ|ar:الصحراء الغربية|es:Sahara Occidental",EH,25.0,-13.0,2461445,2559126
+Q13353,Montserrat,Montserrat,"en-alias:ms|en-alias:Island of Montserrat|ja:モントセラト|zh:蒙塞拉特島",MS,16.75,-62.2,3578097,537257
+Q16641,"American Samoa","American Samoa","en-alias:as|en-alias:American Sāmoa|en-alias:East Samoa|en-alias:ISO 3166-1:AS|en-alias:Samoa (American)|en-alias:Samoa, United States|en-alias:Territory of American Samoa|en-alias:U.S. Samoa|en-alias:US Samoa|zh:美屬薩摩亞|ja:アメリカ領サモア|sm:Amerika Sāmoa|es:Samoa Americana|haw:Sāmoa ʻAmelika",AS,-14.295833,-170.7075,5880801,2177187
+Q1007,Guinea-Bissau,Guinea-Bissau,"en-alias:GBS|en-alias:gw|en-alias:Republic of Guinea-Bissau|zh:畿內亞比紹|ja:ギニアビサウ共和国|pt:Guiné-Bissau",GW,12.0,-15.0,2372248,192776
+Q1009,Cameroon,Cameroon,"en-alias:Republic of Cameroon|ja:カメルーン|zh:喀麦隆|fr:Cameroun",CM,5.133333333,12.65,2233387,192830
+Q971,"Republic of the Congo","Republic of the Congo","ja:コンゴ共和国|zh:剛果共和國|en-alias:cg|en-alias:Congo (Brazzaville)|en-alias:Congo Republic|en-alias:Rep. Congo|en-alias:Republic of Congo|en-alias:Republique du Congo|en-alias:République du Congo|fr:République du Congo",CG,-0.75,15.383330555,2260494,192794
+Q29999,"Kingdom of the Netherlands","Kingdom of the Netherlands","en-alias:Kingdom of Netherlands|en-alias:Netherlands|en-alias:the Netherlands|en-alias:Nederlanden|ja:オランダ王国|zh:荷兰王国|nl:Koninkrijk der Nederlanden",NL,52.366666666,4.883333333,,2323309
+Q1037,Rwanda,Rwanda,"en-alias:Republic of Rwanda|en-alias:The Land of a Thousand Hills|ja:ルワンダ|zh:卢旺达|fr:Rwanda|sw:Rwanda|rw:Rwanda",RW,-2.0,30.0,49518,171496
+Q977,Djibouti,Djibouti,"zh:吉布提|ja:ジブチ|en-alias:dj|en-alias:Jabuuti|en-alias:Gabuuti|en-alias:Jībūtī|en-alias:Republic of Djibouti|fr:Djibouti|ar:جيبوتي",DJ,11.8,42.433333,223816,192801
+Q1011,"Cape Verde","Cape Verde","en-alias:Cape Verde Islands|en-alias:Republic of Cabo Verde|en-alias:Republic of Cape Verde|zh:佛得角|ja:カーボベルデ|pt:Cabo Verde|kea:Kabu Verdi",CV,15.3,-23.7,3374766,535774
+Q974,"Democratic Republic of the Congo","Democratic Republic of the Congo","ja:コンゴ民主共和国|zh:刚果民主共和国|en-alias:Congo (Kinshasa)|en-alias:Dem. Rep. Congo|en-alias:Dem. Republic of Congo|en-alias:Dem. Republic of the Congo|en-alias:Democratic Republic of Congo|en-alias:DR Congo|en-alias:DRC|en-alias:D.R.C.|en-alias:COD|en-alias:cd|fr:République démocratique du Congo",CD,-2.88,23.656111111,203312,192795
+Q26273,"Sint Maarten","Sint Maarten","en-alias:Saint Martin|en-alias:Sint Maarten (Dutch part)|en-alias:St Martin|en-alias:NL-SX|en-alias:Saint Martin (Dutch part)|en-alias:Sint Martin|en-alias:sxm|zh:荷屬聖馬丁|ja:シント・マールテン|nl:Sint Maarten",SX,18.031944444,-63.067777777,7609695,1231790
+Q1041,Senegal,Senegal,"en-alias:Republic of Senegal|ja:セネガル|zh:塞内加尔|fr:Sénégal|wo:Senegaal",SN,14.366667,-14.283333,2245662,192775
+Q25228,Anguilla,Anguilla,en-alias:ai|en-alias:Malliouhana|zh:安圭拉|ja:アンギラ,AI,18.227222222,-63.048888888,3573512,2177161
+Q25279,Curaçao,Curaçao,"en-alias:Country of Curaçao|en-alias:Curacau|en-alias:Curaçoa|en-alias:Curazao|en-alias:Curaςao|en-alias:Curocao|en-alias:Island Territory of Curaçao|en-alias:ISO 3166-1:CW|zh:库拉索|ja:キュラソー|nl:Curaçao|pap:Kòrsou",CW,12.2,-69.0,7626836,2867318
+Q986,Eritrea,Eritrea,"zh:厄立特里亞|ja:エリトリア|en-alias:er|en-alias:Ertrā|en-alias:Iritriyā|en-alias:State of Eritrea|ar:إرتريا|ti:ኤርትራ",ER,15.483333,38.25,338010,296961
+Q1045,Somalia,Somalia,"en-alias:Federal Republic of Somalia|zh:索馬里|ja:ソマリア|so:Soomaaliya|ar:الصومال",SO,6.0,47.0,51537,192799
+Q1183,"Puerto Rico","Puerto Rico","en-alias:Borinquen|en-alias:Porto Rico|en-alias:Borikén|en-alias:Boriquén|en-alias:Commonwealth of Puerto Rico|en-alias:Free Associated State of Puerto Rico|en-alias:Island of Enchantment|en-alias:Isle of Enchantment|en-alias:Territory of Puerto Rico|en-alias:Territory of Porto Rico|zh:波多黎各|ja:プエルトリコ|es:Puerto Rico|haw:Pokoliko",PR,18.25,-66.5,4566966,4422604
+Q26988,"Cook Islands","Cook Islands","en-alias:ck|en-alias:Hervey Islands|en-alias:Cook Group|ja:クック諸島|zh:库克群岛",CK,-21.2,-159.8,1899402,2184233
+Q17012,Guadeloupe,Guadeloupe,en-alias:971|en-alias:gp|en-alias:Gwada|en-alias:Gwadloup|en-alias:Karukera|ja:グアドループ|zh:瓜德羅普|fr:Guadeloupe,GP,16.25,-61.5,3579143,2562137
+Q17063,Mayotte,Mayotte,"en-alias:Department of Mayotte|ja:マヨット|zh:马约特|fr:Mayotte",YT,-12.843055555,45.138333333,1024031,1363069
+Q23635,Bermuda,Bermuda,"en-alias:Somers Isles|en-alias:bm|en-alias:Atlantic/Bermuda|en-alias:Barmuda|en-alias:Barmuda I.|en-alias:Barmuda Isl.|en-alias:Barmuda Islands|en-alias:Barmudas|en-alias:Bermoothes|en-alias:Bermuda Islands|en-alias:Bermudian Islands|en-alias:Colony of Bermuda|en-alias:Devil's Isles|en-alias:Isle of Devils|en-alias:Somers Islands|en-alias:Summer's Isles|en-alias:Summers' Isles|en-alias:Territory of Bermuda|en-alias:The Somers Isles|en-alias:Virgineola|zh:百慕大|ja:バミューダ",BM,32.32,-64.74,3573345,1993208
+Q1410,Gibraltar,Gibraltar,en-alias:gi|en-alias:Gib|zh:直布羅陀|ja:ジブラルタル|en-gb:Gibraltar,GI,36.14,-5.35,2411585,1278736
+Q5785,"Cayman Islands","Cayman Islands",en-alias:Caymans|en-alias:CAY|en-alias:ky|ja:ケイマン諸島|zh:開曼群島,KY,19.5,-80.5,3580718,2185366
+Q20,Norway,Norway,"zh:挪威|ja:ノルウェー王国|nn:Noreg|nb:Norge|en-alias:Kingdom of Norway",NO,59.933333333,10.683333333,3144096,2978650
+Q28,Hungary,Hungary,ja:ハンガリー|zh:匈牙利|hu:Magyarország,HU,47.0,19.0,719819,21335
+Q917,Bhutan,Bhutan,"en-alias:BHU|en-alias:Kingdom of Bhutan|ja:ブータン|zh:不丹|dz:འབྲུག་ཡུལ་",BT,27.45,90.5,1252634,184629
+Q921,Brunei,Brunei,"en-alias:bn|en-alias:Nation of Brunei, the Abode of Peace|en-alias:Negara Brunei Darussalam|ja:ブルネイ|zh:汶莱|ms:Brunei|en-gb:Brunei",BN,4.4,114.566667,1820814,2103120
+Q32,Luxembourg,Luxembourg,"en-alias:Grand Duchy of Luxembourg|zh:卢森堡|ja:ルクセンブルク|fr:Luxembourg|de:Luxemburg|lb:Lëtzebuerg",LU,49.77,6.13,2960313,2171347
+Q902,Bangladesh,Bangladesh,"en-alias:Bangla Desh|en-alias:Country of Bengal|en-alias:Land of Bengal|en-alias:People's Republic of Bangladesh|en-alias:bd|zh:孟加拉國|ja:バングラデシュ|bn:বাংলাদেশ",BD,24.016666666,89.866666666,1210997,184640
+Q924,Tanzania,Tanzania,"ja:タンザニア|en-alias:United Republic of Tanzania|en-alias:Tanzania, United Republic of|en-alias:tz|en-alias:tza|en-alias:United Republic of Tanganyika and Zanzibar|zh:坦桑尼亞|sw:Tanzania",TZ,-6.306944444,34.853888888,149590,195270
+Q963,Botswana,Botswana,"en-alias:bw|en-alias:Lefatshe la Botswana|en-alias:Republic of Botswana|zh:波札那|ja:ボツワナ",BW,-22.2,23.7,933860,1889339
+Q967,Burundi,Burundi,"en-alias:bi|en-alias:Gouvernement du Burundi|en-alias:Republic of Burundi|en-alias:Republika y'Uburundi|zh:蒲隆地|ja:ブルンジ|fr:Burundi|rn:Uburundi",BI,-3.666667,29.816667,433561,195269
+Q928,Philippines,Philippines,"en-alias:RP|en-alias:Republic of the Philippines|en-alias:Philippine Islands|en-alias:The Philippines|ja:フィリピン|zh:菲律賓",PH,12.0,123.0,1694008,443174
+Q1020,Malawi,Malawi,"en-alias:mw|en-alias:Republic of Malawi|en-alias:MAW|zh:馬拉威|ja:マラウイ|tum:Malaŵi|ny:Malaŵi",MW,-13.0,34.0,927384,195290
+Q1025,Mauritania,Mauritania,"en-alias:Agawej|en-alias:Gannaar|en-alias:Gànnaar|en-alias:Islamic Republic of Mauritania|en-alias:Mauretania|en-alias:Moritani|en-alias:mr|en-alias:Muritanya|en-alias:Murutaane|zh:毛里塔尼亞|ja:モーリタニア|fr:Mauritanie|ar:موريتانيا",MR,21.0,-11.0,2378080,192763
+Q953,Zambia,Zambia,"en-alias:Zed|en-alias:Republic of Zambia|ja:ザンビア|zh:贊比亞",ZM,-14.0,28.0,895949,195271
+Q1032,Niger,Niger,"en-alias:ne|en-alias:Republic Niger|en-alias:Republic of Niger|en-alias:Republic of the Niger|en-alias:The Niger|ja:ニジェール|zh:尼日尔|ha:Nijar",NE,17.0,10.0,2440476,192786
+Q1033,Nigeria,Nigeria,"en-alias:Federal Republic of Nigeria|en-alias:Naija|zh:奈及利亞|ja:ナイジェリア",NG,9.0,8.0,2328926,192787
+Q1005,"The Gambia","The Gambia","en-alias:Gambia|en-alias:Islamic Republic of the Gambia|en-alias:Republic of the Gambia|ja:ガンビア|zh:岡比亞",GM,13.5,-15.5,2413451,192774
+Q1000,Gabon,Gabon,"en-alias:ga|en-alias:GAB|en-alias:Gabonese Republic|en-alias:Republique Gabonaise|en-alias:République Gabonaise|zh:加蓬|ja:ガボン|fr:Gabon",GA,-0.683330555,11.5,2400553,192793
+Q1019,Madagascar,Madagascar,"en-alias:Malagascar|en-alias:Malagaskar|en-alias:mg|en-alias:Republic of Madagascar|zh:馬達加斯加|ja:マダガスカル|mg:Madagasikara|fr:Madagascar",MG,-20.0,47.0,1062947,447325
+Q1029,Mozambique,Mozambique,"en-alias:Moçambique|en-alias:mz|en-alias:Republic of Mozambique|en-alias:República de Moçambique|ja:モザンビーク|zh:莫桑比克|pt:Moçambique",MZ,-19.0,35.0,1036973,195273
+Q1008,"Ivory Coast","Ivory Coast","en-alias:ci|en-alias:Cote d'Ivoire|en-alias:Cote d'lvoire|en-alias:Cote Ivoire|en-alias:Cote-d'Ivoire|en-alias:Côte-d'Ivoire|en-alias:Republic of Cote d'Ivoire|en-alias:Republic of Côte d'Ivoire|en-alias:Republic of Ivory Coast|en-alias:Republic of the Ivory Coast|en-alias:The Ivory Coast|ja:コートジボワール|zh:科特迪瓦|fr:Côte d'Ivoire",CI,8.0,-6.0,2287781,192779
+Q1036,Uganda,Uganda,"en-alias:+256|en-alias:Ouganda|en-alias:Pearl of Africa|en-alias:Republic of Uganda|en-alias:The Republic of Uganda|en-alias:ug|en-alias:Ugandah|zh:烏干達|ja:ウガンダ|sw:Uganda",UG,1.28,32.39,226074,192796
+Q1039,"São Tomé and Príncipe","São Tomé and Príncipe","en-alias:Sao Tome and Principe|en-alias:Democratic Republic of São Tomé and Príncipe|en-alias:Sao Tome & Principe|en-alias:São Tomé og Príncipe|en-alias:st|ja:サントメ・プリンシペ|zh:圣多美和普林西比|pt:São Tomé e Príncipe",ST,0.316667,6.6,2410758,535880
+Q1006,Guinea,Guinea,"en-alias:gn|en-alias:GUI|en-alias:Guinea-Conakry|en-alias:Republic of Guinea|zh:几内亚|ja:ギニア|fr:Guinée",GN,10.0,-11.0,2420477,192778
+Q1014,Liberia,Liberia,"en-alias:Liber|en-alias:lr|en-alias:Republic of Liberia|ja:リベリア|zh:利比里亞",LR,6.533333,-9.75,2275384,192780
+Q1016,Libya,Libya,"en-alias:ly|en-alias:LBA|en-alias:State of Libya|ja:リビア|zh:利比亞|ar:ليبيا",LY,27.0,17.0,2215636,192758
+Q1050,Eswatini,Eswatini,"en-alias:eSwatini|en-alias:Kingdom of Swaziland|en-alias:sz|en-alias:Umbuso weSwatini|zh:斯威士兰|ja:エスワティニ|ss:Umbuso weSwatini",SZ,-26.483333,31.433333,934841,88210
+Q1042,Seychelles,Seychelles,"en-alias:Republic of Seychelles|en-alias:sc|en-alias:SEY|ja:セーシェル|zh:塞舌尔|fr:Seychelles",SC,-7.1,52.766667,241170,536765
+Q1044,"Sierra Leone","Sierra Leone","en-alias:Republic of Sierra Leone|en-alias:sl|en-alias:SLE|zh:塞拉利昂|ja:シエラレオネ",SL,8.5,-12.1,2403846,192777
+Q4628,"Faroe Islands","Faroe Islands","en-alias:Faeroe Islands|en-alias:Faeroe Isles|en-alias:Faeroer|en-alias:Færøer|en-alias:Faeroerne|en-alias:Færoes|en-alias:Faeroyene|en-alias:Far Oer|en-alias:Fareo islands|en-alias:Faroe Island|en-alias:Faröe Islands|en-alias:Faroe Isles|en-alias:Faroer|en-alias:Faroese Islands|en-alias:Farre I.|en-alias:Farre Is.|en-alias:Farre Isl.|en-alias:Farre Islands|en-alias:the Faeroe Islands|en-alias:the Faroe Islands|en-alias:🇫🇴|en-alias:Færøyene|en-alias:Farre|en-alias:fo|en-alias:Faeroes|en-alias:Sheep Islands|en-alias:Faroes|en-alias:Atlantic/Faroe|en-alias:Faer Oer|en-alias:Fær Øer|en-alias:Færeyjar|en-alias:Faeroe Is|ja:フェロー諸島|zh:法罗群岛|fo:Føroyar|da:Færøerne|kl:Savalimmiut",FO,61.969944444,-6.844480555,2622320,52939
+Q16644,"Northern Mariana Islands","Northern Mariana Islands","en-alias:Commonwealth of the Northern Mariana Islands|en-alias:the Northern Mariana Islands|en-alias:mp|en-alias:Commonwealth of the Northern Maria Islands|en-alias:ISO 3166-1:MP|en-alias:nmi|en-alias:Northern Marianas|zh:北马里亚纳群岛|ja:北マリアナ諸島|ch:Notte Mariånas|es:Islas Marianas del Norte|sm:Motu Mariana i Matu",MP,16.705,145.78,4041468,306004
+Q16645,"United States Minor Outlying Islands","United States Minor Outlying Islands","en-alias:um|en-alias:U.S. Minor Outlying Islands|en-alias:US Minor Outlying Islands|en-alias:US-UM|en-alias:USMOI|ja:合衆国領有小離島|zh:美国本土外小岛屿|es:Islas ultramarinas de Estados Unidos",UM,19.3,166.633333,5854968,2185386
+Q17070,Réunion,Réunion,"en-alias:re|en-alias:La Réunion|en-alias:La Reunion|en-alias:.re|en-alias:Bourbon Island|en-alias:Île de la Réunion|en-alias:Île de La Réunion|en-alias:La Réunion Island|en-alias:Reunion Island|en-alias:ISO 3166-1:RE|en-alias:Île de Bourbon|ja:レユニオン|zh:留尼汪|fr:La Réunion",RE,-21.114444444,55.5325,935317,1785276
+Q18221,"Turks and Caicos Islands","Turks and Caicos Islands","en-alias:TCI|en-alias:Turks & Caicos|en-alias:tc|en-alias:Turks and Caicos|zh:特克斯和凯科斯群岛|ja:タークス・カイコス諸島",TC,21.78,-71.8,3576916,547479
+Q27561,"Caribbean Netherlands","Caribbean Netherlands","en-alias:BES islands|en-alias:Bonaire, Saint Eustatius and Saba|zh:荷蘭加勒比區|ja:ボネール、シント・ユースタティウスおよびサバ|nl:Caribisch Nederland|pap:Hulanda Karibense",BQ,12.183333333,-68.233333333,7626844,1216720
+Q9676,"Isle of Man","Isle of Man","en-alias:Man|en-alias:the Isle of Man|en-alias:Mann|en-alias:Manx|en-alias:I. M.|en-alias:I. Man|en-alias:I. Mann|en-alias:I. Mannin|en-alias:Isle of Mann|ja:マン島|zh:马恩岛|gv:Mannin",IM,54.235,-4.525,3042225,62269
+Q8646,"Hong Kong","Hong Kong","en-alias:Hong Kong, China|en-alias:Hongkong|en-alias:HKSAR|en-alias:Hong Kong SAR|en-alias:Hong Kong SAR, China|en-alias:Hong Kong Special Administrative Region|en-alias:Hong Kong Special Administrative Region of the People's Republic of China|zh:香港|ja:香港|zh-cn:香港",HK,22.278333333,114.158611111,1819730,913110
+Q14773,Macau,Macau,"en-alias:Aomen|en-alias:Macao S.A.R.|en-alias:Macao SAR|en-alias:Macao SAR, China|en-alias:Macao Special Administrative Region|en-alias:Macao Special Administrative Region of the People's Republic of China|en-alias:Macau SAR|en-alias:Macau SAR, China|en-alias:Macau Special Administrative Region|en-alias:Macau Special Administrative Region of the People's Republic of China|zh:澳門|ja:マカオ|pt:Macau|zh-cn:澳门|yue:澳門",MO,22.19,113.538055555,1821274,1867188
+Q25230,Guernsey,"Bailiwick of Guernsey","en-alias:gg|en-alias:GBG|en-alias:Lisia|en-alias:Bailliage de Guernesey|en-alias:Bailliage dé Guernési|en-alias:GB-GSY|en-alias:Giernési|en-alias:Great Britain Guernsey|en-alias:XA-GG|ja:ガーンジー|zh:根西|fr:Guernesey",GG,49.45,-2.583333333,3042362,270009
+Q31057,"Norfolk Island","Norfolk Island","en-alias:Norfolk Island, Australia|en-alias:Norfolk Island, Other Territories|en-alias:Norfolk Island, Other Territories, Australia|en-alias:Territory of Norfolk Island|ja:ノーフォーク島|zh:诺福克岛",NF,-29.033333333,167.949722222,2155115,2574988
+Q23408,"Bouvet Island","Bouvet Island",ja:ブーベ島|zh:布韦岛|nb:Bouvetøya|nn:Bouvetøya,BV,-54.42,3.36,3371123,13360562
+Q27,Ireland,"Republic of Ireland","ja:アイルランド|zh:愛爾蘭共和國|en-alias:Republic of Ireland|ga:Éire|en-alias:Southern Ireland|en-alias:Irish Republic",IE,53.0,-8.0,2963597,62273
+Q929,"Central African Republic","Central African Republic","zh:中非共和國|sg:Ködörösêse tî Bêafrîka|fr:République centrafricaine|ja:中央アフリカ共和国|en-alias:Central Africa|en-alias:cf",CF,6.7,20.9,239880,192790
+Q16635,Guam,Guam,"en-alias:Guahan|en-alias:Guåhan|en-alias:Guåhån|en-alias:Guam (USA)|en-alias:Island of Guam|en-alias:ISO 3166-1:GU|en-alias:Territory of Guam|ja:グアム|zh:關島|es:Guam|ch:Guåhan|sm:Kuamu",GU,13.5,144.8,4043542,1152532
+Q17054,Martinique,Martinique,"en-alias:Madiana|en-alias:Jouanacaëra|en-alias:Madinina|en-alias:Martinica|en-alias:Matinik|en-alias:Matinino|en-alias:Matnik|en-alias:Territorial Collectivity of Martinique|en-alias:Wanakaera|ja:マルティニーク|zh:馬提尼克|fr:Martinique",MQ,14.65,-61.015,3570311,7112170
+Q965,"Burkina Faso","Burkina Faso","en-alias:bf|en-alias:Republic of Burkina Faso|en-alias:Republic of Upper Volta (-1984)|ja:ブルキナファソ|zh:布吉納法索|mos:Burkina Faso",BF,12.266667,-2.066667,2361809,192783
+Q945,Togo,Togo,"zh:多哥|ja:トーゴ|en-alias:tg|en-alias:Togolese Republic|fr:Togo",TG,8.25,1.183333,2363686,192782
+Q3769,"French Guiana","French Guiana","en-alias:Guiana|en-alias:Guyane|en-alias:Guiana, France|ja:フランス領ギアナ|zh:法屬圭亞那|fr:Guyane|gcr:Lagwiyann",GF,4.0,-53.0,6690606,2502058
+Q5689,Åland,Åland,"en-alias:ax|en-alias:Aaland|en-alias:Aaland Islands|en-alias:Åland Islands|en-alias:Aland Islands|en-alias:Aland Isles|en-alias:Åland region|zh:奥兰|ja:オーランド諸島|sv:Åland|fi:Ahvenanmaan maakunta",AX,60.25,20.0,661882,2375170
+Q9648,"Falkland Islands","Falkland Islands","en-alias:Falklands|en-alias:Malvinas Islands|zh:福克蘭群島|ja:フォークランド諸島|en-gb:Falkland Islands",FK,-51.73,-59.22,3474414,2185374
+Q983,"Equatorial Guinea","Equatorial Guinea","en-alias:GEQ|en-alias:gq|en-alias:Republic of Equatorial Guinea|ja:赤道ギニア|zh:赤道几内亚|fr:Guinée équatoriale|es:Guinea Ecuatorial|pt:Guiné Equatorial",GQ,1.5,10.0,2309096,192791
+Q1246,Kosovo,Kosovo,"en-alias:Republic of Kosovo|en-alias:RKS|ja:コソボ共和国|zh:科索沃|sr:Косово|sq:Kosovë",XK,42.55,20.833333333,831053,2088990
+Q954,Zimbabwe,Zimbabwe,"zh:津巴布韦|en-alias:Rhodesia|en-alias:Southern Rhodesia|en-alias:Zimbabwe Rhodesia|en-alias:Republic of Zimbabwe|ja:ジンバブエ|tn:Zimbabwe|ts:Zimbabwe|st:Zimbabwe|sn:Zimbabwe|xh:IZimbabwe|ve:Zimbagwe|ny:Zimbabwe",ZW,-19.0,30.0,878675,195272
+Q31063,"Christmas Island","Christmas Island","en-alias:Christmas Island, Other Territories|en-alias:Christmas Island, Other Territories, Australia|en-alias:Territory of Christmas Island|en-alias:cx|ja:クリスマス島|zh:聖誕島",CX,-10.49,105.6275,2078138,2177207
+Q30971,"French Polynesia","French Polynesia","en-alias:pf|en-alias:French Oceania|en-alias:French Establishments in Oceania|en-alias:French Settlements in Oceania|en-alias:Territory of French Polynesia|zh:法屬玻里尼西亞|ja:フランス領ポリネシア|fr:Polynésie française",PF,-17.7,-149.4,4030656,3412620
+Q21203,Aruba,Aruba,"en-alias:aw|en-alias:Country of Aruba|en-alias:Island of Aruba|ja:アルバ|zh:阿魯巴|nl:Aruba|pap:Aruba",AW,12.515,-69.975,3577279,1231749
+Q25305,"British Virgin Islands","British Virgin Islands","en-alias:IVB|en-alias:vg|en-alias:B.V.I.|en-alias:Virgin Islands of the United Kingdom|en-alias:Virgin Islands, United Kingdom|ja:イギリス領ヴァージン諸島|zh:英屬維爾京群島",VG,18.445,-64.54,3577718,285454
