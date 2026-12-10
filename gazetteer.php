@@ -28,6 +28,23 @@ class Gazetteer
 	var $max_chars = 1;      // most characters in any name (for text without word breaks)
 
 	var $has_wordbreaks = true;
+	
+	// A name directly followed or preceded by one of these words is probably part of
+	// a longer name that isn't in the gazetteer ("Faro Game Reserve", "Congo Basin",
+	// "Lake Victoria"), so the match is skipped. Admin words (Province, District, ...)
+	// and Island(s) are not included: "Pará State" or "Guadalcanal Island" are the same
+	// place even if that exact form isn't listed.
+	var $feature_words_after = array('Game', 'Reserve', 'National', 'Park', 'Forest', 
+		'River', 'Creek', 'Stream', 'Lake', 'Hill', 'Hills', 'Mountain', 'Mountains', 
+		'Mts', 'Range', 'Falls', 'Valley', 'Gorge', 'Basin', 'Bay', 'Gulf', 'Strait', 
+		'Sea', 'Swamp', 'Marsh', 'Peninsula', 'Escarpment', 'Ridge', 'Trench', 'Current',
+		'Station', 'Camp', 'Road', 'Highway', 'Airport', 'Estate', 'Plantation', 'Farm',
+		'Sanctuary', 'Conservancy');
+	var $feature_words_before = array('Lake', 'Mount', 'Mt', 'Rio', 'Río', 'Lac', 'Lago',
+		'Cerro', 'Monte', 'Mont', 'Pico', 'Gunung', 'Danau', 'Sungai');
+	// ... and "<word> of" before a name ("Gulf of Mexico", "Bay of Bengal")
+	var $feature_words_before_of = array('Gulf', 'Bay', 'Sea', 'Strait', 'Straits', 
+		'Isthmus', 'Lake', 'Mount', 'Cape', 'Bight', 'Gulf', 'Mouth', 'Mouths');
 
 	//------------------------------------------------------------------------------------
 	static function load($filename)
@@ -175,6 +192,50 @@ class Gazetteer
 	}
 
 	//------------------------------------------------------------------------------------
+	// Is the match from token $first up to (not including) token $next, ending at 
+	// character $end, part of a longer name? See $feature_words_after/_before.
+	function part_of_longer_name($chars, $starts, $ends, $first, $next, $end)
+	{
+		$token = function ($i) use ($chars, $starts, $ends)
+		{
+			return join('', array_slice($chars, $starts[$i], $ends[$i] - $starts[$i]));
+		};
+		
+		// next word, separated only by spaces
+		if ($next < count($starts))
+		{
+			$between = join('', array_slice($chars, $end, $starts[$next] - $end));
+			if (preg_match('/^[ \t]+$/u', $between) && in_array($token($next), $this->feature_words_after))
+			{
+				return true;
+			}
+		}
+		
+		// previous word, separated by spaces (allowing "Mt. ")
+		if ($first > 0)
+		{
+			$between = join('', array_slice($chars, $ends[$first - 1], $starts[$first] - $ends[$first - 1]));
+			if (preg_match('/^\.?[ \t]+$/u', $between) && in_array($token($first - 1), $this->feature_words_before))
+			{
+				return true;
+			}
+			
+			// "<word> of <name>"
+			if ($first > 1 && $token($first - 1) == 'of' && preg_match('/^[ \t]+$/u', $between)
+				&& in_array($token($first - 2), $this->feature_words_before_of))
+			{
+				$between2 = join('', array_slice($chars, $ends[$first - 2], $starts[$first - 1] - $ends[$first - 2]));
+				if (preg_match('/^[ \t]+$/u', $between2))
+				{
+					return true;
+				}
+			}
+		}
+		
+		return false;
+	}
+	
+	//------------------------------------------------------------------------------------
 	// Find place names in text. Returns a list of hits, each with the matched text, its
 	// character offsets [start, end), and the list of candidate places.
 	function flash($text)
@@ -273,6 +334,15 @@ class Gazetteer
 					}
 				}
 
+				if ($candidate !== null && $this->has_wordbreaks
+					&& $this->part_of_longer_name($chars, $starts, $ends, $t, $t + $k, $end))
+				{
+					// skip the whole run of words, don't match a shorter name inside it
+					$candidate = null;
+					$t += $k - 1;
+					break;
+				}
+				
 				if ($candidate !== null)
 				{
 					$hit = new stdclass;

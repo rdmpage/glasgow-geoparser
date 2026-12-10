@@ -191,6 +191,22 @@
     "only": true
   },
   {
+    "id": "faro-game-reserve",
+    "note": "\"Faro Game Reserve\" (not in the gazetteer) must not match Faro District in Portugal",
+    "file": "texts/faro.txt",
+    "expect": { "Cameroon": "Q1009" },
+    "absent": ["Faro"],
+    "only": true
+  },
+  {
+    "id": "part-of-longer-name",
+    "note": "Names inside longer feature names are skipped (Lake Victoria, Mt. Kenya, Congo Basin, Gulf of Mexico); the same names on their own, and Guadalcanal Island / Pará State, still match",
+    "text": "Lake Victoria and Mt. Kenya, Kenya; the Congo Basin; Gulf of Mexico; Faro River, Cameroon; Guadalcanal Island, Pará State, Brazil.",
+    "expect": { "Kenya": "Q114", "Faro River": "Q16918124", "Cameroon": "Q1009", "Guadalcanal": "Q192767", "Pará": "Q39517", "Brazil": "Q155" },
+    "absent": ["Victoria", "Congo", "Mexico"],
+    "only": true
+  },
+  {
     "id": "symphurus",
     "note": "Long abstract: only its five countries, no false matches",
     "file": "texts/symphurus.txt",

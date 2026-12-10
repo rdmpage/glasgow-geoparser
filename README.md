@@ -56,7 +56,7 @@ Alternate names are tagged with their language (e.g. `pt:Amazonas`, `en-alias:St
 
 Run `php build-gazetteer.php` in the root folder to build `gazetteer.json`. It adds the English name, the English Wikipedia title (minus any disambiguation), short forms of administrative names ("Amazonas Department" → "Amazonas"), and alternate names, except those that are lower case, shorter than four characters, made only of generic words ("Western", "Central"), or listed in `wikidata/stopnames.txt`.
 
-Matching is case-sensitive (so ordinary words such as "chad" don't match), but words in all capitals are converted to title case first, so headings such as "INSECTS OF SAMOA" still match.
+Matching is case-sensitive (so ordinary words such as "chad" don't match), but words in all capitals are converted to title case first, so headings such as "INSECTS OF SAMOA" still match. A name directly followed by a feature word such as Reserve, Park, River, Lake, Basin or Hills, or preceded by Lake, Mount, Mt., Rio or "Gulf of", is skipped, because it is probably part of a longer name that isn't in the gazetteer ("Faro Game Reserve" is not Faro District in Portugal; "Lake Victoria" is not the Australian state). The word lists are in `gazetteer.php`.
 
 ## Resolving ambiguous names
 
