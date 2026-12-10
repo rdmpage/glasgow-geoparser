@@ -66,7 +66,21 @@ Many names match more than one place ("Amazonas" is in Brazil, Colombia, Peru an
 - other names nearby on the map add support that decays with distance
 - a name immediately followed by a country, as in "Amazonas, Colombia" or "Sabah (Malaysia)", strongly favours the candidate in that country
 
-Each result gets a `resolution` object with the number of candidates, a score, the alternatives, and flags: `tied` (context didn't decide), `isolated` (little support from the rest of the text, possibly a false positive), and `explicit_parent`. Run `php examples.php` to see the resolver on some example sentences.
+Each result gets a `resolution` object with the number of candidates, a score, the alternatives, and flags: `tied` (context didn't decide), `isolated` (little support from the rest of the text, possibly a false positive), and `explicit_parent`. ## Tests
+
+`php tests/run.php` runs the cases in `tests/cases.json` (long texts are in `tests/texts/`) and exits with status 1 if any fail. Add `-v` to see everything found, or give case ids to run only those (`php tests/run.php samoa udzungwa`). Each case gives the text and what should be found, as Wikidata ids:
+
+```json
+{
+  "id": "explicit-parent",
+  "note": "\"X, Country\" decides between Colombia and Peru",
+  "text": "Specimens were collected in Amazonas, Colombia, near the border with Peru.",
+  "expect": { "Amazonas": "Q44724", "Colombia": "Q739", "Peru": "Q419" },
+  "flags": { "Amazonas": { "explicit_parent": true } }
+}
+```
+
+Optional fields: `absent` (names that must not be found), `only` (nothing else may be found), `flags` (`tied`, `isolated`, `explicit_parent`), a list of ids where more than one answer is acceptable, and `known` for known problems, which are reported but don't fail the run. Run the tests after rebuilding the gazetteer.
 
 
 ## Queries

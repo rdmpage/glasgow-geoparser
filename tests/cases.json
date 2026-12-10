@@ -1,0 +1,178 @@
+[
+  {
+    "id": "amazonas-brazil",
+    "note": "Amazonas (4 candidates) resolved by other Brazilian names",
+    "text": "New species of frogs from Amazonas and Pará, Brazil.",
+    "expect": { "Amazonas": "Q40040", "Pará": "Q39517", "Brazil": "Q155" },
+    "flags": { "Pará": { "explicit_parent": true } }
+  },
+  {
+    "id": "amazonas-venezuela",
+    "note": "Amazonas and Bolívar both resolved to Venezuela",
+    "text": "Records from Amazonas, Venezuela, and Bolívar.",
+    "expect": { "Amazonas": "Q170453", "Venezuela": "Q717", "Bolívar": "Q191164" }
+  },
+  {
+    "id": "explicit-parent",
+    "note": "\"X, Country\" decides between Colombia and Peru",
+    "text": "Specimens were collected in Amazonas, Colombia, near the border with Peru.",
+    "expect": { "Amazonas": "Q44724", "Colombia": "Q739", "Peru": "Q419" },
+    "flags": { "Amazonas": { "explicit_parent": true } }
+  },
+  {
+    "id": "explicit-parent-short-forms",
+    "note": "Short admin forms (\"Amazonas Department\" -> \"Amazonas\", \"Loreto Department\" -> \"Loreto\") with explicit parents",
+    "text": "Specimens from Amazonas, Colombia (Leticia) and Loreto, Peru.",
+    "expect": { "Amazonas": "Q44724", "Colombia": "Q739", "Loreto": "Q200938", "Peru": "Q419" },
+    "only": true
+  },
+  {
+    "id": "western-province-png",
+    "note": "Western Province (5 candidates) resolved to Papua New Guinea; Sulawesi is near enough not to be isolated",
+    "text": "A new Begonia from the Western Province of Papua New Guinea and from Sulawesi.",
+    "expect": { "Western Province": "Q849790", "Papua New Guinea": "Q691", "Sulawesi": "Q3812" },
+    "flags": { "Sulawesi": { "isolated": false } }
+  },
+  {
+    "id": "isolated",
+    "note": "Chad among South American countries is flagged as isolated",
+    "text": "Material from Chile, Argentina, Bolivia and Chad.",
+    "expect": { "Chile": "Q298", "Argentina": "Q414", "Bolivia": "Q750", "Chad": "Q657" },
+    "flags": { "Chad": { "isolated": true }, "Bolivia": { "isolated": false } }
+  },
+  {
+    "id": "tied",
+    "note": "No context: Amazonas is flagged as tied (which candidate wins is arbitrary)",
+    "text": "Collected in Amazonas.",
+    "expect": { "Amazonas": ["Q40040", "Q170453", "Q44724", "Q201162"] },
+    "flags": { "Amazonas": { "tied": true } }
+  },
+  {
+    "id": "multi-country-island",
+    "note": "Borneo spans three countries and is supported by Malaysian names",
+    "text": "A revision of the genus in Borneo, Sabah, and Sarawak.",
+    "expect": { "Borneo": "Q36117", "Sabah": "Q179029", "Sarawak": "Q170462" },
+    "only": true
+  },
+  {
+    "id": "australia",
+    "note": "Victoria is the Australian state; Tasmania may be the state or the island",
+    "text": "Victoria and New South Wales, with records from Tasmania and Queensland.",
+    "expect": { "Victoria": "Q36687", "New South Wales": "Q3224", "Tasmania": ["Q34366", "Q3593416"], "Queensland": "Q36074" },
+    "only": true
+  },
+  {
+    "id": "niger",
+    "note": "Bare \"Niger\" next to Nigeria goes to Niger State; arguably it should be the country",
+    "known": "context outweighs the primary-name bonus; debatable which is right",
+    "text": "Two new species from Niger State, Nigeria, and from Niger.",
+    "expect": { "Niger State": "Q503932", "Nigeria": "Q1033", "Niger": "Q1032" }
+  },
+  {
+    "id": "no-partial-word",
+    "note": "\"Western Provinces\" must not match \"Western Province\" or \"Western\"",
+    "text": "Western Provinces of the island",
+    "only": true
+  },
+  {
+    "id": "line-breaks",
+    "note": "Line breaks and double spaces inside names (text from PDFs)",
+    "text": "Material from Papua New\n Guinea and New  Britain.",
+    "expect": { "Papua New Guinea": "Q691", "New Britain": "Q59771" },
+    "absent": ["Guinea", "Britain"],
+    "only": true
+  },
+  {
+    "id": "trailing-punctuation",
+    "note": "Names ending in a full stop (\"Genovesa I.\")",
+    "text": "Genovesa I.\nEfate",
+    "expect": { "Genovesa I.": "Q181515", "Efate": "Q266594" }
+  },
+  {
+    "id": "punctuation-word-boundary",
+    "note": "A match ending in punctuation must still end at a word boundary",
+    "text": "From Tipperary Co.s and Tipperary Co. here",
+    "expect": { "Tipperary": "Q184618", "Tipperary Co.": "Q184618" }
+  },
+  {
+    "id": "all-caps",
+    "note": "All-caps text is title-cased before matching",
+    "text": "HEBEI PROVINCE, China",
+    "expect": { "Hebei Province": "Q21208", "China": "Q148" }
+  },
+  {
+    "id": "longest-match",
+    "note": "Longest names win (\"Hong Kong, China\", \"S. Clemente Is.\")",
+    "text": "Hong Kong, China; S. Clemente Is.",
+    "expect": { "Hong Kong, China": "Q8646", "S. Clemente Is.": "Q713127" },
+    "absent": ["Hong Kong", "China"]
+  },
+  {
+    "id": "lower-case-aliases",
+    "note": "Lower-case aliases such as \"per\" (for Peru) are not used",
+    "text": "Records per site from Peru.",
+    "expect": { "Peru": "Q419" },
+    "only": true
+  },
+  {
+    "id": "samoa",
+    "note": "All-caps heading, islands, capitals; Samoa is the country, not American Samoa; Tutuila and Pago Pago are in American Samoa",
+    "text": "112 INSECTS OF SAMOA.\n\nUpolu, Apia, March; 1 ex.\n\nTutuila, Pago Pago",
+    "expect": { "Samoa": "Q683", "Upolu": "Q274569", "Apia": "Q36260", "Tutuila": "Q269205", "Pago Pago": "Q51678" },
+    "only": true
+  },
+  {
+    "id": "udzungwa",
+    "note": "Abbreviated mountain range name (\"Mts\")",
+    "text": "TANZANIA: ♂, Iringa Region, Udzungwa Mts, New Dabaga/Ulangambi",
+    "expect": { "Tanzania": "Q924", "Iringa Region": "Q309352", "Udzungwa Mts": "Q1955037" },
+    "only": true
+  },
+  {
+    "id": "iringa-district",
+    "note": "\"Iringa District\" is a second-level division we don't have; the region (Q309352) would be the best fallback, but the town of Iringa wins",
+    "known": "no second-level divisions; Wikidata lists the town among Tanzania's first-level divisions",
+    "text": "Iringa Region, Iringa District",
+    "expect": { "Iringa Region": "Q309352", "Iringa": "Q309352" }
+  },
+  {
+    "id": "platymantis",
+    "note": "Long specimen list from PNG and the Solomons; formerly gave hits in Africa",
+    "file": "texts/platymantis.txt",
+    "expect": {
+      "New Britain": "Q59771",
+      "East New Britain Province": "Q753702",
+      "Papua New Guinea": "Q691",
+      "Indonesia": "Q252",
+      "Cyclops Mountains": "Q3323048",
+      "Nakanai Mountains": "Q3323094",
+      "Solomon Islands": ["Q685", "Q148966"],
+      "Isabel Province": "Q1139082",
+      "Isabel Island": "Q713182",
+      "West New Britain Province": "Q667468",
+      "Nakanai Plateau": "Q34817026",
+      "Bougainville Island": "Q201766",
+      "Bougainville": "Q18826",
+      "Guadalcanal": "Q192767",
+      "Admiralty Islands": "Q119230",
+      "Manus Province": "Q874935",
+      "Manus Island": "Q602106",
+      "Rambutyo Island": "Q2130110",
+      "Los Negros Island": "Q2580128",
+      "North Solomons": "Q18826",
+      "New Ireland": "Q215089",
+      "New Ireland Province": "Q838690",
+      "Guinea": "Q1006"
+    },
+    "absent": ["Rivers", "Britain", "Negros Island"],
+    "flags": { "Guinea": { "isolated": true } },
+    "only": true
+  },
+  {
+    "id": "symphurus",
+    "note": "Long abstract: only its five countries, no false matches",
+    "file": "texts/symphurus.txt",
+    "expect": { "Japan": "Q17", "Papua New Guinea": "Q691", "Philippines": "Q928", "Taiwan": "Q865", "Vietnam": "Q881" },
+    "only": true
+  }
+]
