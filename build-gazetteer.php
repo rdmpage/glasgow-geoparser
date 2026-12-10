@@ -8,6 +8,7 @@
 //   - the English Wikipedia title, minus any "(disambiguation)" suffix
 //   - short forms of those, e.g. "Amazonas Department" => "Amazonas" (admin areas only)
 //   - abbreviated forms, e.g. "Udzungwa Mts", "St. Helena" (see abbreviated_names())
+//   - for rivers, single-word names only with "River" ("Main River", "River Main")
 //   - alternate names, which wikidata/wikidata.php tags with a language, e.g.
 //     "pt:Amazonas", "en-alias:State of Amazonas". Only English aliases, Chinese and
 //     Japanese labels, and labels in the place's official languages are fetched, so
@@ -98,6 +99,7 @@ $abbreviations = array(
 	'Department'    => array('Dept.', 'Dep.'),
 	'Saint'         => array('St', 'St.'),
 	'Peninsula'     => array('Pen.', 'Penin.'),
+	'River'         => array('R.'),
 );
 
 function abbreviated_names($name)
@@ -221,11 +223,12 @@ $file_types = array(
 	'archipelagos.csv' => 'archipelago',
 	'capitals.csv'  => 'capital',
 	'mountains.csv' => 'range',
+	'rivers.csv'    => 'river',
 );
 
 // if the same place turns up in more than one file, keep the "biggest" type
 $type_rank = array('country' => 7, 'archipelago' => 6, 'island' => 5, 'adm1' => 4, 
-	'range' => 3, 'capital' => 2, 'other' => 1);
+	'range' => 3, 'river' => 3, 'capital' => 2, 'other' => 1);
 
 // Collect records first, keyed by Wikidata id. Some places (e.g., Borneo) belong to
 // several countries, so records carry a list of country codes.
@@ -328,6 +331,28 @@ foreach ($files as $filename)
 			$names_dropped += $raw_count - count($alternates);
 			$names = array_merge($names, $alternates);
 		}
+		// Rivers: many are named by a single word that is also an ordinary word ("Main",
+		// "Inn", "Save", "Green"), so a single-word river name is only used with
+		// "River": "Main" => "Main River", "River Main". Longer names ("Congo River",
+		// "Rio Negro") and names in non-Latin scripts are kept as they are.
+		if ($type == 'river')
+		{
+			$river_names = array();
+			foreach ($names as $n)
+			{
+				if (preg_match('/\s/u', trim($n)) || !preg_match('/\p{Latin}/u', $n))
+				{
+					$river_names[] = $n;
+				}
+				else
+				{
+					$river_names[] = $n . ' River';
+					$river_names[] = 'River ' . $n;
+				}
+			}
+			$names = $river_names;
+		}
+		
 		// abbreviated forms of every name so far
 		foreach ($names as $n)
 		{

@@ -288,6 +288,14 @@ $datasets = array(
   ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
 }'),
 
+	// rivers longer than 100 km (length normalised to metres). Selecting rivers by
+	// English Wikipedia article, as for ranges, times out on WDQS.
+	'rivers' => array('query' => 'SELECT DISTINCT ?item WHERE {
+  ?item wdt:P31/wdt:P279* wd:Q4022 ;
+        p:P2043/psn:P2043/wikibase:quantityAmount ?length .
+  FILTER(?length > 100000)
+}'),
+
 	// capitals of the countries and territories in countries.csv
 	'capitals' => array('query' => 'SELECT DISTINCT ?item ?cc WHERE {
   ?country wdt:P297 ?cc .

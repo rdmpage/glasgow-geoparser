@@ -169,6 +169,20 @@
     "only": true
   },
   {
+    "id": "lomami-river",
+    "note": "\"Lomami River\" should be the river (Q753765), not \"Lomami\" matched as the short form of Lomami Province",
+    "file": "texts/lomami.txt",
+    "expect": { "Lomami River": "Q753765", "Congo": "Q974" },
+    "absent": ["Lomami"]
+  },
+  {
+    "id": "river-words",
+    "note": "Single-word river names that are ordinary words (Main, Green, Cross, Rain, Save, Sure, Ill, Inn, Zero) only match with \"River\" or \"R.\"",
+    "text": "Main results. Green and Cross were found in Rain and Save, but Sure, Ill and Inn were Zero. Samples from the River Tweed and the Main R. near Frankfurt.",
+    "expect": { "River Tweed": "Q503262", "Main R.": "Q1670" },
+    "only": true
+  },
+  {
     "id": "symphurus",
     "note": "Long abstract: only its five countries, no false matches",
     "file": "texts/symphurus.txt",
