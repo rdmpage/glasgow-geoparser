@@ -183,6 +183,14 @@
     "only": true
   },
   {
+    "id": "specimen-label-words",
+    "note": "\"Coll\" (collected by) must not match the Isle of Coll in Scotland",
+    "file": "texts/wowoni.txt",
+    "expect": { "Sulawesi": "Q3812", "Buton Island": "Q1018014", "Sulawesi Tengah": "Q5065" },
+    "absent": ["Coll"],
+    "only": true
+  },
+  {
     "id": "symphurus",
     "note": "Long abstract: only its five countries, no false matches",
     "file": "texts/symphurus.txt",

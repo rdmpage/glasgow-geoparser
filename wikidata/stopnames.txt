@@ -42,3 +42,9 @@ Blues
 Elm
 Saddleback
 Tell
+# Words used in specimen labels ("Coll." = collected/collection) or as generic words
+# in other languages ("Lac" = lake); the full names (Cape Town, Lac Region) still match
+Coll
+Cape
+Sierra
+Lac
